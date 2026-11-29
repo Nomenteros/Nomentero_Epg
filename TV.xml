@@ -1234,25 +1234,25 @@
     <category lang="es">Cultural/Educativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P518571" />
   </programme>
-  <programme start="20261129102900 +0100" stop="20261129113000 +0100" channel="La2.TV">
+  <programme start="20261129102900 +0100" stop="20261129112900 +0100" channel="La2.TV">
     <title lang="es">El día del señor</title>
     <desc lang="es">Programa religioso que retransmite la celebración de la eucaristía desde diferentes parroquias de toda España y un reportaje relacionado con la localidad, su patrimonio cultural, artístico, o de la festividad que se celebra en la liturgia.</desc>
     <category lang="es">Cultural/Educativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4209868" />
   </programme>
-  <programme start="20261129113000 +0100" stop="20261129115500 +0100" channel="La2.TV">
+  <programme start="20261129112900 +0100" stop="20261129115600 +0100" channel="La2.TV">
     <title lang="es">Pueblo de Dios</title>
     <desc lang="es">Programa religioso que ofrece reportajes sobre el trabajo que realizan las ONG o comunidades religiosas en España y en el mundo. Retrata los proyectos que se desarrollan en el campo de la educación y la salud para ayudar a las capas sociales más necesitadas.</desc>
     <category lang="es">Cultural/Educativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1727415" />
   </programme>
-  <programme start="20261129115500 +0100" stop="20261129120000 +0100" channel="La2.TV">
+  <programme start="20261129115600 +0100" stop="20261129120700 +0100" channel="La2.TV">
     <title lang="es">La 2 express</title>
     <desc lang="es">En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1895343" />
   </programme>
-  <programme start="20261129120000 +0100" stop="20261129123000 +0100" channel="La2.TV">
+  <programme start="20261129120700 +0100" stop="20261129123000 +0100" channel="La2.TV">
     <title lang="es">Castillos de leyenda: Mujeres poderosas</title>
     <desc lang="es">A lo largo de los siglos, la historia ha sido dictada por sus protagonistas, casi siempre masculinos. Pero siempre han existido mujeres en la sombra, que lograron destacar en un mundo dominado por los hombres, durante un tiempo donde fueron ninguneadas.</desc>
     <category lang="es">Documentales</category>
@@ -1620,13 +1620,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3511778" />
     <episode-num system="onscreen">T10</episode-num>
   </programme>
-  <programme start="20261129112200 +0100" stop="20261129124000 +0100" channel="Cuatro.TV">
+  <programme start="20261129112200 +0100" stop="20261129124100 +0100" channel="Cuatro.TV">
     <title lang="es">Viajeros Cuatro: España, sin ir más lejos: Valencia</title>
     <desc lang="es">Marta Flich, Tamara Gorro y el 'chef' Ricard Camarena son los anfitriones de esta edición que recorre Valencia. El equipo vive nuevas experiencias en los principales atractivos turísticos, culturales y gastronómicos de la capital y de enclaves de la provincia.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1800659" />
   </programme>
-  <programme start="20261129124000 +0100" stop="20261129140000 +0100" channel="Cuatro.TV">
+  <programme start="20261129124100 +0100" stop="20261129140000 +0100" channel="Cuatro.TV">
     <title lang="es">Viajeros Cuatro: Tanzania y Zanzíbar</title>
     <desc lang="es">Tanzania es el país del 'hakuna matata', de los safaris y de las espectaculares playas de Zanzíbar. ¿Te unes a nuestro viaje?</desc>
     <category lang="es">Documentales</category>
@@ -1832,14 +1832,14 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P3015536" />
     <episode-num system="onscreen">T1 Ep.2</episode-num>
   </programme>
-  <programme start="20261129104500 +0100" stop="20261129115500 +0100" channel="Telecinco.TV">
+  <programme start="20261129104500 +0100" stop="20261129120000 +0100" channel="Telecinco.TV">
     <title lang="es">MotoGP - GP de Valencia</title>
     <sub-title lang="es">Carrera Moto3</sub-title>
     <desc lang="es">Fin de fiesta para la categoría de Moto3 con el título y el subcampeonato ya decididos. Máximo Quiles llega coronado y en racha. El piloto del Aspar Team aterriza en Cheste tras sumar en Potimao su 12ª victoria de la temporada.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4511424" />
   </programme>
-  <programme start="20261129115500 +0100" stop="20261129135000 +0100" channel="Telecinco.TV">
+  <programme start="20261129120000 +0100" stop="20261129135000 +0100" channel="Telecinco.TV">
     <title lang="es">MotoGP - GP de Valencia</title>
     <sub-title lang="es">Carrera Moto2</sub-title>
     <desc lang="es">El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.</desc>
@@ -2503,7 +2503,6 @@
     <sub-title lang="es">Adivina, adivinanza</sub-title>
     <desc lang="es">El equipo Scorpion tiene la tarea de descubrir un topo dentro de la CIA. Además, en la preparación para el caso, Paige enseña a Walter a coquetear.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MENERGYP1209900" />
     <episode-num system="onscreen">T1 Ep.14</episode-num>
   </programme>
   <programme start="20261129100000 +0100" stop="20261129105000 +0100" channel="Energy.TV">
@@ -2511,7 +2510,6 @@
     <sub-title lang="es">No me olvides</sub-title>
     <desc lang="es">El equipo trabaja con un ex agente del Servicio Secreto con una lesión, que intenta restaurar sus recuerdos para evitar un lanzamiento nuclear desde un sitio secreto estadounidense.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MENERGYP1209901" />
     <episode-num system="onscreen">T1 Ep.15</episode-num>
   </programme>
   <programme start="20261129105000 +0100" stop="20261129114500 +0100" channel="Energy.TV">
@@ -2519,7 +2517,6 @@
     <sub-title lang="es">Vacaciones en el mar</sub-title>
     <desc lang="es">El equipo Scorpion se adentra de incógnito en un crucero para localizar y deshabilitar cohetes robados. Mientras tanto, el día de San Valentín se acerca; Toby y Happy ayudan a Ralph que está viviendo su primer flechazo.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MENERGYP1209902" />
     <episode-num system="onscreen">T1 Ep.16</episode-num>
   </programme>
   <programme start="20261129114500 +0100" stop="20261129124000 +0100" channel="Energy.TV">
@@ -2880,21 +2877,18 @@
     <title lang="es">Tu casa a juicio</title>
     <desc lang="es">Una interiorista y un agente inmobiliario visitan la casa de diversas parejas para descubrir si es el hogar más adecuado para su familia. Tras renovar su hogar, los protagonistas deberán decidir quedarse en su residencia o mudarse.</desc>
     <category lang="es">Ocio y Aficiones</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MDIVINIP1314443" />
     <episode-num system="onscreen">T6 Ep.5</episode-num>
   </programme>
   <programme start="20261129094500 +0100" stop="20261129104500 +0100" channel="Divinity.TV">
     <title lang="es">Tu casa a juicio</title>
     <desc lang="es">Una interiorista y un agente inmobiliario visitan la casa de diversas parejas para descubrir si es el hogar más adecuado para su familia. Tras renovar su hogar, los protagonistas deberán decidir quedarse en su residencia o mudarse.</desc>
     <category lang="es">Ocio y Aficiones</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MDIVINIP1313307" />
     <episode-num system="onscreen">T6 Ep.6</episode-num>
   </programme>
   <programme start="20261129104500 +0100" stop="20261129113500 +0100" channel="Divinity.TV">
     <title lang="es">Tu casa a juicio</title>
     <desc lang="es">Una interiorista y un agente inmobiliario visitan la casa de diversas parejas para descubrir si es el hogar más adecuado para su familia. Tras renovar su hogar, los protagonistas deberán decidir quedarse en su residencia o mudarse.</desc>
     <category lang="es">Ocio y Aficiones</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MDIVINIP1313308" />
     <episode-num system="onscreen">T6 Ep.7</episode-num>
   </programme>
   <programme start="20261129113500 +0100" stop="20261129124000 +0100" channel="Divinity.TV">
@@ -18712,83 +18706,88 @@
     <title lang="eu">Helmuga</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/45ada308-0144-4b36-af00-160e64881524.jpg" />
   </programme>
-  <programme start="20261129104500 +0000" stop="20261129125104 +0000" channel="ETB1.TV">
+  <programme start="20261129104500 +0000" stop="20261129123740 +0000" channel="ETB1.TV">
     <title lang="eu">Pilota: Emakume Master Cup</title>
     <sub-title lang="eu">4 1/2 Txapelketa 2026: Finarlediak</sub-title>
     <desc lang="eu">1. finalerdia: Ibarrola-Zabaleta. 2. finalerdia: Gaminde-Aldai.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7c0f24e-fe14-409a-a27d-fde57086b42c.jpg" />
   </programme>
-  <programme start="20261129125104 +0000" stop="20261129125954 +0000" channel="ETB1.TV">
+  <programme start="20261129123740 +0000" stop="20261129124629 +0000" channel="ETB1.TV">
     <title lang="eu">EITB Kultura Erreportajeak</title>
     <sub-title lang="eu">Eñaut Elorrieta, mantso bizkortuz</sub-title>
     <desc lang="eu">Gelditzeko gonbidapena luzatu digu Eñaut Elorrietak. `Festina Lente¿ azken lana aurkeztu digu; bere hitzetan inoiz bizi duen sormen prozesurik berezienaren emaitza.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/6db2e2a9-0c10-4680-bf72-357907e50fdf.jpg" />
   </programme>
-  <programme start="20261129125954 +0000" stop="20261129133454 +0000" channel="ETB1.TV">
+  <programme start="20261129124629 +0000" stop="20261129132129 +0000" channel="ETB1.TV">
     <title lang="eu">Gaur egun</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/88254b05-255d-4dfc-af13-6a01ac8207a5.jpg" />
   </programme>
-  <programme start="20261129133454 +0000" stop="20261129135148 +0000" channel="ETB1.TV">
+  <programme start="20261129132129 +0000" stop="20261129133824 +0000" channel="ETB1.TV">
     <title lang="eu">Kirolak</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/7813dbe0-44f2-4ff7-bce6-53980c97ab64.jpg" />
   </programme>
-  <programme start="20261129135148 +0000" stop="20261129140432 +0000" channel="ETB1.TV">
+  <programme start="20261129133824 +0000" stop="20261129135107 +0000" channel="ETB1.TV">
     <title lang="eu">Eguraldia</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/3a014803-b97f-44e4-9fe7-626321923fe6.jpg" />
   </programme>
-  <programme start="20261129140432 +0000" stop="20261129150736 +0000" channel="ETB1.TV">
+  <programme start="20261129135107 +0000" stop="20261129145412 +0000" channel="ETB1.TV">
     <title lang="eu">Hitzetik Hortzera</title>
     <sub-title lang="eu">Leire Retegi, Maddi Soroa eta Ixak Arruti</sub-title>
     <desc lang="eu">Doinuek ezinbesteko lekua dute bertsolaritzan, eta txapelketak ere doinu berriak plazaratzeko abagunea eskaintzen du. Aste honetako Hitzetik Hortzeran Leire Retegi eta Maddi Soroa Doinutegi batzordeko kideak elkarrizketatuko dira eta Ixak Arruti musikaria ere, hainbat bertsolariri doinuak egiteagatik.   Bestalde, txapelketako Gasteizko finalaurrekoko bertsoaldiek osatuko dute programa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/3a341ec5-a345-4789-b732-9a53b9adfd4d.jpg" />
   </programme>
-  <programme start="20261129150736 +0000" stop="20261129161814 +0000" channel="ETB1.TV">
+  <programme start="20261129145412 +0000" stop="20261129160449 +0000" channel="ETB1.TV">
     <title lang="eu">Kirol Herri:</title>
     <sub-title lang="eu">Kirol Herri: 3. jardunaldia</sub-title>
     <desc lang="eu">Zumaia.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/63804b38-de65-4095-b973-ef0f751c4783.jpg" />
   </programme>
-  <programme start="20261129161814 +0000" stop="20261129183035 +0000" channel="ETB1.TV">
+  <programme start="20261129160449 +0000" stop="20261129181710 +0000" channel="ETB1.TV">
     <title lang="eu">Pilota; ETB Kantxa</title>
     <sub-title lang="eu">Binakako Txapelketa: 1. jardunaldia</sub-title>
     <desc lang="eu">A seriea: Jaka-Mariezkurrena II/Laso-Landa. B seriea: Senar-Eskiroz/Zubizarreta IV-Imaz. Beotibar, Tolosa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/f25d542c-1811-45da-9e9b-66f1f9c2c92c.jpg" />
   </programme>
-  <programme start="20261129183035 +0000" stop="20261129231125 +0000" channel="ETB1.TV">
+  <programme start="20261129181710 +0000" stop="20261129225800 +0000" channel="ETB1.TV">
     <title lang="eu">Hauteskunde gaua</title>
     <sub-title lang="eu">Hauteskunde gaua</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/9d7999ab-b37e-4dd0-93fa-12f962f80267.jpg" />
   </programme>
-  <programme start="20261129231125 +0000" stop="20261130023501 +0000" channel="ETB1.TV">
+  <programme start="20261129225800 +0000" stop="20261130022137 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herriko bertsolari txapelketa 2026. Finalaurrekoak</title>
     <sub-title lang="eu">Finalaurrekoak 6. saioa: Gasteiz</sub-title>
     <desc lang="eu">Bertsolariak:  Aitor Bizkarra, Ane Labaka, Beñat Gaztelumendi, Maddi Ane Txoperena, Nerea Ibarzabal eta Sustrai Colina. Gai-jartzailea: Lierni Altuna.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/876e7eeb-e80d-41ed-bfcb-8eefcd50b099.jpg" />
   </programme>
-  <programme start="20261130023501 +0000" stop="20261130034616 +0000" channel="ETB1.TV">
+  <programme start="20261130022137 +0000" stop="20261130033251 +0000" channel="ETB1.TV">
     <title lang="eu">Herri txiki infernu handi</title>
     <sub-title lang="eu">Viana</sub-title>
     <desc lang="eu">Pagadik eta Mirenek Gautegiz Arteagan hasiko dute bisita. Ibonek “4L Trophy” abenturaz hitz egingo du, Edortak aireportua erakutsiko dio, eta Mirenek Julian Mari, Jasone eta grafitigilea den Mikele ezagutuko ditu.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/71bddded-d466-4af8-80b5-7e7a70817f7e.jpg" />
   </programme>
-  <programme start="20261130034616 +0000" stop="20261130043207 +0000" channel="ETB1.TV">
+  <programme start="20261130033251 +0000" stop="20261130041842 +0000" channel="ETB1.TV">
     <title lang="eu">WAZEMANK</title>
     <sub-title lang="eu">8. atala</sub-title>
     <desc lang="eu">Arregitarrak saioan zombiak baserrira iristen dira, eta Atsoak Arantzazura joaten dira Pello Zabalarekin. ETBko programen parodiak, hala nola Kortatu Eko-n, eta zapping-a Maite Kuttuna eta Dultze Maria-rekin. Tolosa-Euzkitzen tripakiak prestatzen irakasten da, eta Bar Lombrandon Patxi eta Ruleta agertzen dira. Mañukortak lekuko batekin egoera bitxia bizi du lehiaketan. Gainera, esketx libreak eta toma faltsuak.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5ece2780-4d87-4f06-8325-70c83dcde24b.jpg" />
   </programme>
-  <programme start="20261130043207 +0000" stop="20261130051832 +0000" channel="ETB1.TV">
+  <programme start="20261130041842 +0000" stop="20261130050507 +0000" channel="ETB1.TV">
     <title lang="eu">Mihiluze</title>
     <sub-title lang="eu">Mihiluze 20</sub-title>
     <desc lang="eu">Antton Telleriak eta Ilaski Serranok aurkeztutako lehiaketa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7526b45-ffcd-45e6-9178-0be8b56f3be3.jpg" />
   </programme>
-  <programme start="20261130051832 +0000" stop="20261130055006 +0000" channel="ETB1.TV">
+  <programme start="20261130050507 +0000" stop="20261130053641 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herritik</title>
     <sub-title lang="eu">Lau herri</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8401483e-8764-4fd3-8e60-e3e098988cb3.jpg" />
   </programme>
-  <programme start="20261130055006 +0000" stop="20261130061500 +0000" channel="ETB1.TV">
+  <programme start="20261130053641 +0000" stop="20261130055000 +0000" channel="ETB1.TV">
+    <title lang="eu">Euskal Herritik</title>
+    <sub-title lang="eu">Euskara mundu berrian</sub-title>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/8401483e-8764-4fd3-8e60-e3e098988cb3.jpg" />
+  </programme>
+  <programme start="20261130055000 +0000" stop="20261130061500 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herritik</title>
     <sub-title lang="eu">Euskara mundu berrian</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8401483e-8764-4fd3-8e60-e3e098988cb3.jpg" />
@@ -34444,69 +34443,25 @@
     <title lang="es">TÉ DE TOT</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/TÃ\u0089 DE TOT_1768989508750" />
   </programme>
-  <programme start="20261129003224 +0000" stop="20261129010333 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">RESUM SETMANAL</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/RESUM SETMANAL_1769162342800" />
+  <programme start="20261129010000 +0000" stop="20261129013000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">TORN DE TARDA - MILLORS MOMENTS</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/84a7b6f48af446a590975ce5de68531f/Images/1a90c6f745d64ddb891a9e58510d6f24" />
   </programme>
-  <programme start="20261129010333 +0000" stop="20261129030336 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">MISTERIS</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c1ed09e701c74922a7096204ce7f7212/Images/e5bf9308cae54943a1ed87bb9e0d07b1" />
+  <programme start="20261129013000 +0000" stop="20261129050000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">PORTAL D'INFORMACIÓ DINÀMIC</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/84a7b6f48af446a590975ce5de68531f/Images/1a90c6f745d64ddb891a9e58510d6f24" />
   </programme>
-  <programme start="20261129030336 +0000" stop="20261129033512 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">RESUM SETMANAL</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/RESUM SETMANAL_1769162342800" />
+  <programme start="20261129050000 +0000" stop="20261129073000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">TORN DE TARDA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/tdt_1790942373073" />
   </programme>
-  <programme start="20261129033512 +0000" stop="20261129040002 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'ENTREVISTA</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ENTREVISTA_1769162012386" />
+  <programme start="20261129073000 +0000" stop="20261129083000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">... I BONA LLETRA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-d9fdefc58d4a4d9c_1793101933494" />
   </programme>
-  <programme start="20261129040000 +0000" stop="20261129043000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">NOTÍCIES Resum (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-  </programme>
-  <programme start="20261129043000 +0000" stop="20261129050000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">LA COMARCAL (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA COMARCAL 2025 CLARA_1757518342309" />
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129053000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">NOTÍCIES Resum (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-  </programme>
-  <programme start="20261129053000 +0000" stop="20261129060000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">AVENTURÍSTIC</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-  </programme>
-  <programme start="20261129060000 +0000" stop="20261129070000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">THE WEEKLY MAG</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0c58f80f156844c090c240faf9945de8/Images/40869f97b3dd4f34acde8cb2b7964dbb" />
-  </programme>
-  <programme start="20261129070000 +0000" stop="20261129073000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">FOT-LI (R)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
-  </programme>
-  <programme start="20261129073000 +0000" stop="20261129080000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">CAMINANT PER CATALUNYA</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d7cb7cccdf3949aaa141036aab7eef48/Images/1d451e78755a4bc2b4c6419bb87ca6b9" />
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129083000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">LA COMARCAL (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA COMARCAL 2025 CLARA_1757518342309" />
-  </programme>
-  <programme start="20261129083000 +0000" stop="20261129090000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">ACTIVA'T</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/ACTIVAT_1788856509053" />
-  </programme>
-  <programme start="20261129090000 +0000" stop="20261129093000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">NOTÍCIES Resum (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-  </programme>
-  <programme start="20261129093000 +0000" stop="20261129095700 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Gaudeix la festa</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
-  </programme>
-  <programme start="20261129095700 +0000" stop="20261129100000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Emissió en proves de Cugat TV</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
+  <programme start="20261129083000 +0000" stop="20261129100000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">QUÈ HI HA DE 9?</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/de 9_1772627419743" />
   </programme>
   <programme start="20261129100000 +0000" stop="20261129111206 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Missa de Montserrat</title>
@@ -34516,13 +34471,13 @@
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261129112500 +0000" stop="20261129133000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261129112500 +0000" stop="20261129134000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">En joc. Futbol</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b374a1840d374985_1793101923080" />
   </programme>
-  <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">NOTÍCIES EN XARXA - ESPECIAL ELECCIONS</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
+  <programme start="20261129134000 +0000" stop="20261129140000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">NEX Migdia - Especial Eleccions generals 29N</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
   <programme start="20261129140000 +0000" stop="20261129145700 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">The Weekly Mag</title>
@@ -34540,13 +34495,13 @@
     <title lang="es">The Weekly Mag</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0c58f80f156844c090c240faf9945de8/Images/40869f97b3dd4f34acde8cb2b7964dbb" />
   </programme>
-  <programme start="20261129150000 +0000" stop="20261129192706 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261129150000 +0000" stop="20261129170000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">En joc. Diumenge</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2b4904102fa54c5891d3fe5ee6354864/Images/0f7c48af1c57417584e4b2166ea5e482" />
   </programme>
-  <programme start="20261129192706 +0000" stop="20261129193000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Emissió en proves de Cugat TV</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
+  <programme start="20261129170000 +0000" stop="20261129193000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">EN JOC</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-20a3d8b6394e4abf_1793101595441" />
   </programme>
   <programme start="20261129193000 +0000" stop="20261129195700 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Revolució</title>
@@ -34564,205 +34519,197 @@
     <title lang="es">29N: Eleccions Generals</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261129203002 +0000" stop="20261129233133 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261129203000 +0000" stop="20261129233000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">29N: Eleccions Generals</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261129233133 +0000" stop="20261130003006 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Misteris amb Sebastià D'Arbó</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/MisterisOTT_1711014379345" />
-  </programme>
-  <programme start="20261130003006 +0000" stop="20261130060002 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Noctàmbuls del Llobregat</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
-  </programme>
-  <programme start="20261130060002 +0000" stop="20261130070000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies en Xarxa</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
-  </programme>
-  <programme start="20261130070000 +0000" stop="20261130080002 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies en Xarxa</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
-  </programme>
-  <programme start="20261130080002 +0000" stop="20261130090000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Efecte Mosaic. Matí</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
-  </programme>
-  <programme start="20261130090000 +0000" stop="20261130102207 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Efecte Mosaic. Matí</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
-  </programme>
-  <programme start="20261130102207 +0000" stop="20261130102706 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">En tela de juicio</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/OTT En tela de juicio_1774013646027" />
-  </programme>
-  <programme start="20261130102706 +0000" stop="20261130133002 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261129233000 +0000" stop="20261130060000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261130133002 +0000" stop="20261130143000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">La porteria</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
+  <programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Notícies en Xarxa</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
   </programme>
-  <programme start="20261130143000 +0000" stop="20261130152619 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Notícies en Xarxa</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
+  </programme>
+  <programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Efecte Mosaic - Matí</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
+  </programme>
+  <programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Efecte Mosaic. Matí</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
+  </programme>
+  <programme start="20261130093000 +0000" stop="20261130102706 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Manresa encén les llums (R)</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2483804e1dd343a08a95864a921fdce8/Images/5e19508e980349ba930cff42eca5900f" />
+  </programme>
+  <programme start="20261130102706 +0000" stop="20261130143000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Emissió en proves de Cugat TV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
+  </programme>
+  <programme start="20261130143000 +0000" stop="20261130153000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">La Porteria</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
-  </programme>
-  <programme start="20261130152619 +0000" stop="20261130153000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Càpsules</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/capsules_1774013591464" />
   </programme>
   <programme start="20261130153000 +0000" stop="20261130153002 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261130153002 +0000" stop="20261130163000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261130153000 +0000" stop="20261130153300 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Emissió en proves de Cugat TV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
+  </programme>
+  <programme start="20261130153300 +0000" stop="20261130160000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Aixeca i Pica</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Emissió en proves de Cugat TV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261130173000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Efecte Mosaic. Tarda</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
   </programme>
-  <programme start="20261130163000 +0000" stop="20261130170002 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Efecte Mosaic. Tarda</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
-  </programme>
-  <programme start="20261130170002 +0000" stop="20261130180000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Via 15</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b178944a159949f0_1793101921614" />
+  <programme start="20261130173000 +0000" stop="20261130180000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Torn de Tarda</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/TDT_1790589159652" />
   </programme>
   <programme start="20261130180000 +0000" stop="20261130180002 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">VIA 15</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b178944a159949f0_1793101921614" />
   </programme>
-  <programme start="20261130180002 +0000" stop="20261130185700 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">180º</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
+  <programme start="20261130180000 +0000" stop="20261130185700 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">VIA 15</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b178944a159949f0_1793101921614" />
   </programme>
   <programme start="20261130185700 +0000" stop="20261130185719 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261130185719 +0000" stop="20261130190000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'ull al dia</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ull al dia - Andrea_1793116188398" />
+  <programme start="20261130185700 +0000" stop="20261130190000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Emissió en proves de Cugat TV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261130190000 +0000" stop="20261130193725 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261130190000 +0000" stop="20261130193000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">180º</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
   </programme>
-  <programme start="20261130193725 +0000" stop="20261130200543 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Gaudeix la festa</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
-  </programme>
-  <programme start="20261130200543 +0000" stop="20261130203731 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'accent</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
-  </programme>
-  <programme start="20261130203731 +0000" stop="20261130210431 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Gaudeix la festa</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
-  </programme>
-  <programme start="20261130220439 +0000" stop="20261130230837 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Carnet Esportiu</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261130230837 +0000" stop="20261130231438 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Sabies que?</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261130231438 +0000" stop="20261130234523 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Gaudeix la Festa</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
-  </programme>
-  <programme start="20261130234523 +0000" stop="20261201013000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Via 15 (Reemissió)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261201013000 +0000" stop="20261201022852 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Mataró Al Dia (Reemissió)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME_INFO_1709914423024" />
-  </programme>
-  <programme start="20261201022852 +0000" stop="20261201033136 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Carnet Esportiu</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261201033136 +0000" stop="20261201033737 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Sabies que?</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261201033737 +0000" stop="20261201040000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Gaudeix la Festa</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
-  </programme>
-  <programme start="20261201040000 +0000" stop="20261201045852 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Mataró Al Dia (Reemissió)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME_INFO_1709914423024" />
-  </programme>
-  <programme start="20261201045852 +0000" stop="20261201060000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Carnet Esportiu</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261201060000 +0000" stop="20261201075957 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies en Xarxa</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
-  </programme>
-  <programme start="20261201075957 +0000" stop="20261201085832 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Mataró Al Dia (Reemissió)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME_INFO_1709914423024" />
-  </programme>
-  <programme start="20261201085832 +0000" stop="20261201100106 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Carnet Esportiu</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261201100106 +0000" stop="20261201100707 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Sabies que?</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261201100707 +0000" stop="20261201113419 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Efecte Mosaic</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
-  </programme>
-  <programme start="20261201113419 +0000" stop="20261201123130 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Via 15 (Reemissió)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
-  </programme>
-  <programme start="20261201123130 +0000" stop="20261201133004 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">180º</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
-  </programme>
-  <programme start="20261201133004 +0000" stop="20261201143302 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">La porteria</title>
+  <programme start="20261130193000 +0000" stop="20261130203000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">La Porteria</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
   </programme>
-  <programme start="20261201143302 +0000" stop="20261201150234 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261130203000 +0000" stop="20261130210000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">L'Informatiu Central (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'Informatiu Central_1790586931607" />
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Passeu Passeu (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Aina_passeu_v3_1792590561895" />
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201000000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Esports</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU ESPORTS_1746617944527" />
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261201003000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Notícies</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU NOTICIES (1)_1713878268021" />
+  </programme>
+  <programme start="20261201003000 +0000" stop="20261201010000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Montgròs Tonight</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vlcsnap-00015_1760740249966" />
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201020000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Pica lletres</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net/Tenant_1/Asset/f4fa9b4003614d5da44f93b296819584/Images/7b12abef2f154c088ce21e223fb8d93e?1744371120519" />
+  </programme>
+  <programme start="20261201020000 +0000" stop="20261201060000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Redifusió</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c90cc7e06fd74f6c980a1039f80a322b/Images/88d46f70659f45cf9e14cace3e05b77b" />
+  </programme>
+  <programme start="20261201060000 +0000" stop="20261201080000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">NEX matí</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201093000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Efecte Mosaic</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
+  </programme>
+  <programme start="20261201093000 +0000" stop="20261201100000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Som-hi!!!!</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/SOM-HI_1746622705579" />
+  </programme>
+  <programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Caminant per Catalunya</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d7cb7cccdf3949aaa141036aab7eef48/Images/1d451e78755a4bc2b4c6419bb87ca6b9" />
+  </programme>
+  <programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">+Bàsquet</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/367b845f85a64770818f82aa821194b2/Images/651b0224e04b4edaa23b9b83f84b4f1d" />
   </programme>
-  <programme start="20261201150234 +0000" stop="20261201153000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Compactat Ciutadella</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
+  <programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">El pom de baix</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vlcsnap-00008_1751446863046" />
   </programme>
-  <programme start="20261201153000 +0000" stop="20261201170000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Efecte Mosaic</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
+  <programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Esports</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU ESPORTS_1746617944527" />
   </programme>
-  <programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Via 15</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b178944a159949f0_1793101921614" />
+  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Notícies</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU NOTICIES (1)_1713878268021" />
+  </programme>
+  <programme start="20261201133000 +0000" stop="20261201143000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">La porteria</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
+  </programme>
+  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Montgròs Tonight</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vlcsnap-00015_1760740249966" />
+  </programme>
+  <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Notícies</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU NOTICIES (1)_1713878268021" />
+  </programme>
+  <programme start="20261201153000 +0000" stop="20261201163000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">El pom de baix</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vlcsnap-00008_1751446863046" />
+  </programme>
+  <programme start="20261201163000 +0000" stop="20261201173000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Esports</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU ESPORTS_1746617944527" />
+  </programme>
+  <programme start="20261201173000 +0000" stop="20261201180000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Info Gran Penedès</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/igp_frame_1747033904615" />
   </programme>
   <programme start="20261201180000 +0000" stop="20261201190000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">180º</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
   </programme>
-  <programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Mataró Al Dia</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME_INFO_1709914416041" />
+  <programme start="20261201190000 +0000" stop="20261201193000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Notícies</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU NOTICIES (1)_1713878268021" />
+  </programme>
+  <programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Montgròs Tonight</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vlcsnap-00015_1760740249966" />
   </programme>
   <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Els Analistes</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6a410adb06e34e1a8d6c025182126bda/Images/9b323381f833477e87ed0bab2de410b2" />
+    <title lang="es">El pom de baix</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vlcsnap-00008_1751446863046" />
   </programme>
-  <programme start="20261201210000 +0000" stop="20261201220439 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Mataró Al Dia (Reemissió)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME_INFO_1709914423024" />
+  <programme start="20261201210000 +0000" stop="20261201213000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Blau Notícies</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME BLAU NOTICIES (1)_1713878268021" />
+  </programme>
+  <programme start="20261201213000 +0000" stop="20261201220000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Montgròs Tonight</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vlcsnap-00015_1760740249966" />
   </programme>
   <programme start="20261129001205 +0000" stop="20261129011151 +0000" channel="Xarxa_ETV.TV">
     <title lang="es">Viva Magazine</title>
@@ -38252,113 +38199,81 @@
     <title lang="es">+Bàsquet</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/367b845f85a64770818f82aa821194b2/Images/651b0224e04b4edaa23b9b83f84b4f1d" />
   </programme>
-  <programme start="20261129000251 +0000" stop="20261129070000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Redifusió</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_RedifusiÃ³_1759910936436" />
-  </programme>
-  <programme start="20261129070000 +0000" stop="20261129074303 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261129003000 +0000" stop="20261129013000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Resum Setmanal - Pla de l'Estany</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261129074303 +0000" stop="20261129080000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Berga, Festa del Foc 2009</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_foc09_1795175770506" />
+  <programme start="20261129013000 +0000" stop="20261129060000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">MusicBox BanyolesTV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261129080000 +0000" stop="20261129082052 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261129060000 +0000" stop="20261129070000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Resum Setmanal - Pla de l'Estany</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
+  </programme>
+  <programme start="20261129070000 +0000" stop="20261129080000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Resum Setmanal - Pla de l'Estany</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
+  </programme>
+  <programme start="20261129080000 +0000" stop="20261129083000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Banyoles Comerç i Turisme</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/ABCT_1715274620664" />
   </programme>
-  <programme start="20261129082052 +0000" stop="20261129083000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Vides de Patum</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_Vides_1764316512821" />
-  </programme>
-  <programme start="20261129083000 +0000" stop="20261129091919 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261129083000 +0000" stop="20261129093000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">L'entrevista - Resum Setmanal</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
-  </programme>
-  <programme start="20261129091919 +0000" stop="20261129093000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Gaudeix la festa</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
   </programme>
   <programme start="20261129093000 +0000" stop="20261129093028 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Temps d'Església</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261129093000 +0000" stop="20261129094938 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261129093000 +0000" stop="20261129100000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Temps d'Església</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261129094938 +0000" stop="20261129100000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Torn de Tarda</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_TDT_1756710332237" />
-  </programme>
-  <programme start="20261129100000 +0000" stop="20261129105022 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261129100000 +0000" stop="20261129113000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Missa de Montserrat</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-69d0a28592244255_1793101900442" />
-  </programme>
-  <programme start="20261129105022 +0000" stop="20261129113000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Bagà, Trobada gegantera (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_baga_1795507579382" />
   </programme>
   <programme start="20261129113000 +0000" stop="20261129113054 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Banyoles Comerç i Turisme</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/ABCT_1715274620664" />
   </programme>
-  <programme start="20261129113054 +0000" stop="20261129120000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Berga, Concert Cobla Marinada</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_marinada_1794990059509" />
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261129124630 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Resum Setmanal - Pla de l'Estany</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
-  </programme>
-  <programme start="20261129124630 +0000" stop="20261129130000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Olvan, La Muussegada 2026</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_muussegada_1795507131294" />
-  </programme>
-  <programme start="20261129130000 +0000" stop="20261129134000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">La Tribu</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/TRIBU_1715274429683" />
-  </programme>
-  <programme start="20261129134000 +0000" stop="20261129140000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">NEX Migdia Cap de setmana - Especial Eleccions Generals 29N</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c844922e54a24d34a67eafd39189e013/Images/9885133efad54f9facab5bd5e07fa7ff" />
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129140328 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Club Natació Banyoles</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cnb_1715274751721" />
-  </programme>
-  <programme start="20261129140328 +0000" stop="20261129143000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Caminant per Catalunya</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d7cb7cccdf3949aaa141036aab7eef48/Images/1d451e78755a4bc2b4c6419bb87ca6b9" />
-  </programme>
-  <programme start="20261129143000 +0000" stop="20261129143338 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261129113000 +0000" stop="20261129120000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Banyoles Comerç i Turisme</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/ABCT_1715274620664" />
   </programme>
-  <programme start="20261129143338 +0000" stop="20261129150000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Tam-Tam</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_TamTam_1792572725225" />
+  <programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Resum Setmanal - Pla de l'Estany</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
+  </programme>
+  <programme start="20261129130000 +0000" stop="20261129140000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">La Tribu</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/TRIBU_1715274429683" />
+  </programme>
+  <programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Club Natació Banyoles</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cnb_1715274751721" />
+  </programme>
+  <programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Banyoles Comerç i Turisme</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/ABCT_1715274620664" />
   </programme>
   <programme start="20261129150000 +0000" stop="20261129150002 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">En Joc</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-20a3d8b6394e4abf_1793101595441" />
   </programme>
-  <programme start="20261129150000 +0000" stop="20261129190020 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261129150000 +0000" stop="20261129193000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">En Joc</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-20a3d8b6394e4abf_1793101595441" />
-  </programme>
-  <programme start="20261129190020 +0000" stop="20261129193000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">L'informatiu Edició cap de setmana</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_InfoCs_1758126982182" />
   </programme>
   <programme start="20261129193000 +0000" stop="20261129193038 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Notícies en Xarxa</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
   </programme>
-  <programme start="20261129193038 +0000" stop="20261129200000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Bagà, Trobada gegantera (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Cach_baga_1795507579382" />
+  <programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Notícies en Xarxa</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
   </programme>
   <programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Resum Setmanal - Pla de l'Estany</title>
@@ -38384,9 +38299,13 @@
     <title lang="es">L'entrevista - Resum Setmanal</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261130003000 +0000" stop="20261130013000 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261130003000 +0000" stop="20261130005854 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Resum Setmanal - Pla de l'Estany</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
+  </programme>
+  <programme start="20261130005854 +0000" stop="20261130013000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Documental 'Confiança cega'</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
   </programme>
   <programme start="20261130013000 +0000" stop="20261130060000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">MusicBox BanyolesTV</title>
@@ -38460,13 +38379,9 @@
     <title lang="es">Al Dia Comarques de Girona</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261130193000 +0000" stop="20261130194500 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261130193000 +0000" stop="20261130200000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Al Dia Comarques de Girona</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
-  </programme>
-  <programme start="20261130194500 +0000" stop="20261130200000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Impuls</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-e5b50a1d47f247c1_1793101934702" />
   </programme>
   <programme start="20261130200000 +0000" stop="20261130203000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
@@ -38836,15 +38751,19 @@
     <title lang="es">Gaudeix la festa</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
   </programme>
-  <programme start="20261129093231 +0000" stop="20261129120848 +0000" channel="Xarxa_TV_Costa_Brava.TV">
+  <programme start="20261129093231 +0000" stop="20261129105202 +0000" channel="Xarxa_TV_Costa_Brava.TV">
     <title lang="es">Concurs de Gossos d'Atura de Torroella de Montgrí</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
   </programme>
-  <programme start="20261129120848 +0000" stop="20261129123210 +0000" channel="Xarxa_TV_Costa_Brava.TV">
+  <programme start="20261129105202 +0000" stop="20261129132809 +0000" channel="Xarxa_TV_Costa_Brava.TV">
+    <title lang="es">No title</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
+  </programme>
+  <programme start="20261129132809 +0000" stop="20261129135131 +0000" channel="Xarxa_TV_Costa_Brava.TV">
     <title lang="es">Resum Setmanal: Castell d'Aro - Platja d'Aro - S'Agaró</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
   </programme>
-  <programme start="20261129123210 +0000" stop="20261129140000 +0000" channel="Xarxa_TV_Costa_Brava.TV">
+  <programme start="20261129135131 +0000" stop="20261129140000 +0000" channel="Xarxa_TV_Costa_Brava.TV">
     <title lang="es">SPi+ TV</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
   </programme>
@@ -54999,6 +54918,16 @@ Eduardo Noda (colaborador externo).</desc>
     <desc lang="es">Programme de l'éditeur invité.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
+  <programme start="20261202011500 +0100" stop="20261202013000 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261202013000 +0100" stop="20261202020000 +0100" channel="Medi1.TV">
+    <title lang="es">Dayf El Tahrir</title>
+    <desc lang="es">Programme de l'éditeur invité.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
   <programme start="20261129013000 +0100" stop="20261129020000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El tarot de Rosi Vilas</title>
     <desc lang="es">Rosi Vilas responde en directo a las consultas de los televidentes.</desc>
@@ -55380,6 +55309,11 @@ Eduardo Noda (colaborador externo).</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
   <programme start="20261202000000 +0100" stop="20261202010000 +0100" channel="TELEVIGO.TV">
+    <title lang="es">Mejor llama a galán</title>
+    <desc lang="es">Si te estabas preguntando qué ocurre cuando juntas la pasión, el análisis y la verdad sin filtros en un mismo plató, la respuesta es clara: Mejor Llama a Galán. Miguel Galán se pone al frente de un formato donde el deporte no se cuenta, se debate. Un espacio donde las opiniones no son susurros, sino argumentos de los que te enganchan a la silla. No es solo fútbol o baloncesto; son las entrañas del deporte analizadas por quienes realmente saben de.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
+  </programme>
+  <programme start="20261202010000 +0100" stop="20261202020000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Mejor llama a galán</title>
     <desc lang="es">Si te estabas preguntando qué ocurre cuando juntas la pasión, el análisis y la verdad sin filtros en un mismo plató, la respuesta es clara: Mejor Llama a Galán. Miguel Galán se pone al frente de un formato donde el deporte no se cuenta, se debate. Un espacio donde las opiniones no son susurros, sino argumentos de los que te enganchan a la silla. No es solo fútbol o baloncesto; son las entrañas del deporte analizadas por quienes realmente saben de.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
@@ -57248,59 +57182,58 @@ Eduardo Noda (colaborador externo).</desc>
     <title lang="eu">Helmuga</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/45ada308-0144-4b36-af00-160e64881524.jpg" />
   </programme>
-  <programme start="20261129104501 +0000" stop="20261129115545 +0000" channel="ETB1ON.TV">
+  <programme start="20261129104501 +0000" stop="20261129113215 +0000" channel="ETB1ON.TV">
     <title lang="eu">Pilota: Emakume Master Cup</title>
     <sub-title lang="eu">4 1/2 Txapelketa 2026: Finarlediak</sub-title>
     <desc lang="eu">1. finalerdia: Ibarrola-Zabaleta. 2. finalerdia: Gaminde-Aldai.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7c0f24e-fe14-409a-a27d-fde57086b42c.jpg" />
   </programme>
-  <programme start="20261129115545 +0000" stop="20261129115728 +0000" channel="ETB1ON.TV">
+  <programme start="20261129113215 +0000" stop="20261129113358 +0000" channel="ETB1ON.TV">
     <title lang="eu">Publiko denaren bila</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8d7a68a3-9d2f-4051-8328-830dbffb1979.jpg" />
   </programme>
-  <programme start="20261129115728 +0000" stop="20261129125806 +0000" channel="ETB1ON.TV">
+  <programme start="20261129113358 +0000" stop="20261129122826 +0000" channel="ETB1ON.TV">
     <title lang="eu">Pilota: Emakume Master Cup</title>
     <sub-title lang="eu">4 1/2 Txapelketa 2026: Finarlediak</sub-title>
     <desc lang="eu">1. finalerdia: Ibarrola-Zabaleta. 2. finalerdia: Gaminde-Aldai.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7c0f24e-fe14-409a-a27d-fde57086b42c.jpg" />
   </programme>
-  <programme start="20261129125806 +0000" stop="20261129131005 +0000" channel="ETB1ON.TV">
-    <title lang="eu">EITB Kultura Erreportajeak</title>
-    <sub-title lang="eu">Eñaut Elorrieta, mantso bizkortuz</sub-title>
-    <desc lang="eu">Gelditzeko gonbidapena luzatu digu Eñaut Elorrietak. `Festina Lente¿ azken lana aurkeztu digu; bere hitzetan inoiz bizi duen sormen prozesurik berezienaren emaitza.</desc>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/6db2e2a9-0c10-4680-bf72-357907e50fdf.jpg" />
+  <programme start="20261129122826 +0000" stop="20261129125818 +0000" channel="ETB1ON.TV">
+    <title lang="eu">Abenturaroa</title>
+    <sub-title lang="eu">Abenturaroa 29</sub-title>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/8832e8b7-9caa-4fc3-8134-9b9f9e1a6a9f.jpg" />
   </programme>
-  <programme start="20261129131005 +0000" stop="20261129134505 +0000" channel="ETB1ON.TV">
+  <programme start="20261129125818 +0000" stop="20261129133318 +0000" channel="ETB1ON.TV">
     <title lang="eu">Gaur egun</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/88254b05-255d-4dfc-af13-6a01ac8207a5.jpg" />
   </programme>
-  <programme start="20261129134505 +0000" stop="20261129140202 +0000" channel="ETB1ON.TV">
+  <programme start="20261129133318 +0000" stop="20261129135015 +0000" channel="ETB1ON.TV">
     <title lang="eu">Kirolak</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/7813dbe0-44f2-4ff7-bce6-53980c97ab64.jpg" />
   </programme>
-  <programme start="20261129140202 +0000" stop="20261129141552 +0000" channel="ETB1ON.TV">
+  <programme start="20261129135015 +0000" stop="20261129140406 +0000" channel="ETB1ON.TV">
     <title lang="eu">Eguraldia</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/3a014803-b97f-44e4-9fe7-626321923fe6.jpg" />
   </programme>
-  <programme start="20261129141552 +0000" stop="20261129151723 +0000" channel="ETB1ON.TV">
+  <programme start="20261129140406 +0000" stop="20261129150536 +0000" channel="ETB1ON.TV">
     <title lang="eu">Hitzetik Hortzera</title>
     <sub-title lang="eu">Leire Retegi, Maddi Soroa eta Ixak Arruti</sub-title>
     <desc lang="eu">Doinuek ezinbesteko lekua dute bertsolaritzan, eta txapelketak ere doinu berriak plazaratzeko abagunea eskaintzen du. Aste honetako Hitzetik Hortzeran Leire Retegi eta Maddi Soroa Doinutegi batzordeko kideak elkarrizketatuko dira eta Ixak Arruti musikaria ere, hainbat bertsolariri doinuak egiteagatik.   Bestalde, txapelketako Gasteizko finalaurrekoko bertsoaldiek osatuko dute programa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/3a341ec5-a345-4789-b732-9a53b9adfd4d.jpg" />
   </programme>
-  <programme start="20261129151723 +0000" stop="20261129162818 +0000" channel="ETB1ON.TV">
+  <programme start="20261129150536 +0000" stop="20261129161632 +0000" channel="ETB1ON.TV">
     <title lang="eu">Kirol Herri:</title>
     <sub-title lang="eu">Kirol Herri: 3. jardunaldia</sub-title>
     <desc lang="eu">Zumaia.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/63804b38-de65-4095-b973-ef0f751c4783.jpg" />
   </programme>
-  <programme start="20261129162818 +0000" stop="20261129184046 +0000" channel="ETB1ON.TV">
-    <title lang="eu">Pilota; ETB Kantxa</title>
+  <programme start="20261129161632 +0000" stop="20261129182859 +0000" channel="ETB1ON.TV">
+    <title lang="eu">Pilota: ETB Kantxa</title>
     <sub-title lang="eu">Binakako Txapelketa: 1. jardunaldia</sub-title>
     <desc lang="eu">A seriea: Jaka-Mariezkurrena II/Laso-Landa. B seriea: Senar-Eskiroz/Zubizarreta IV-Imaz. Beotibar, Tolosa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/f25d542c-1811-45da-9e9b-66f1f9c2c92c.jpg" />
   </programme>
-  <programme start="20261129184046 +0000" stop="20261129184500 +0000" channel="ETB1ON.TV">
+  <programme start="20261129182859 +0000" stop="20261129184500 +0000" channel="ETB1ON.TV">
     <title lang="eu">Dragoi bola</title>
     <sub-title lang="eu">Dragoi Bolak Ostu Egin Dituzte</sub-title>
     <desc lang="eu">Pilafen taldea Dragoiaren bola guztiak lapurtzen ditu, bat izan ezik. Goku eta bere taldea  Enperadorearen jauregian daude Dragoi Bolak berreskuratzeko.</desc>
@@ -58601,13 +58534,95 @@ Eduardo Noda (colaborador externo).</desc>
     <desc lang="eu">Aireportuko turistak, ikerketa taldea, Ertzain sekretua, jarduera fisiko berriak...</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/a6ee245d-512a-43d7-9442-fb619403c70b.png" />
   </programme>
-  <programme start="20261129104500 +0000" stop="20261129161840 +0000" channel="ETBON_Oca1">
+  <programme start="20261130190935 +0000" stop="20261130200204 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">34. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Botika berria, bideoklip musikala, arbitroen greba, sare elektrikoa, Athletic...</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/6ed9437a-84e0-45ee-afe1-c55fed8e7de7.png" />
+  </programme>
+  <programme start="20261130200204 +0000" stop="20261130205216 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">1. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Gabonak.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/e5c1f167-76b4-487c-965e-ea45fb19c913.png" />
+  </programme>
+  <programme start="20261130205216 +0000" stop="20261130214232 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">2. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Gabonak eta gero....</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/b1dd5bd7-5c3e-4b61-8e90-e5378e5afa7a.png" />
+  </programme>
+  <programme start="20261130214232 +0000" stop="20261130223243 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">3. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Tinder, ustelkeria eta politika.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/d163410d-4167-497e-b1ec-fc5cae99e71f.png" />
+  </programme>
+  <programme start="20261130223243 +0000" stop="20261130232311 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">4. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Urtarrileko aldapa, politika eta danborrada.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/9f26654d-5379-4bbd-b0ce-7fd000c45111.png" />
+  </programme>
+  <programme start="20261130232311 +0000" stop="20261201001226 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">5. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Narcos, euskal ate birakariak, Goretti ile-apaintzaile abertzalea, ETAren komunikatua, nola ligatzen den orain eta lehen, independentzia, euskara...</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/37c62e83-dfae-44d3-99ca-9b25f2a7a52f.png" />
+  </programme>
+  <programme start="20261201001226 +0000" stop="20261201010232 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">6. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Sketch zehatzak: deskargatzeko eremuak, urtarrileko luxuen inguruko kexak, banderekin aberasten den ile-apaintzailea, entzuten besterik ez duen gizona, ondasunik gabeko testamentua, etxebizitzako oiloak, etxetzar ezkutua zozkatzen duen loteria, kopilotu obsesiboa, Athletic–Real bikotea, diskoteka abandonatuetako esplorazioak eta hildakoa medikuarengana eramaten duen familia.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/5ca8e84d-20c2-4266-bea1-959778fdbc2b.png" />
+  </programme>
+  <programme start="20261201010232 +0000" stop="20261201015211 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">7. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Sketch umoristikoen bilduma bat da, eguneroko egoera eta arazoak modu exageratu eta satirikoan erakusten dituena: etxebizitza arazoak, hezkuntza, teknologia, araudi bitxiak eta reality muturrekoak. Goretti eta Jonan bezalako pertsonaia errepikakorrak agertzen dira, baita parodia politikoak eta egoera surrealistak ere. Sketch bakoitzak gizarte kritika arina eta umore absurdoa uztartzen ditu, burokrazia, adimen artifiziala, Gabonak, politika eta harreman pertsonalak umorez tratatuz.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/ab25740b-0136-4c3f-ba21-251542417418.png" />
+  </programme>
+  <programme start="20261201015211 +0000" stop="20261201024239 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">8. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">2026ko gai sozial, politiko eta kulturalak umore satirikoarekin eta egoera exageratuekin erakusten dituen sketch bilduma da: feminismoaren inguruko eztabaidak, alokairuaren prezioa, burokrazia, osasun-arazoak eta kanpaina politiko absurduek protagonismoa dute. Pertsonaia ezagun eta programen parodiak agertzen dira, baita lehiaketa faltsuak eta sareetako fenomenoak ere. Gorettiren hariak sentimendu abertzalea mendian kargatzearen ideia lantzen du, eta Jonan eta Txoriren istorioak Polizia Nazionalarekin lotutako identitate-gatazka barregarri batean jarraitzen du.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/586bb842-e03a-4bb6-b2b2-731fce79e24b.png" />
+  </programme>
+  <programme start="20261201024239 +0000" stop="20261201033224 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">9. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Programak eguneroko egoerak eta gaurkotasuneko gaiak parodiatzen dituen sketx sorta eskaintzen du: ekaitzpeko lehiaketa xelebreak, supermerkatuetako prezioak edo Osakidetzako hitzordua lortzeko scape room-a. Imitazioak ere badaude, Equipo de Investigación eta Cuarto Milenio bezalako formatuak barne, baita herrira bizitzera joan diren Jonan eta Txoriren gorabeherak ere. Umorez jorratzen dira moda, janari-aplikazioak, zerga-kanpainak, tradizioak eta gastronomia-lehiaketak, eta baita gatazka politiko, laboral eta auzokideen arteko tirabirak ere.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/39e1e2e2-b852-4189-a1cb-b39802888537.png" />
+  </programme>
+  <programme start="20261201033224 +0000" stop="20261201042238 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">10. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Programak gaurkotasun sozial eta politikoa parodiatzen duten sketchak biltzen ditu: okupa-auziak, auzokideen gatazkak, arazo ekonomikoak, influencer mundua eta tentsio ideologikoak. Eguneroko bizitzaren satirak ere badira —tabernak, teknologia, Correos, oposizioak edo gastronomia—, Goretti eta Jonan bezalako pertsonaia errepikakorren bidez umore absurdoan oinarrituta. Halaber, kultur eta kirol fenomenoak jorratzen ditu, reggaetoitik realityetara eta euskal derbitik burokraziara arte.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/7030ef4a-d6fa-493f-8f49-361e1aa1cdd7.png" />
+  </programme>
+  <programme start="20261201042238 +0000" stop="20261201051329 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">11. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <desc lang="eu">Programak eguneroko bizitza eta euskal aktualitatea parodiatzen dituzten sketchak biltzen ditu: pentsamendu intrusiboak, erakundeetako absurdotasunak, ikerketa ezinezkoak eta gizarte-egoera puztuak. 8M, osasun-sistema, ekonomia, burokrazia, komunikabideak eta elkarbizitza bezalako gaiak satirizatzen dira. Goretti eta Jonan bezalako pertsonaiak berriro agertzen dira istorio berrietan, eta AA, polizia, turismoa, futbola eta politika ere umorez lantzen dira. Tonuak kritika, kostunbrismoa eta surrealismoa uztartzen ditu.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/38e19e34-49fa-4503-a999-85bc854be237.png" />
+  </programme>
+  <programme start="20261201051329 +0000" stop="20261201060712 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">12. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/7ee83412-930e-460a-be3b-b00cdf1b3812.png" />
+  </programme>
+  <programme start="20261201060712 +0000" stop="20261201070032 +0000" channel="ETBON_VayaSemanita.TV">
+    <title lang="eu">13. atala</title>
+    <sub-title lang="eu">Vaya Semanita</sub-title>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/1535992c-dbd8-4e6b-a6e2-89cf5e0ef9ff.png" />
+  </programme>
+  <programme start="20261129104500 +0000" stop="20261129160500 +0000" channel="ETBON_Oca1">
     <title lang="eu">Pilota: Emakume Master Cup</title>
     <sub-title lang="eu">4 1/2 Txapelketa 2026: Finarlediak</sub-title>
     <desc lang="eu">1. finalerdia: Ibarrola-Zabaleta. 2. finalerdia: Gaminde-Aldai.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7c0f24e-fe14-409a-a27d-fde57086b42c.jpg" />
   </programme>
-  <programme start="20261129161840 +0000" stop="20261130213500 +0000" channel="ETBON_Oca1">
+  <programme start="20261129160500 +0000" stop="20261130213500 +0000" channel="ETBON_Oca1">
     <title lang="eu">Pilota; ETB Kantxa</title>
     <sub-title lang="eu">Binakako Txapelketa: 1. jardunaldia</sub-title>
     <desc lang="eu">A seriea: Jaka-Mariezkurrena II/Laso-Landa. B seriea: Senar-Eskiroz/Zubizarreta IV-Imaz. Beotibar, Tolosa.</desc>
@@ -63752,490 +63767,430 @@ Eduardo Noda (colaborador externo).</desc>
     <desc lang="es">Emisión de SHERLOCK HOLMES</desc>
     <icon src="https://i.ibb.co/d4R5YSSN/ALMERIA-24-TV.jpg" />
   </programme>
-  <programme start="20261129120404 +0100" stop="20261129123744 +0100" channel="TUYA.TV">
-    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
-    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
-  </programme>
-  <programme start="20261129123744 +0100" stop="20261129130602 +0100" channel="TUYA.TV">
-    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
-    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
-  </programme>
-  <programme start="20261129130602 +0100" stop="20261129134139 +0100" channel="TUYA.TV">
-    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
-    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
-  </programme>
-  <programme start="20261129134139 +0100" stop="20261129141829 +0100" channel="TUYA.TV">
-    <title lang="es">ZAGALILLOS</title>
-    <desc lang="es">P01 - El programa con más inocencia y verdad de toda la televisión. Nuestros Zagalillos nos cuentan cómo ven el mundo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/zagalillos.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261129141829 +0100" stop="20261129145016 +0100" channel="TUYA.TV">
-    <title lang="es">COMO LA VIDA (T3)</title>
-    <desc lang="es">Programa 10 - Temporada 3 - Testimonios inspiradores de lucha y superación. Cada semana, dos nuevas historias anónimas que nos enseña que hay múltiples formas de vivir la vida.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/comolavida.jpg?v=1784716107" />
-  </programme>
-  <programme start="20261129145016 +0100" stop="20261129150248 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261129150248 +0100" stop="20261129155827 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, la apnea y el subconsciente; los vecinos de la plaza América de Conil; y la historia del río Iro y sus puentes.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261129155827 +0100" stop="20261129163445 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CONIL CF</title>
-    <desc lang="es">Hoy, Goyo Iglesias analiza el último partido del Conil CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261129163445 +0100" stop="20261129171511 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CHICLANA CF</title>
-    <desc lang="es">Hoy, analizamos el último partido del Chiclana CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261129171511 +0100" stop="20261129173354 +0100" channel="TUYA.TV">
-    <title lang="es">QUÉ BASTINAZO</title>
-    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
-  </programme>
-  <programme start="20261129173354 +0100" stop="20261129174810 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261129174810 +0100" stop="20261129175445 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Ayuntamiento exige un ascensor para el CEIP Tierno Galván a la Junta de Andalucía.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129175445 +0100" stop="20261129180254 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Partido Popular visita Fuente Amarga y pone de manifiesto la necesidad de apoyar a las PYMES y autónomos.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129180254 +0100" stop="20261129181339 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Presentación del segundo plan de salud municipal.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129181339 +0100" stop="20261129181931 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El día mundial de las personas sin techo, la APDHA lamenta las politicas de atención a estas personas en Chiclana.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129181931 +0100" stop="20261129183223 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Teatro Moderno apuesta por una amplia programación cultural dedica a la Navidad y hoy se anunciaba los espectáculos que la componen.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129183223 +0100" stop="20261129183924 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Reunión de María Márquez y Juan Cornejo con los vecinos de la plataforma Depur-Ahora para analizar la situación en la que se encuentra el proyecto de la nueva depuradora.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129183924 +0100" stop="20261129185901 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Visita a la barriada República Domicana y reclamaciones del PSOE.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129185901 +0100" stop="20261129195442 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, la apnea y el subconsciente; los vecinos de la plaza América de Conil; y la historia del río Iro y sus puentes.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261129195442 +0100" stop="20261129203206 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CONIL CF</title>
-    <desc lang="es">Hoy, Goyo Iglesias analiza el último partido del Conil CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261129203206 +0100" stop="20261129211210 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CHICLANA CF</title>
-    <desc lang="es">Hoy, analizamos el último partido del Chiclana CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261129211210 +0100" stop="20261129213239 +0100" channel="TUYA.TV">
-    <title lang="es">QUÉ BASTINAZO</title>
-    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
-  </programme>
-  <programme start="20261129213239 +0100" stop="20261129214513 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261129214513 +0100" stop="20261129215559 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Presentación del segundo plan de salud municipal.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129215559 +0100" stop="20261129220233 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Ayuntamiento exige un ascensor para el CEIP Tierno Galván a la Junta de Andalucía.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129220233 +0100" stop="20261129220825 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El día mundial de las personas sin techo, la APDHA lamenta las politicas de atención a estas personas en Chiclana.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129220825 +0100" stop="20261129222116 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Teatro Moderno apuesta por una amplia programación cultural dedica a la Navidad y hoy se anunciaba los espectáculos que la componen.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129222116 +0100" stop="20261129222926 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Partido Popular visita Fuente Amarga y pone de manifiesto la necesidad de apoyar a las PYMES y autónomos.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129222926 +0100" stop="20261129224618 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Visita a la barriada República Domicana y reclamaciones del PSOE.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129224618 +0100" stop="20261129225539 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Reunión de María Márquez y Juan Cornejo con los vecinos de la plataforma Depur-Ahora para analizar la situación en la que se encuentra el proyecto de la nueva depuradora.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261129225539 +0100" stop="20261129235837 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, la apnea y el subconsciente; los vecinos de la plaza América de Conil; y la historia del río Iro y sus puentes.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261129235837 +0100" stop="20261130002902 +0100" channel="TUYA.TV">
-    <title lang="es">EL MERCADO</title>
-    <desc lang="es">P11 - Recorre nuestros mercados con Raquel Ramírez. Consejos, precios, recetas y mucho más.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/elmercado.jpg?v=1784716108" />
-  </programme>
-  <programme start="20261130002902 +0100" stop="20261130010749 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 09: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130010749 +0100" stop="20261130014802 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 10 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130014802 +0100" stop="20261130020107 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261130020107 +0100" stop="20261130021153 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Presentación del segundo plan de salud municipal.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130021153 +0100" stop="20261130021827 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Ayuntamiento exige un ascensor para el CEIP Tierno Galván a la Junta de Andalucía.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130021827 +0100" stop="20261130022419 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El día mundial de las personas sin techo, la APDHA lamenta las politicas de atención a estas personas en Chiclana.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130022419 +0100" stop="20261130023710 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Teatro Moderno apuesta por una amplia programación cultural dedica a la Navidad y hoy se anunciaba los espectáculos que la componen.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130023710 +0100" stop="20261130024519 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Partido Popular visita Fuente Amarga y pone de manifiesto la necesidad de apoyar a las PYMES y autónomos.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130024519 +0100" stop="20261130030212 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Visita a la barriada República Domicana y reclamaciones del PSOE.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130030212 +0100" stop="20261130031113 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Reunión de María Márquez y Juan Cornejo con los vecinos de la plataforma Depur-Ahora para analizar la situación en la que se encuentra el proyecto de la nueva depuradora.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130031113 +0100" stop="20261130031522 +0100" channel="TUYA.TV">
-    <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
-    <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 06. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
-  </programme>
-  <programme start="20261130031522 +0100" stop="20261130041105 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, la apnea y el subconsciente; los vecinos de la plaza América de Conil; y la historia del río Iro y sus puentes.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261130041105 +0100" stop="20261130043125 +0100" channel="TUYA.TV">
-    <title lang="es">QUÉ BASTINAZO</title>
-    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
-  </programme>
-  <programme start="20261130043125 +0100" stop="20261130050732 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CONIL CF</title>
-    <desc lang="es">Hoy, Goyo Iglesias analiza el último partido del Conil CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261130050732 +0100" stop="20261130054839 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CHICLANA CF</title>
-    <desc lang="es">Hoy, analizamos el último partido del Chiclana CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261130054839 +0100" stop="20261130063122 +0100" channel="TUYA.TV">
+  <programme start="20261129134842 +0100" stop="20261129143001 +0100" channel="TUYA.TV">
     <title lang="es">ZAGALILLOS</title>
     <desc lang="es">P10 - El programa con más inocencia y verdad de toda la televisión. Nuestros Zagalillos nos cuentan cómo ven el mundo.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/zagalillos.jpg?v=1784716112" />
   </programme>
-  <programme start="20261130063122 +0100" stop="20261130064411 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
+  <programme start="20261129143001 +0100" stop="20261129144406 +0100" channel="TUYA.TV">
+    <title lang="es">TUYA NOTICIAS - RESUMEN SEMANAL</title>
+    <desc lang="es">Las noticias más destacadas de la semana para que estés informado de todo lo que ocurre en Chiclana y la comarca de la Janda.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
   </programme>
-  <programme start="20261130064411 +0100" stop="20261130065046 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Ayuntamiento exige un ascensor para el CEIP Tierno Galván a la Junta de Andalucía.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  <programme start="20261129144406 +0100" stop="20261129151855 +0100" channel="TUYA.TV">
+    <title lang="es">AQUÍ HAY TEMA</title>
+    <desc lang="es">P22 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
   </programme>
-  <programme start="20261130065046 +0100" stop="20261130065637 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El día mundial de las personas sin techo, la APDHA lamenta las politicas de atención a estas personas en Chiclana.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130065637 +0100" stop="20261130070723 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Presentación del segundo plan de salud municipal.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130070723 +0100" stop="20261130072415 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Visita a la barriada República Domicana y reclamaciones del PSOE.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130072415 +0100" stop="20261130073224 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Partido Popular visita Fuente Amarga y pone de manifiesto la necesidad de apoyar a las PYMES y autónomos.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130073224 +0100" stop="20261130073925 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CONIL: Reunión de María Márquez y Juan Cornejo con los vecinos de la plataforma Depur-Ahora para analizar la situación en la que se encuentra el proyecto de la nueva depuradora.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130073925 +0100" stop="20261130075551 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: El Teatro Moderno apuesta por una amplia programación cultural dedica a la Navidad y hoy se anunciaba los espectáculos que la componen.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130075551 +0100" stop="20261130081551 +0100" channel="TUYA.TV">
+  <programme start="20261129151855 +0100" stop="20261129154145 +0100" channel="TUYA.TV">
     <title lang="es">QUÉ BASTINAZO</title>
     <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
   </programme>
-  <programme start="20261130081551 +0100" stop="20261130084541 +0100" channel="TUYA.TV">
+  <programme start="20261129154145 +0100" stop="20261129163019 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261129163019 +0100" stop="20261129165843 +0100" channel="TUYA.TV">
+    <title lang="es">CHICLANA EN NAVIDAD 2026</title>
+    <desc lang="es">Especial con motivo de la inauguración del alumbrado extraordinario de Navidad en Chiclana.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
+  </programme>
+  <programme start="20261129165843 +0100" stop="20261129173443 +0100" channel="TUYA.TV">
+    <title lang="es">CHICLANA EN NAVIDAD 2026</title>
+    <desc lang="es">Especial con motivo de la inauguración del alumbrado extraordinario de Navidad en Chiclana.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
+  </programme>
+  <programme start="20261129173443 +0100" stop="20261129175743 +0100" channel="TUYA.TV">
+    <title lang="es">CHICLANA EN NAVIDAD 2026</title>
+    <desc lang="es">Especial con motivo de la inauguración del alumbrado extraordinario de Navidad en Chiclana.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
+  </programme>
+  <programme start="20261129175743 +0100" stop="20261129183011 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261129183011 +0100" stop="20261129192721 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, la navidad de Chiclana y un pregón con historia; y las primeras declaraciones de Antonia Alba tras su salida del gobierno conileño.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261129192721 +0100" stop="20261129200638 +0100" channel="TUYA.TV">
+    <title lang="es">AL FRESQUITO</title>
+    <desc lang="es">T02.P10 - Toma el fresco con Fernando Santes y Rocío F Villarejo en el programa donde puede pasar cualquier cosa.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/alfresquito.jpg?v=1784716106" />
+  </programme>
+  <programme start="20261129200638 +0100" stop="20261129203702 +0100" channel="TUYA.TV">
     <title lang="es">POR DENTRO</title>
     <desc lang="es">P02 - ¿Cómo trabajan? ¿Cuánto cuesta hacer un producto? ¿Sabes el número de empleados que se generan las empresas de nuestras localidades? Datos como estos se revelan cada semana en POR DENTRO, con Raquel Ramírez.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/pordentro.jpg?v=1784716110" />
   </programme>
-  <programme start="20261130084541 +0100" stop="20261130092355 +0100" channel="TUYA.TV">
-    <title lang="es">AQUÍ HAY TEMA</title>
-    <desc lang="es">P21 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
-  </programme>
-  <programme start="20261130092355 +0100" stop="20261130092841 +0100" channel="TUYA.TV">
-    <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
-    <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 05. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
-  </programme>
-  <programme start="20261130092841 +0100" stop="20261130101722 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261130101722 +0100" stop="20261130104709 +0100" channel="TUYA.TV">
-    <title lang="es">LAS DEL CLUB</title>
-    <desc lang="es">LAS DEL CLUB 04 - La edad - Sin pelo en la lengua, así es el podcast en el que cada semana Fernando Santes se sienta con mujeres para hablar en clave femenina.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/lasdelclub.jpg?v=1784716109" />
-  </programme>
-  <programme start="20261130104709 +0100" stop="20261130112019 +0100" channel="TUYA.TV">
-    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
-    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
-  </programme>
-  <programme start="20261130112019 +0100" stop="20261130114734 +0100" channel="TUYA.TV">
-    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
-    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
-  </programme>
-  <programme start="20261130114734 +0100" stop="20261130122306 +0100" channel="TUYA.TV">
-    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
-    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
-  </programme>
-  <programme start="20261130122306 +0100" stop="20261130130049 +0100" channel="TUYA.TV">
-    <title lang="es">OTROS TIEMPOS</title>
-    <desc lang="es">Episodio 04 - Las fiestas. Nuestros mayores nos cuentan experiencias del pasado y cómo viven el presente. Un programa realizado en colaboración con la residencia Novo Sancti Petri.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/otrostiempos.jpg?v=1792079589" />
-  </programme>
-  <programme start="20261130130049 +0100" stop="20261130132907 +0100" channel="TUYA.TV">
-    <title lang="es">COMO LA VIDA (T3)</title>
-    <desc lang="es">Programa 06 - Temporada 3 - Testimonios inspiradores de lucha y superación. Cada semana, dos nuevas historias anónimas que nos enseña que hay múltiples formas de vivir la vida.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/comolavida.jpg?v=1784716107" />
-  </programme>
-  <programme start="20261130132907 +0100" stop="20261130135714 +0100" channel="TUYA.TV">
-    <title lang="es">COMO LA VIDA</title>
-    <desc lang="es">Programa 09 - Un programa de testimonios anónimos, historias de lucha y superación.  Cada semana, dos casos diferentes que inspiran a la audiencia.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/comolavida.jpg?v=1784716107" />
-  </programme>
-  <programme start="20261130135714 +0100" stop="20261130141037 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261130141037 +0100" stop="20261130145902 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261130145902 +0100" stop="20261130153107 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130153107 +0100" stop="20261130161408 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130161408 +0100" stop="20261130162709 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261130162709 +0100" stop="20261130164500 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Antonio Sanz visita la explanada del próximo centro de salud de Vejer y anuncia el inicio de la obras.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130164500 +0100" stop="20261130164902 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: El alcalde de Vejer explica la situación que se vive en la calle Monjas donde esta mañana se ha producido un socavón de grandes dimensiones.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130164902 +0100" stop="20261130170145 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Presentación del cartel del Belén Viviente del grupo scout y anuncio de algunas actividades de la programación de Navidad.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130170145 +0100" stop="20261130174946 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261130174946 +0100" stop="20261130182224 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130182224 +0100" stop="20261130190515 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130190515 +0100" stop="20261130191813 +0100" channel="TUYA.TV">
-    <title lang="es">TUYA NOTICIAS</title>
-    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
-  </programme>
-  <programme start="20261130191813 +0100" stop="20261130193604 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Antonio Sanz visita la explanada del próximo centro de salud de Vejer y anuncia el inicio de la obras.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130193604 +0100" stop="20261130194006 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: El alcalde de Vejer explica la situación que se vive en la calle Monjas donde esta mañana se ha producido un socavón de grandes dimensiones.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130194006 +0100" stop="20261130195315 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Presentación del cartel del Belén Viviente del grupo scout y anuncio de algunas actividades de la programación de Navidad.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
-  <programme start="20261130195315 +0100" stop="20261130204157 +0100" channel="TUYA.TV">
-    <title lang="es">MÁS DE CERCA</title>
-    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
-  </programme>
-  <programme start="20261130204157 +0100" stop="20261130211405 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130211405 +0100" stop="20261130215558 +0100" channel="TUYA.TV">
-    <title lang="es">GENTE AUTÉNTICA</title>
-    <desc lang="es">Programa 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
-  </programme>
-  <programme start="20261130215558 +0100" stop="20261130223240 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CONIL CF</title>
-    <desc lang="es">Hoy, Goyo Iglesias analiza el último partido del Conil CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261130223240 +0100" stop="20261130231226 +0100" channel="TUYA.TV">
-    <title lang="es">DENTRO DEL ÁREA EDICIÓN CHICLANA CF</title>
-    <desc lang="es">Hoy, analizamos el último partido del Chiclana CF.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
-  </programme>
-  <programme start="20261130231226 +0100" stop="20261130233302 +0100" channel="TUYA.TV">
+  <programme start="20261129203702 +0100" stop="20261129205924 +0100" channel="TUYA.TV">
     <title lang="es">QUÉ BASTINAZO</title>
     <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
   </programme>
-  <programme start="20261130233302 +0100" stop="20261201001154 +0100" channel="TUYA.TV">
-    <title lang="es">AQUÍ HAY TEMA</title>
-    <desc lang="es">P21 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
+  <programme start="20261129205924 +0100" stop="20261129213055 +0100" channel="TUYA.TV">
+    <title lang="es">COMO LA VIDA</title>
+    <desc lang="es">Programa 10 - Un programa de testimonios anónimos, historias de lucha y superación.  Cada semana, dos casos diferentes que inspiran a la audiencia.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/comolavida.jpg?v=1784716107" />
   </programme>
-  <programme start="20261201001154 +0100" stop="20261201010055 +0100" channel="TUYA.TV">
+  <programme start="20261129213055 +0100" stop="20261129214224 +0100" channel="TUYA.TV">
+    <title lang="es">TUYA NOTICIAS - RESUMEN SEMANAL</title>
+    <desc lang="es">Las noticias más destacadas de la semana para que estés informado de todo lo que ocurre en Chiclana y la comarca de la Janda.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
+  </programme>
+  <programme start="20261129214224 +0100" stop="20261129223647 +0100" channel="TUYA.TV">
     <title lang="es">MÁS DE CERCA</title>
     <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
   </programme>
-  <programme start="20261201010055 +0100" stop="20261201011351 +0100" channel="TUYA.TV">
+  <programme start="20261129223647 +0100" stop="20261129231533 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 09: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261129231533 +0100" stop="20261129235546 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 10 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261129235546 +0100" stop="20261130000852 +0100" channel="TUYA.TV">
     <title lang="es">TUYA NOTICIAS</title>
     <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
   </programme>
-  <programme start="20261201011351 +0100" stop="20261201013142 +0100" channel="TUYA.TV">
+  <programme start="20261130000852 +0100" stop="20261130001937 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Antonio Sanz visita la explanada del próximo centro de salud de Vejer y anuncia el inicio de la obras.</desc>
+    <desc lang="es">#CONIL: Presentación del segundo plan de salud municipal.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
   </programme>
-  <programme start="20261201013142 +0100" stop="20261201013543 +0100" channel="TUYA.TV">
+  <programme start="20261130001937 +0100" stop="20261130002611 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: El alcalde de Vejer explica la situación que se vive en la calle Monjas donde esta mañana se ha producido un socavón de grandes dimensiones.</desc>
+    <desc lang="es">#CHICLANA: El Ayuntamiento exige un ascensor para el CEIP Tierno Galván a la Junta de Andalucía.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
   </programme>
-  <programme start="20261201013543 +0100" stop="20261201014851 +0100" channel="TUYA.TV">
+  <programme start="20261130002611 +0100" stop="20261130003203 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
-    <desc lang="es">#VEJER: Presentación del cartel del Belén Viviente del grupo scout y anuncio de algunas actividades de la programación de Navidad.</desc>
+    <desc lang="es">#CHICLANA: El día mundial de las personas sin techo, la APDHA lamenta las politicas de atención a estas personas en Chiclana.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
   </programme>
-  <programme start="20261201014851 +0100" stop="20261201022641 +0100" channel="TUYA.TV">
+  <programme start="20261130003203 +0100" stop="20261130004455 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CHICLANA: El Teatro Moderno apuesta por una amplia programación cultural dedica a la Navidad y hoy se anunciaba los espectáculos que la componen.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130004455 +0100" stop="20261130005304 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CHICLANA: El Partido Popular visita Fuente Amarga y pone de manifiesto la necesidad de apoyar a las PYMES y autónomos.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130005304 +0100" stop="20261130010956 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Visita a la barriada República Domicana y reclamaciones del PSOE.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130010956 +0100" stop="20261130011858 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CONIL: Reunión de María Márquez y Juan Cornejo con los vecinos de la plataforma Depur-Ahora para analizar la situación en la que se encuentra el proyecto de la nueva depuradora.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130011858 +0100" stop="20261130012307 +0100" channel="TUYA.TV">
+    <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
+    <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 06. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
+  </programme>
+  <programme start="20261130012307 +0100" stop="20261130021850 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, la apnea y el subconsciente; los vecinos de la plaza América de Conil; y la historia del río Iro y sus puentes.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261130021850 +0100" stop="20261130023910 +0100" channel="TUYA.TV">
+    <title lang="es">QUÉ BASTINAZO</title>
+    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
+  </programme>
+  <programme start="20261130023910 +0100" stop="20261130031517 +0100" channel="TUYA.TV">
+    <title lang="es">DENTRO DEL ÁREA EDICIÓN CONIL CF</title>
+    <desc lang="es">Hoy, Goyo Iglesias analiza el último partido del Conil CF.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
+  </programme>
+  <programme start="20261130031517 +0100" stop="20261130035623 +0100" channel="TUYA.TV">
+    <title lang="es">DENTRO DEL ÁREA EDICIÓN CHICLANA CF</title>
+    <desc lang="es">Hoy, analizamos el último partido del Chiclana CF.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
+  </programme>
+  <programme start="20261130035623 +0100" stop="20261130043907 +0100" channel="TUYA.TV">
+    <title lang="es">ZAGALILLOS</title>
+    <desc lang="es">P10 - El programa con más inocencia y verdad de toda la televisión. Nuestros Zagalillos nos cuentan cómo ven el mundo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/zagalillos.jpg?v=1784716112" />
+  </programme>
+  <programme start="20261130043907 +0100" stop="20261130045156 +0100" channel="TUYA.TV">
+    <title lang="es">TUYA NOTICIAS</title>
+    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
+  </programme>
+  <programme start="20261130045156 +0100" stop="20261130045830 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CHICLANA: El Ayuntamiento exige un ascensor para el CEIP Tierno Galván a la Junta de Andalucía.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130045830 +0100" stop="20261130050422 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CHICLANA: El día mundial de las personas sin techo, la APDHA lamenta las politicas de atención a estas personas en Chiclana.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130050422 +0100" stop="20261130051508 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CONIL: Presentación del segundo plan de salud municipal.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130051508 +0100" stop="20261130053200 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Visita a la barriada República Domicana y reclamaciones del PSOE.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130053200 +0100" stop="20261130054009 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CHICLANA: El Partido Popular visita Fuente Amarga y pone de manifiesto la necesidad de apoyar a las PYMES y autónomos.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130054009 +0100" stop="20261130054710 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CONIL: Reunión de María Márquez y Juan Cornejo con los vecinos de la plataforma Depur-Ahora para analizar la situación en la que se encuentra el proyecto de la nueva depuradora.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130054710 +0100" stop="20261130060335 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#CHICLANA: El Teatro Moderno apuesta por una amplia programación cultural dedica a la Navidad y hoy se anunciaba los espectáculos que la componen.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130060335 +0100" stop="20261130062336 +0100" channel="TUYA.TV">
+    <title lang="es">QUÉ BASTINAZO</title>
+    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
+  </programme>
+  <programme start="20261130062336 +0100" stop="20261130065326 +0100" channel="TUYA.TV">
+    <title lang="es">POR DENTRO</title>
+    <desc lang="es">P02 - ¿Cómo trabajan? ¿Cuánto cuesta hacer un producto? ¿Sabes el número de empleados que se generan las empresas de nuestras localidades? Datos como estos se revelan cada semana en POR DENTRO, con Raquel Ramírez.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/pordentro.jpg?v=1784716110" />
+  </programme>
+  <programme start="20261130065326 +0100" stop="20261130073140 +0100" channel="TUYA.TV">
     <title lang="es">AQUÍ HAY TEMA</title>
     <desc lang="es">P21 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
   </programme>
-  <programme start="20261201022641 +0100" stop="20261201031237 +0100" channel="TUYA.TV">
+  <programme start="20261130073140 +0100" stop="20261130073625 +0100" channel="TUYA.TV">
+    <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
+    <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 05. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
+  </programme>
+  <programme start="20261130073625 +0100" stop="20261130082507 +0100" channel="TUYA.TV">
     <title lang="es">MÁS DE CERCA</title>
     <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261130082507 +0100" stop="20261130085454 +0100" channel="TUYA.TV">
+    <title lang="es">LAS DEL CLUB</title>
+    <desc lang="es">LAS DEL CLUB 04 - La edad - Sin pelo en la lengua, así es el podcast en el que cada semana Fernando Santes se sienta con mujeres para hablar en clave femenina.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/lasdelclub.jpg?v=1784716109" />
+  </programme>
+  <programme start="20261130085454 +0100" stop="20261130092804 +0100" channel="TUYA.TV">
+    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
+    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
+  </programme>
+  <programme start="20261130092804 +0100" stop="20261130095518 +0100" channel="TUYA.TV">
+    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
+    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
+  </programme>
+  <programme start="20261130095518 +0100" stop="20261130103051 +0100" channel="TUYA.TV">
+    <title lang="es">GALA CHICHARRÓN FILM FESTIVAL 2026</title>
+    <desc lang="es">Gala de clausura de la sexta edición del Chicharrón Film Festival desde el Centro de Iniciativas Juveniles Box.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/chicharron.jpg?v=1795267609" />
+  </programme>
+  <programme start="20261130103051 +0100" stop="20261130110833 +0100" channel="TUYA.TV">
+    <title lang="es">OTROS TIEMPOS</title>
+    <desc lang="es">Episodio 04 - Las fiestas. Nuestros mayores nos cuentan experiencias del pasado y cómo viven el presente. Un programa realizado en colaboración con la residencia Novo Sancti Petri.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/otrostiempos.jpg?v=1792079589" />
+  </programme>
+  <programme start="20261130110833 +0100" stop="20261130113651 +0100" channel="TUYA.TV">
+    <title lang="es">COMO LA VIDA (T3)</title>
+    <desc lang="es">Programa 06 - Temporada 3 - Testimonios inspiradores de lucha y superación. Cada semana, dos nuevas historias anónimas que nos enseña que hay múltiples formas de vivir la vida.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/comolavida.jpg?v=1784716107" />
+  </programme>
+  <programme start="20261130113651 +0100" stop="20261130120459 +0100" channel="TUYA.TV">
+    <title lang="es">COMO LA VIDA</title>
+    <desc lang="es">Programa 09 - Un programa de testimonios anónimos, historias de lucha y superación.  Cada semana, dos casos diferentes que inspiran a la audiencia.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/comolavida.jpg?v=1784716107" />
+  </programme>
+  <programme start="20261130120459 +0100" stop="20261130121821 +0100" channel="TUYA.TV">
+    <title lang="es">TUYA NOTICIAS</title>
+    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
+  </programme>
+  <programme start="20261130121821 +0100" stop="20261130130646 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261130130646 +0100" stop="20261130133852 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261130133852 +0100" stop="20261130142152 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261130142152 +0100" stop="20261130143454 +0100" channel="TUYA.TV">
+    <title lang="es">TUYA NOTICIAS</title>
+    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
+  </programme>
+  <programme start="20261130143454 +0100" stop="20261130145245 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Antonio Sanz visita la explanada del próximo centro de salud de Vejer y anuncia el inicio de la obras.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130145245 +0100" stop="20261130145646 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: El alcalde de Vejer explica la situación que se vive en la calle Monjas donde esta mañana se ha producido un socavón de grandes dimensiones.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130145646 +0100" stop="20261130150930 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Presentación del cartel del Belén Viviente del grupo scout y anuncio de algunas actividades de la programación de Navidad.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130150930 +0100" stop="20261130155730 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261130155730 +0100" stop="20261130163008 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261130163008 +0100" stop="20261130171259 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261130171259 +0100" stop="20261130172558 +0100" channel="TUYA.TV">
+    <title lang="es">TUYA NOTICIAS</title>
+    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
+  </programme>
+  <programme start="20261130172558 +0100" stop="20261130174349 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Antonio Sanz visita la explanada del próximo centro de salud de Vejer y anuncia el inicio de la obras.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130174349 +0100" stop="20261130174750 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: El alcalde de Vejer explica la situación que se vive en la calle Monjas donde esta mañana se ha producido un socavón de grandes dimensiones.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130174750 +0100" stop="20261130180100 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Presentación del cartel del Belén Viviente del grupo scout y anuncio de algunas actividades de la programación de Navidad.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130180100 +0100" stop="20261130184941 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261130184941 +0100" stop="20261130192149 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261130192149 +0100" stop="20261130200343 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261130200343 +0100" stop="20261130204025 +0100" channel="TUYA.TV">
+    <title lang="es">DENTRO DEL ÁREA EDICIÓN CONIL CF</title>
+    <desc lang="es">Hoy, Goyo Iglesias analiza el último partido del Conil CF.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
+  </programme>
+  <programme start="20261130204025 +0100" stop="20261130212011 +0100" channel="TUYA.TV">
+    <title lang="es">DENTRO DEL ÁREA EDICIÓN CHICLANA CF</title>
+    <desc lang="es">Hoy, analizamos el último partido del Chiclana CF.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/dentrodelarea.jpg?v=1792441711" />
+  </programme>
+  <programme start="20261130212011 +0100" stop="20261130214047 +0100" channel="TUYA.TV">
+    <title lang="es">QUÉ BASTINAZO</title>
+    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
+  </programme>
+  <programme start="20261130214047 +0100" stop="20261130221939 +0100" channel="TUYA.TV">
+    <title lang="es">AQUÍ HAY TEMA</title>
+    <desc lang="es">P21 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
+  </programme>
+  <programme start="20261130221939 +0100" stop="20261130230839 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261130230839 +0100" stop="20261130232136 +0100" channel="TUYA.TV">
+    <title lang="es">TUYA NOTICIAS</title>
+    <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
+  </programme>
+  <programme start="20261130232136 +0100" stop="20261130233927 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Antonio Sanz visita la explanada del próximo centro de salud de Vejer y anuncia el inicio de la obras.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130233927 +0100" stop="20261130234328 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: El alcalde de Vejer explica la situación que se vive en la calle Monjas donde esta mañana se ha producido un socavón de grandes dimensiones.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130234328 +0100" stop="20261130235636 +0100" channel="TUYA.TV">
+    <title lang="es">#SINCORTES</title>
+    <desc lang="es">#VEJER: Presentación del cartel del Belén Viviente del grupo scout y anuncio de algunas actividades de la programación de Navidad.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
+  </programme>
+  <programme start="20261130235636 +0100" stop="20261201003425 +0100" channel="TUYA.TV">
+    <title lang="es">AQUÍ HAY TEMA</title>
+    <desc lang="es">P21 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
+  </programme>
+  <programme start="20261201003425 +0100" stop="20261201012330 +0100" channel="TUYA.TV">
+    <title lang="es">MÁS DE CERCA</title>
+    <desc lang="es">Hoy, un portal para encontrar trabajo; un belén viviente con más de 200 personas, y toda la agenda del 25N.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261201012330 +0100" stop="20261201012924 +0100" channel="TUYA.TV">
+    <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
+    <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 01. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
+  </programme>
+  <programme start="20261201012924 +0100" stop="20261201014946 +0100" channel="TUYA.TV">
+    <title lang="es">QUÉ BASTINAZO</title>
+    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
+  </programme>
+  <programme start="20261201014946 +0100" stop="20261201023218 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
+  </programme>
+  <programme start="20261201023218 +0100" stop="20261201030750 +0100" channel="TUYA.TV">
+    <title lang="es">GENTE AUTÉNTICA</title>
+    <desc lang="es">Programa 11 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
   </programme>
   <programme start="20261129030000 +0100" stop="20261129090000 +0100" channel="DiezTV_Ubeda.TV">
     <title lang="es">Música Diez</title>
@@ -64260,22 +64215,22 @@ Eduardo Noda (colaborador externo).</desc>
     <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
     <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
   </programme>
-  <programme start="20261129140000 +0100" stop="20261129160000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Semanal</title>
-    <desc lang="es">La información semanal más cercana de la comarca en Noticias Diez TV.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-semanal-cb5df0.jpg" />
+  <programme start="20261129140000 +0100" stop="20261129150000 +0100" channel="DiezTV_Ubeda.TV">
+    <title lang="es">Noticias Diez TV: Elecciones Generales 29-N</title>
+    <desc lang="es">Especial Elecciones Generales 29-N en la red de emisoras de Diez TV.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-207d8c.jpg" />
   </programme>
-  <programme start="20261129160000 +0100" stop="20261129210000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261129150000 +0100" stop="20261129200000 +0100" channel="DiezTV_Ubeda.TV">
     <title lang="es">Redifusiones Diez TV Úbeda</title>
     <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
     <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
   </programme>
-  <programme start="20261129210000 +0100" stop="20261129220000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El Pasacalles</title>
-    <desc lang="es">La veterana tertulia radiofónica de Radio Úbeda-Cadena SER, presentada por Manuel Expósito, ahora en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-pasacalles-400c25.jpg" />
+  <programme start="20261129200000 +0100" stop="20261130010000 +0100" channel="DiezTV_Ubeda.TV">
+    <title lang="es">Especial Elecciones Generales 29-N</title>
+    <desc lang="es">Sigue en directo una noche decisiva para el futuro de España con una cobertura especial centrada en la provincia de Jaén. Desde nuestros estudios y con conexiones en distintos puntos de la provincia, analizamos minuto a minuto el escrutinio, la participación y la evolución de los resultados en los municipios jiennenses en las Elecciones Generales del 29-N. Conoce cómo votan ciudades como Jaén, Úbeda, Linares, Andújar, Alcalá la Real o Baeza y descubre qué impacto tienen los resultados provinciales en el reparto de escaños al Congreso y al Senado. Datos en tiempo real, participación, reacciones y análisis continuo de la mano de nuestra red de emisoras y colaboradores, que comentarán minuto a minuto la evolución del escrutinio y las claves de una jornada decisiva para España y Jaén.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/especial-elecciones-generales-29-n-fe87cb.png" />
   </programme>
-  <programme start="20261129220000 +0100" stop="20261130030000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261130010000 +0100" stop="20261130030000 +0100" channel="DiezTV_Ubeda.TV">
     <title lang="es">Redifusiones Diez TV Úbeda</title>
     <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
     <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
@@ -64540,10 +64495,25 @@ Eduardo Noda (colaborador externo).</desc>
     <desc lang="es">Espacio con videoclips musicales de artistas y bandas jiennenses.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/musica-diez-db23d8.png" />
   </programme>
-  <programme start="20261129090000 +0100" stop="20261130020000 +0100" channel="DiezTV_LasVillas.TV">
+  <programme start="20261129090000 +0100" stop="20261129140000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Redifusiones Diez TV Las Villas</title>
     <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
     <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
+  </programme>
+  <programme start="20261129140000 +0100" stop="20261129150000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Elecciones Generales 29-N</title>
+    <desc lang="es">Especial Elecciones Generales 29-N en la red de emisoras de Diez TV.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-207d8c.jpg" />
+  </programme>
+  <programme start="20261129150000 +0100" stop="20261129200000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
+  </programme>
+  <programme start="20261129200000 +0100" stop="20261130010000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Especial Elecciones Generales 29-N</title>
+    <desc lang="es">Sigue en directo una noche decisiva para el futuro de España con una cobertura especial centrada en la provincia de Jaén. Desde nuestros estudios y con conexiones en distintos puntos de la provincia, analizamos minuto a minuto el escrutinio, la participación y la evolución de los resultados en los municipios jiennenses en las Elecciones Generales del 29-N. Conoce cómo votan ciudades como Jaén, Úbeda, Linares, Andújar, Alcalá la Real o Baeza y descubre qué impacto tienen los resultados provinciales en el reparto de escaños al Congreso y al Senado. Datos en tiempo real, participación, reacciones y análisis continuo de la mano de nuestra red de emisoras y colaboradores, que comentarán minuto a minuto la evolución del escrutinio y las claves de una jornada decisiva para España y Jaén.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/especial-elecciones-generales-29-n-fe87cb.png" />
   </programme>
   <programme start="20261130020000 +0100" stop="20261130090000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Música Diez</title>
@@ -64660,10 +64630,25 @@ Eduardo Noda (colaborador externo).</desc>
     <desc lang="es">Espacio con videoclips musicales de artistas y bandas jiennenses.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/musica-diez-db23d8.png" />
   </programme>
-  <programme start="20261129090000 +0100" stop="20261130020000 +0100" channel="DiezTV_Andujar.TV">
+  <programme start="20261129090000 +0100" stop="20261129140000 +0100" channel="DiezTV_Andujar.TV">
     <title lang="es">Redifusiones Diez TV Andújar</title>
     <desc lang="es">Redifusiones de la programación local de Diez TV Andújar.</desc>
     <icon src="https://static.dieztv.es/caratulas/6a7516dbc87159.19869778.jpg" />
+  </programme>
+  <programme start="20261129140000 +0100" stop="20261129150000 +0100" channel="DiezTV_Andujar.TV">
+    <title lang="es">Noticias Diez TV: Elecciones Generales 29-N</title>
+    <desc lang="es">Especial Elecciones Generales 29-N en la red de emisoras de Diez TV.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-207d8c.jpg" />
+  </programme>
+  <programme start="20261129150000 +0100" stop="20261129200000 +0100" channel="DiezTV_Andujar.TV">
+    <title lang="es">Redifusiones Diez TV Andújar</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Andújar.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a7516dbc87159.19869778.jpg" />
+  </programme>
+  <programme start="20261129200000 +0100" stop="20261130010000 +0100" channel="DiezTV_Andujar.TV">
+    <title lang="es">Especial Elecciones Generales 29-N</title>
+    <desc lang="es">Sigue en directo una noche decisiva para el futuro de España con una cobertura especial centrada en la provincia de Jaén. Desde nuestros estudios y con conexiones en distintos puntos de la provincia, analizamos minuto a minuto el escrutinio, la participación y la evolución de los resultados en los municipios jiennenses en las Elecciones Generales del 29-N. Conoce cómo votan ciudades como Jaén, Úbeda, Linares, Andújar, Alcalá la Real o Baeza y descubre qué impacto tienen los resultados provinciales en el reparto de escaños al Congreso y al Senado. Datos en tiempo real, participación, reacciones y análisis continuo de la mano de nuestra red de emisoras y colaboradores, que comentarán minuto a minuto la evolución del escrutinio y las claves de una jornada decisiva para España y Jaén.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/especial-elecciones-generales-29-n-fe87cb.png" />
   </programme>
   <programme start="20261130020000 +0100" stop="20261130090000 +0100" channel="DiezTV_Andujar.TV">
     <title lang="es">Música Diez</title>
@@ -64758,92 +64743,96 @@ Eduardo Noda (colaborador externo).</desc>
     <title lang="es">REC10</title>
     <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
   </programme>
-  <programme start="20261129112407 +0100" stop="20261129122150 +0100" channel="SalTV.TV">
+  <programme start="20261129131808 +0100" stop="20261129140822 +0100" channel="SalTV.TV">
     <title lang="es">¿ERES HUMANO?</title>
     <desc lang="es">La cultura de la manera mas loca en un programa de entretenimiento de la mano de Curro Romero, que no es el torero.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129122150 +0100" stop="20261129130357 +0100" channel="SalTV.TV">
-    <title lang="es">SANO Y CLARO</title>
-    <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
-    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
-  </programme>
-  <programme start="20261129130357 +0100" stop="20261129134333 +0100" channel="SalTV.TV">
-    <title lang="es">¿ERES HUMANO?</title>
-    <desc lang="es">La cultura de la manera mas loca en un programa de entretenimiento de la mano de Curro Romero, que no es el torero.</desc>
-    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
-  </programme>
-  <programme start="20261129134333 +0100" stop="20261129143347 +0100" channel="SalTV.TV">
-    <title lang="es">¿ERES HUMANO?</title>
-    <desc lang="es">La cultura de la manera mas loca en un programa de entretenimiento de la mano de Curro Romero, que no es el torero.</desc>
-    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
-  </programme>
-  <programme start="20261129143347 +0100" stop="20261129150950 +0100" channel="SalTV.TV">
+  <programme start="20261129140822 +0100" stop="20261129144425 +0100" channel="SalTV.TV">
     <title lang="es">SIN CORTES</title>
     <desc lang="es">Toda la información diaria sin cortes.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129150950 +0100" stop="20261129154059 +0100" channel="SalTV.TV">
+  <programme start="20261129144425 +0100" stop="20261129151534 +0100" channel="SalTV.TV">
     <title lang="es">Sano y Claro</title>
     <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129154059 +0100" stop="20261129162014 +0100" channel="SalTV.TV">
+  <programme start="20261129151534 +0100" stop="20261129155449 +0100" channel="SalTV.TV">
     <title lang="es">Sano y Claro</title>
     <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129162014 +0100" stop="20261129174204 +0100" channel="SalTV.TV">
+  <programme start="20261129155449 +0100" stop="20261129171639 +0100" channel="SalTV.TV">
     <title lang="es">SIN CORTES</title>
     <desc lang="es">Toda la información diaria sin cortes.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129174204 +0100" stop="20261129181723 +0100" channel="SalTV.TV">
+  <programme start="20261129171639 +0100" stop="20261129175158 +0100" channel="SalTV.TV">
     <title lang="es">Sano y Claro</title>
     <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129181723 +0100" stop="20261129185557 +0100" channel="SalTV.TV">
+  <programme start="20261129175158 +0100" stop="20261129183033 +0100" channel="SalTV.TV">
     <title lang="es">SANO Y CLARO</title>
     <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129185557 +0100" stop="20261129205202 +0100" channel="SalTV.TV">
+  <programme start="20261129183033 +0100" stop="20261129202637 +0100" channel="SalTV.TV">
     <title lang="es">CINE EN ANDALUCÍA</title>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129205202 +0100" stop="20261129223507 +0100" channel="SalTV.TV">
+  <programme start="20261129202637 +0100" stop="20261129220942 +0100" channel="SalTV.TV">
     <title lang="es">CINE EN ANDALUCÍA</title>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129223507 +0100" stop="20261129231243 +0100" channel="SalTV.TV">
+  <programme start="20261129220942 +0100" stop="20261129224718 +0100" channel="SalTV.TV">
     <title lang="es">SANO Y CLARO</title>
     <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129231243 +0100" stop="20261129235529 +0100" channel="SalTV.TV">
+  <programme start="20261129224718 +0100" stop="20261129233004 +0100" channel="SalTV.TV">
     <title lang="es">SIN CORTES</title>
     <desc lang="es">Toda la información diaria sin cortes.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261129235529 +0100" stop="20261130004543 +0100" channel="SalTV.TV">
+  <programme start="20261129233004 +0100" stop="20261130002018 +0100" channel="SalTV.TV">
     <title lang="es">¿ERES HUMANO?</title>
     <desc lang="es">La cultura de la manera mas loca en un programa de entretenimiento de la mano de Curro Romero, que no es el torero.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261130004543 +0100" stop="20261130010750 +0100" channel="SalTV.TV">
+  <programme start="20261130002018 +0100" stop="20261130004225 +0100" channel="SalTV.TV">
     <title lang="es">SANO Y CLARO</title>
     <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261130010750 +0100" stop="20261130015911 +0100" channel="SalTV.TV">
+  <programme start="20261130004225 +0100" stop="20261130013347 +0100" channel="SalTV.TV">
     <title lang="es">¿ERES HUMANO?</title>
     <desc lang="es">La cultura de la manera mas loca en un programa de entretenimiento de la mano de Curro Romero, que no es el torero.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
-  <programme start="20261130015911 +0100" stop="20261130023127 +0100" channel="SalTV.TV">
+  <programme start="20261130013347 +0100" stop="20261130020602 +0100" channel="SalTV.TV">
     <title lang="es">Sano y Claro</title>
     <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
+  </programme>
+  <programme start="20261130020602 +0100" stop="20261130030345 +0100" channel="SalTV.TV">
+    <title lang="es">¿ERES HUMANO?</title>
+    <desc lang="es">La cultura de la manera mas loca en un programa de entretenimiento de la mano de Curro Romero, que no es el torero.</desc>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
+  </programme>
+  <programme start="20261130030345 +0100" stop="20261130034306 +0100" channel="SalTV.TV">
+    <title lang="es">SANO Y CLARO</title>
+    <desc lang="es">Programa de información de cuidados y bienestar del ser humano.</desc>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
+  </programme>
+  <programme start="20261130034306 +0100" stop="20261130035649 +0100" channel="SalTV.TV">
+    <title lang="es">rpr</title>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
+  </programme>
+  <programme start="20261130035649 +0100" stop="20261130043625 +0100" channel="SalTV.TV">
+    <title lang="es">¿ERES HUMANO?</title>
+    <desc lang="es">La cultura de la manera mas loca en un programa de entretenimiento de la mano de Curro Romero, que no es el torero.</desc>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQpjCXfs87gsblPSSvO9tdfXdlNlZ_RIMGJ1l6DOsCUA&amp;s=10" />
   </programme>
   <programme start="20261129060000 +0100" stop="20261130060000 +0100" channel="EnergeekRetro.TV">
