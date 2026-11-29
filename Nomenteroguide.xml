@@ -1262,13 +1262,13 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4315170" />
   </programme>
-  <programme start="20261129065900 +0100" stop="20261129110800 +0100" channel="LA 1">
+  <programme start="20261129065900 +0100" stop="20261129110100 +0100" channel="LA 1">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4315170" />
   </programme>
-  <programme start="20261129110800 +0100" stop="20261129130000 +0100" channel="LA 1">
+  <programme start="20261129110100 +0100" stop="20261129130000 +0100" channel="LA 1">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
     <category lang="es">Información</category>
@@ -1288,23 +1288,23 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114179" />
   </programme>
-  <programme start="20261129154500 +0100" stop="20261129155000 +0100" channel="LA 1">
+  <programme start="20261129154500 +0100" stop="20261129154800 +0100" channel="LA 1">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261129155000 +0100" stop="20261129155500 +0100" channel="LA 1">
+  <programme start="20261129154800 +0100" stop="20261129155400 +0100" channel="LA 1">
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP518464" />
   </programme>
-  <programme start="20261129155500 +0100" stop="20261129175500 +0100" channel="LA 1">
+  <programme start="20261129155400 +0100" stop="20261129175500 +0100" channel="LA 1">
     <title lang="es">Sabrina</title>
     <desc lang="es">Sabrina Fairchaild es la hija del chófer de una de las familias más ricas de Nueva York, los Larrabee, y está profundamente enamorada del hijo menor, David, juerguista y mujeriego que apenas tiene relación con ella desde que eran niños. El padre de Sabrina decide mandarla a París para que estudie, se centre y se olvide de su amor infantil por el hijo de los Larrabee. Pasan dos años y Sabrina vuelve hecha una sofisticada mujer de la que David se enamora perdidamente. Pero su amor no va a ser fácil ya que Sabrina ha llegado en el peor momento, a punto de arruinar una millonaria operación financiera que está llevando a cabo el hijo mayor de los Larrabee, Linus, y que consiste en casar a David con la hija de otro multimillonario y conseguir así la fusión de sus imperios familiares. Linues decide entonces que Sabrina tiene que enamorarse de él y olvidarse de David, y hará todo lo posible para que así suceda. Aunque en su intento no cuenta con un imprevisto...</desc>
     <category lang="es">Cine</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2720666V14630" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP14630" />
   </programme>
   <programme start="20261129175500 +0100" stop="20261129193000 +0100" channel="LA 1">
     <title lang="es">Grace de Mónaco</title>
@@ -1312,20 +1312,20 @@
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP1120805" />
   </programme>
-  <programme start="20261129193000 +0100" stop="20261129200000 +0100" channel="LA 1">
+  <programme start="20261129193000 +0100" stop="20261129195900 +0100" channel="LA 1">
     <title lang="es">La gran decisión: La cuenta atrás</title>
     <sub-title lang="es">La cuenta atrás (sondeos)</sub-title>
     <desc lang="es">Los servicios informativos de TVE hacen un seguimiento de las elecciones generales del 29N, desde los debates a los sondeos, resultados y los principales focos de interés.</desc>
     <category lang="es">Información</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4454214" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4464637" />
     <episode-num system="onscreen">T1</episode-num>
   </programme>
-  <programme start="20261129200000 +0100" stop="20261129230000 +0100" channel="LA 1">
+  <programme start="20261129195900 +0100" stop="20261129230000 +0100" channel="LA 1">
     <title lang="es">La gran decisión</title>
     <sub-title lang="es">Resultados</sub-title>
     <desc lang="es">Los servicios informativos de TVE hacen un seguimiento de las elecciones generales del 29N, desde los debates a los sondeos, resultados y los principales focos de interés.</desc>
     <category lang="es">Información</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4454214" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4464639" />
     <episode-num system="onscreen">T1</episode-num>
   </programme>
   <programme start="20261129230000 +0100" stop="20261130020000 +0100" channel="LA 1">
@@ -1500,13 +1500,13 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1895343" />
   </programme>
-  <programme start="20261129060900 +0100" stop="20261129061000 +0100" channel="LA 2">
+  <programme start="20261129060700 +0100" stop="20261129060900 +0100" channel="LA 2">
     <title lang="es">La 2 express</title>
     <desc lang="es">En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1895343" />
   </programme>
-  <programme start="20261129061000 +0100" stop="20261129062000 +0100" channel="LA 2">
+  <programme start="20261129060900 +0100" stop="20261129062000 +0100" channel="LA 2">
     <title lang="es">That's English</title>
     <desc lang="es">Programa divulgativo que ofrece un curso de inglés a distancia, creado por el Ministerio de Educación en colaboración con la BBC británica y Televisión Española. El curso permite obtener el Certificado del Ciclo Elemental de la Escuela Oficial de Idiomas.</desc>
     <category lang="es">Cultural/Educativo</category>
@@ -1594,31 +1594,31 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1895343" />
   </programme>
-  <programme start="20261129120700 +0100" stop="20261129123000 +0100" channel="LA 2">
+  <programme start="20261129120700 +0100" stop="20261129123500 +0100" channel="LA 2">
     <title lang="es">Castillos de leyenda: Mujeres poderosas</title>
     <desc lang="es">A lo largo de los siglos, la historia ha sido dictada por sus protagonistas, casi siempre masculinos. Pero siempre han existido mujeres en la sombra, que lograron destacar en un mundo dominado por los hombres, durante un tiempo donde fueron ninguneadas.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P2043646" />
   </programme>
-  <programme start="20261129123000 +0100" stop="20261129130000 +0100" channel="LA 2">
+  <programme start="20261129123500 +0100" stop="20261129130300 +0100" channel="LA 2">
     <title lang="es">Castillos de leyenda: Apariciones</title>
     <desc lang="es">El programa recorre y disecciona dos fortificaciones caracterizadas por jugar con los sentidos de sus visitantes: el Castelo Dos Mouros en Portugal y Bodiam Castle, en el Reino Unido.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P2027918" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P2046308" />
   </programme>
-  <programme start="20261129130000 +0100" stop="20261129132500 +0100" channel="LA 2">
+  <programme start="20261129130300 +0100" stop="20261129133000 +0100" channel="LA 2">
     <title lang="es">Flash Moda</title>
     <desc lang="es">La cadena pública desfila por la pasarela de la mano de Nieves Álvarez en este repaso a las novedades del mundo de la moda, las últimas tendencias y las colecciones de vanguardia. Además, el programa presta especial atención al trabajo de los diseñadores españoles.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1173553" />
   </programme>
-  <programme start="20261129132500 +0100" stop="20261129135500 +0100" channel="LA 2">
+  <programme start="20261129133000 +0100" stop="20261129140000 +0100" channel="LA 2">
     <title lang="es">RTVE responde</title>
     <desc lang="es">La defensora de la Audiencia de RTVE, Beatriz Ariño, repasa las sugerencias, consultas o quejas más frecuentes que llegan cada mes a la Corporación. Un programa de participación en el que tú preguntas y RTVE Responde.</desc>
     <category lang="es">Cultural/Educativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4410763" />
   </programme>
-  <programme start="20261129135500 +0100" stop="20261129141500 +0100" channel="LA 2">
+  <programme start="20261129140000 +0100" stop="20261129141600 +0100" channel="LA 2">
     <title lang="es">¡Qué animal!</title>
     <sub-title lang="es">Viajeros</sub-title>
     <desc lang="es">Las reinas de las migraciones son las aves. España es el principal corredor migratorio de toda Europa Occidental, y por el Estrecho de Gibraltar cruzan, dos veces al año, cientos de miles de aves en su periplo migratorio.</desc>
@@ -1626,74 +1626,74 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1838705" />
     <episode-num system="onscreen">T5</episode-num>
   </programme>
-  <programme start="20261129141500 +0100" stop="20261129144500 +0100" channel="LA 2">
+  <programme start="20261129141600 +0100" stop="20261129144600 +0100" channel="LA 2">
     <title lang="es">El escarabajo verde: Comerse el futuro</title>
     <desc lang="es">Esta semana analizamos cómo será la alimentación del futuro. en el 2080 donde el planeta estará superpoblado con unos 10.000 millones de personas y el cambio climático habrá avanzado.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4258981" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4465150" />
   </programme>
-  <programme start="20261129144500 +0100" stop="20261129153500 +0100" channel="LA 2">
+  <programme start="20261129144600 +0100" stop="20261129153600 +0100" channel="LA 2">
     <title lang="es">Saber y ganar fin de semana</title>
     <desc lang="es">Edición de fin de semana del concurso más longevo de Televisión Española. En su edición de sábados y domingos, el espacio adopta una mecánica diferente de la edición diaria: un mayor número de concursantes, diferentes retos y pruebas por equipos marcan la diferencia.</desc>
     <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4114892" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4230671" />
     <episode-num system="onscreen">T15 Ep.43</episode-num>
   </programme>
-  <programme start="20261129153500 +0100" stop="20261129162500 +0100" channel="LA 2">
+  <programme start="20261129153600 +0100" stop="20261129162900 +0100" channel="LA 2">
     <title lang="es">Saber y ganar fin de semana</title>
     <desc lang="es">El equipo de los COMODONES llega a su participación número 25. Fin de Semana especial, en el que solo participan ellos. Concursantes: ORESTES BARBERO, SUSANA GARCÍA, NACHO MANGUT.</desc>
     <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4405965" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4465156" />
     <episode-num system="onscreen">T16 Ep.572</episode-num>
   </programme>
-  <programme start="20261129162500 +0100" stop="20261129172000 +0100" channel="LA 2">
+  <programme start="20261129162900 +0100" stop="20261129172300 +0100" channel="LA 2">
     <title lang="es">Espacios naturales espectaculares: Un viaje inolvidable</title>
     <desc lang="es">Un recorrido por los lugares más singulares y más bellos de España. Una forma de descubrir la diversidad y riqueza natural del país.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P3845517" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P3856252" />
   </programme>
-  <programme start="20261129172000 +0100" stop="20261129174500 +0100" channel="LA 2">
+  <programme start="20261129172300 +0100" stop="20261129175000 +0100" channel="LA 2">
     <title lang="es">La Jayona un Nuevo Mundo Enterrado</title>
     <desc lang="es">La Jayona es una mina de hierro abandonada hace 100 años. Una gigantesca quebradura de 80 hectáreas, de hasta cien metros de profundidad condenada a ser un estéril desierto de roca y escombros en un proceso similar al que experimentó la Tierra hace millones de años.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P2160081" />
   </programme>
-  <programme start="20261129174500 +0100" stop="20261129184000 +0100" channel="LA 2">
+  <programme start="20261129175000 +0100" stop="20261129184400 +0100" channel="LA 2">
     <title lang="es">De tapas por España</title>
     <sub-title lang="es">Palencia, la bella cuna de genios ilustres</sub-title>
     <desc lang="es">`De Tapas por España' fija su mirada en Palencia para descubrir su bella catedral, el legado modernista concentrado en la calle Mayor, las vistas desde el Cristo del Otero.</desc>
     <category lang="es">Ocio y Aficiones</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4306006" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4296017" />
     <episode-num system="onscreen">T3</episode-num>
   </programme>
-  <programme start="20261129184000 +0100" stop="20261129191000 +0100" channel="LA 2">
+  <programme start="20261129184400 +0100" stop="20261129191200 +0100" channel="LA 2">
     <title lang="es">Beatus Ille</title>
     <sub-title lang="es">Trasmoz</sub-title>
     <desc lang="es">Trasmoz llena cada año sus calles de magia y fuego, para celebrar su pasado con la Feria de la Brujería y la recreación de su excomunión en 1252.</desc>
     <category lang="es">Cultural/Educativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4429206" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4465158" />
     <episode-num system="onscreen">T3</episode-num>
   </programme>
-  <programme start="20261129191000 +0100" stop="20261129194000 +0100" channel="LA 2">
+  <programme start="20261129191200 +0100" stop="20261129194100 +0100" channel="LA 2">
     <title lang="es">¡Atención Obras!</title>
     <sub-title lang="es">Javier Bardem y Juan Carlos Corazza</sub-title>
     <desc lang="es">Entrevista con Javier Bardem y Juan Carlos Corazza por el debut teatral del actor en '¡Chéjov, Chéjov!', acompañada de sendos reportajes sobre el Estudio Corazza y el regreso de ''Yerma'' al Teatro Español de la mano de Eduardo Vasco.</desc>
     <category lang="es">Ocio y Aficiones</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4123265" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4465146" />
     <episode-num system="onscreen">T15</episode-num>
   </programme>
-  <programme start="20261129194000 +0100" stop="20261129203500 +0100" channel="LA 2">
+  <programme start="20261129194100 +0100" stop="20261129203700 +0100" channel="LA 2">
     <title lang="es">Días de cine</title>
     <desc lang="es">Espacio que recoge la actualidad cinematográfica española e internacional desgranando los estrenos de la cartelera. El programa se hace eco, también, de lo que acontece en los festivales y repasa la trayectoria de actores y directores clave del séptimo arte.</desc>
     <category lang="es">Cine</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4394763" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4465152" />
     <episode-num system="onscreen">T37 Ep.484</episode-num>
   </programme>
-  <programme start="20261129203500 +0100" stop="20261129213000 +0100" channel="LA 2">
+  <programme start="20261129203700 +0100" stop="20261129213000 +0100" channel="LA 2">
     <title lang="es">Los seis continentes al descubierto: Australia y Oceanía</title>
     <desc lang="es">En la inmensidad del océano Pacífico surgió el mundo insular de Oceanía.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P3514760" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P3835107" />
   </programme>
   <programme start="20261129213000 +0100" stop="20261129223000 +0100" channel="LA 2">
     <title lang="es">Ouka Leele. El viaje de una estrella</title>
@@ -1990,58 +1990,58 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4456271" />
     <episode-num system="onscreen">T15 Ep.402</episode-num>
   </programme>
-  <programme start="20261129104700 +0100" stop="20261129125500 +0100" channel="Antena 3">
+  <programme start="20261129104700 +0100" stop="20261129125100 +0100" channel="Antena 3">
     <title lang="es">La Voz Kids: Grandes momentos</title>
     <desc lang="es">Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4330544" />
     <episode-num system="onscreen">T6 Ep.7</episode-num>
   </programme>
-  <programme start="20261129125500 +0100" stop="20261129135500 +0100" channel="Antena 3">
+  <programme start="20261129125100 +0100" stop="20261129135700 +0100" channel="Antena 3">
     <title lang="es">Cocina abierta de Karlos Arguiñano</title>
     <desc lang="es">A través de las redes sociales también estará en contacto con sus seguidores para conocer, de primera mano, lo que les gusta comer y cocinar. Otra novedad para esta temporada la protagoniza Ainhoa Sánchez, que además de dar la información nutricional, se encargará de preparar la ''ensalada del día'', complementando de forma equilibrada el plato que cocinará Karlos. Un día a la semana, Eva Arguiñano enseñará como preparar sus ricos postres. Quien también seguirá aportando su maestría en los fogones es Martin Berasategui, que nos acercará la alta gastronomía con elaboraciones exquisitas y novedosas. Joseba Arguiñano, hijo de Karlos, acudirá al programa para preparar platos fáciles, para los que les gusta comer bien y tienen poco tiempo para cocinar.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MNOVAP4399221" />
   </programme>
-  <programme start="20261129135500 +0100" stop="20261129150000 +0100" channel="Antena 3">
+  <programme start="20261129135700 +0100" stop="20261129145900 +0100" channel="Antena 3">
     <title lang="es">La ruleta de la suerte</title>
     <desc lang="es">Concurso presentado por Jorge Fernández. Cada día participan tres concursantes que se enfrentan a un panel en blanco en el que los jugadores deben adivinar las letras correctas que forman una palabra o una frase con la ayuda de una ruleta que cuenta con 24 opciones. Según la opción elegida, los concursantes pueden comprar una vocal o intentar resolver directamente el puzzle.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4456273" />
     <episode-num system="onscreen">T2026 Ep.4592</episode-num>
   </programme>
-  <programme start="20261129150000 +0100" stop="20261129154500 +0100" channel="Antena 3">
+  <programme start="20261129145900 +0100" stop="20261129153600 +0100" channel="Antena 3">
     <title lang="es">Antena 3 Noticias mediodía</title>
     <desc lang="es">Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P758477" />
   </programme>
-  <programme start="20261129154500 +0100" stop="20261129155000 +0100" channel="Antena 3">
+  <programme start="20261129153600 +0100" stop="20261129154200 +0100" channel="Antena 3">
     <title lang="es">Deportes fin de semana</title>
     <desc lang="es">Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1105273" />
   </programme>
-  <programme start="20261129155000 +0100" stop="20261129155500 +0100" channel="Antena 3">
+  <programme start="20261129154200 +0100" stop="20261129154500 +0100" channel="Antena 3">
     <title lang="es">Al detalle</title>
     <desc lang="es">Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4456265" />
     <episode-num system="onscreen">T1 Ep.331</episode-num>
   </programme>
-  <programme start="20261129155500 +0100" stop="20261129160000 +0100" channel="Antena 3">
+  <programme start="20261129154500 +0100" stop="20261129160000 +0100" channel="Antena 3">
     <title lang="es">Tu tiempo fin de semana</title>
     <desc lang="es">Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1105325" />
   </programme>
-  <programme start="20261129160000 +0100" stop="20261129175000 +0100" channel="Antena 3">
+  <programme start="20261129160000 +0100" stop="20261129174600 +0100" channel="Antena 3">
     <title lang="es">En guerra con mi abuelo</title>
     <desc lang="es">El joven Peter se ve obligado a abandonar su habitación cuando su abuelo Ed (Robert De Niro), recientemente enviudado, se muda a su casa. Con la ayuda de sus amigos, Peter declara la guerra a su abuelo para hacerle abandonar la habitación, pero Ed es un testarudo y no va a ponérselo nada fácil.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1864564" />
   </programme>
-  <programme start="20261129175000 +0100" stop="20261129193000 +0100" channel="Antena 3">
+  <programme start="20261129174600 +0100" stop="20261129193000 +0100" channel="Antena 3">
     <title lang="es">Todo Sobre Mi Padre</title>
     <desc lang="es">Cuando Sebastián le dice a su padre Salvo, un inmigrante italiano conservador, que va a casarse con su novia americana, Salvo insiste en pasar un fin de semana con los padres de ella.</desc>
     <category lang="es">Cine</category>
@@ -2291,47 +2291,46 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3511778" />
     <episode-num system="onscreen">T10</episode-num>
   </programme>
-  <programme start="20261129112200 +0100" stop="20261129124000 +0100" channel="Cuatro">
+  <programme start="20261129112200 +0100" stop="20261129124100 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: España, sin ir más lejos: Valencia</title>
     <desc lang="es">Marta Flich, Tamara Gorro y el 'chef' Ricard Camarena son los anfitriones de esta edición que recorre Valencia. El equipo vive nuevas experiencias en los principales atractivos turísticos, culturales y gastronómicos de la capital y de enclaves de la provincia.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1800659" />
   </programme>
-  <programme start="20261129124000 +0100" stop="20261129140000 +0100" channel="Cuatro">
+  <programme start="20261129124100 +0100" stop="20261129135700 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: Tanzania y Zanzíbar</title>
     <desc lang="es">Tanzania es el país del 'hakuna matata', de los safaris y de las espectaculares playas de Zanzíbar. ¿Te unes a nuestro viaje?</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1910538" />
   </programme>
-  <programme start="20261129140000 +0100" stop="20261129150000 +0100" channel="Cuatro">
+  <programme start="20261129135700 +0100" stop="20261129150000 +0100" channel="Cuatro">
     <title lang="es">Noticias Cuatro fin de semana</title>
     <desc lang="es">Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3890353" />
   </programme>
-  <programme start="20261129150000 +0100" stop="20261129153000 +0100" channel="Cuatro">
+  <programme start="20261129150000 +0100" stop="20261129153100 +0100" channel="Cuatro">
     <title lang="es">ElDesmarque de Cuatro mediodía fin de semana</title>
     <desc lang="es">Espacio conducido por Matías Prats Jr. que analiza los temas más relevantes de la actualidad futbolística y de otros deportes en una mesa de especialistas en información deportiva. Además, ''El Desmarque de Cuatro'' ofrece imágenes curiosas del universo deportivo.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4375042" />
   </programme>
-  <programme start="20261129153000 +0100" stop="20261129154000 +0100" channel="Cuatro">
+  <programme start="20261129153100 +0100" stop="20261129153900 +0100" channel="Cuatro">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261129154000 +0100" stop="20261129171500 +0100" channel="Cuatro">
+  <programme start="20261129153900 +0100" stop="20261129171900 +0100" channel="Cuatro">
     <title lang="es">Survivor</title>
     <desc lang="es">Una mujer norteamericana trabaja en Londres para el departamento de estado de EE. UU. Cuando las oficinas son bombardeadas, ella resulta ser la única superviviente, encontrándose además en medio de una trama conspiratoria que la hace sospechosa.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F3046359" />
   </programme>
-  <programme start="20261129171500 +0100" stop="20261129193000 +0100" channel="Cuatro">
+  <programme start="20261129171900 +0100" stop="20261129193000 +0100" channel="Cuatro">
     <title lang="es">Sr. y Sra. Smith</title>
     <desc lang="es">John Smith y su mujer Jane son una pareja normal que lleva una vida rutinaria en el típico suburbio residencial americano. Pero cada uno le oculta al otro un dato importante: los dos son en realidad asesinos a sueldo, muy bien pagados e increíblemente eficaces que, además, trabajan para organizaciones que compiten entre sí.</desc>
     <category lang="es">Cine</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3771678" />
   </programme>
   <programme start="20261129193000 +0100" stop="20261130001000 +0100" channel="Cuatro">
     <title lang="es">29N: España decide</title>
@@ -2546,39 +2545,39 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4511424" />
   </programme>
-  <programme start="20261129120000 +0100" stop="20261129135000 +0100" channel="Telecinco">
+  <programme start="20261129120000 +0100" stop="20261129135800 +0100" channel="Telecinco">
     <title lang="es">MotoGP - GP de Valencia</title>
     <sub-title lang="es">Carrera Moto2</sub-title>
     <desc lang="es">El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4511426" />
   </programme>
-  <programme start="20261129135000 +0100" stop="20261129150500 +0100" channel="Telecinco">
+  <programme start="20261129135800 +0100" stop="20261129151600 +0100" channel="Telecinco">
     <title lang="es">MotoGP - GP de Valencia</title>
     <sub-title lang="es">Carrera MotoGP</sub-title>
     <desc lang="es">El Mundial de motociclismo pone el broche de oro a su temporada en el circuito de Cheste. La cita valenciana servirá para homenajear a Marc Márquez tras conseguir el título la semana pasada en Portugal.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4511428" />
   </programme>
-  <programme start="20261129150500 +0100" stop="20261129153500 +0100" channel="Telecinco">
+  <programme start="20261129151600 +0100" stop="20261129153600 +0100" channel="Telecinco">
     <title lang="es">Informativos Telecinco Fin de Semana</title>
     <desc lang="es">Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P756592" />
   </programme>
-  <programme start="20261129153500 +0100" stop="20261129154500 +0100" channel="Telecinco">
+  <programme start="20261129153600 +0100" stop="20261129154800 +0100" channel="Telecinco">
     <title lang="es">El Desmarque Telecinco</title>
     <desc lang="es">El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4207085" />
   </programme>
-  <programme start="20261129154500 +0100" stop="20261129160000 +0100" channel="Telecinco">
+  <programme start="20261129154800 +0100" stop="20261129155900 +0100" channel="Telecinco">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261129160000 +0100" stop="20261129193000 +0100" channel="Telecinco">
+  <programme start="20261129155900 +0100" stop="20261129193000 +0100" channel="Telecinco">
     <title lang="es">Fiesta</title>
     <desc lang="es">Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.</desc>
     <category lang="es">Entretenimiento</category>
@@ -2831,32 +2830,32 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261129083000 +0100" stop="20261129104500 +0100" channel="La Sexta">
+  <programme start="20261129083000 +0100" stop="20261129105600 +0100" channel="La Sexta">
     <title lang="es">Aruser@s Weekend</title>
     <desc lang="es">Hans Arús y todo su equipo ocupan la tarde de los fines de semana con su magazine, para desgranar los temas de actualidad en tono de humor.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4460829" />
     <episode-num system="onscreen">T3 Ep.111</episode-num>
   </programme>
-  <programme start="20261129104500 +0100" stop="20261129121500 +0100" channel="La Sexta">
+  <programme start="20261129105600 +0100" stop="20261129121500 +0100" channel="La Sexta">
     <title lang="es">Equipo de investigación</title>
     <desc lang="es">Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261129121500 +0100" stop="20261129140000 +0100" channel="La Sexta">
+  <programme start="20261129121500 +0100" stop="20261129135500 +0100" channel="La Sexta">
     <title lang="es">Especial laSexta Noticias</title>
     <desc lang="es">Especial informativo para seguir en directo la jornada electoral, conocer los resultados y analizar las claves de una cita decisiva en las urnas.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4464525" />
   </programme>
-  <programme start="20261129140000 +0100" stop="20261129150500 +0100" channel="La Sexta">
+  <programme start="20261129135500 +0100" stop="20261129150400 +0100" channel="La Sexta">
     <title lang="es">laSexta Noticias Fin de Semana</title>
     <desc lang="es">Informativo que resume lo más destacado del día de la mano de Ana Cuesta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP1105279" />
   </programme>
-  <programme start="20261129150500 +0100" stop="20261129151500 +0100" channel="La Sexta">
+  <programme start="20261129150400 +0100" stop="20261129151500 +0100" channel="La Sexta">
     <title lang="es">laSexta Deportes Fin de Semana</title>
     <desc lang="es">Un espacio que recoge toda la actualidad deportiva de cada jornada. El programa, presentado porÓscar Rincón, ofrece la más completa información del fútbol, el mejor baloncesto nacional e internacional y la Fórmula 1.</desc>
     <category lang="es">Información</category>
@@ -2868,14 +2867,14 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP985259" />
   </programme>
-  <programme start="20261129153000 +0100" stop="20261129182000 +0100" channel="La Sexta">
+  <programme start="20261129153000 +0100" stop="20261129182300 +0100" channel="La Sexta">
     <title lang="es">La Roca</title>
     <desc lang="es">Un espacio en el que Nuria Roca y un sinfín de colaboradores analizarán la actualidad política y social, realizarán entrevistas y nos darán una dosis de entretenimiento. En el primer tramo, la presentadora, Juan del Val, Sara Ramos, Antonia San Juan, Nacho García y Berni Barrachina arrancarán con los mejores chistes, analizando las críticas de internautas y con divertidos debates, entre otros temas. Además, el programa contará con espacios dedicados a la divulgación científica con experimentos para todos los públicos.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4460831" />
     <episode-num system="onscreen">T6 Ep.260</episode-num>
   </programme>
-  <programme start="20261129182000 +0100" stop="20261129212000 +0100" channel="La Sexta">
+  <programme start="20261129182300 +0100" stop="20261129212000 +0100" channel="La Sexta">
     <title lang="es">Epecial ARV: Objetivo Moncloa previo</title>
     <desc lang="es">Antonio García Ferreras y Ana Pastor se ponen al frente de este especial para seguir la actualidad de los comicios. Además, desde las 18:30h ofrecerán a la audiencia los primeros análisis a pie de urna.</desc>
     <category lang="es">Información</category>
@@ -3261,55 +3260,60 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4511426" />
   </programme>
-  <programme start="20261129131500 +0100" stop="20261129145500 +0100" channel="Movistar Plus">
+  <programme start="20261129131500 +0100" stop="20261129144800 +0100" channel="Movistar Plus">
     <title lang="es">MotoGP - GP de Valencia</title>
     <sub-title lang="es">Carrera MotoGP</sub-title>
     <desc lang="es">El Mundial de motociclismo pone el broche de oro a su temporada en el circuito de Cheste. La cita valenciana servirá para homenajear a Marc Márquez tras conseguir el título la semana pasada en Portugal.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4511428" />
   </programme>
-  <programme start="20261129145500 +0100" stop="20261129150700 +0100" channel="Movistar Plus">
+  <programme start="20261129144800 +0100" stop="20261129151900 +0100" channel="Movistar Plus">
     <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
     <sub-title lang="es">Final Italia-España</sub-title>
     <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2713305V4438288" />
   </programme>
-  <programme start="20261129150700 +0100" stop="20261129171000 +0100" channel="Movistar Plus">
-    <title lang="es">Copa Davis. Fase Final: Italia - España</title>
+  <programme start="20261129151900 +0100" stop="20261129171000 +0100" channel="Movistar Plus">
+    <title lang="es">Copa Davis. Fase Final: Partido 1 Italia - España</title>
     <desc lang="es">España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Martínez y Marcel Granollers.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4522445" />
   </programme>
-  <programme start="20261129171000 +0100" stop="20261129172500 +0100" channel="Movistar Plus">
+  <programme start="20261129171000 +0100" stop="20261129184400 +0100" channel="Movistar Plus">
     <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title lang="es">TBC</sub-title>
+    <sub-title lang="es">Final Italia-España</sub-title>
     <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2713305V4438288" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2722096V4438287" />
   </programme>
-  <programme start="20261129172500 +0100" stop="20261129193000 +0100" channel="Movistar Plus">
-    <title lang="es">Copa Davis. Fase Final: Final Partido 2</title>
+  <programme start="20261129184400 +0100" stop="20261129203000 +0100" channel="Movistar Plus">
+    <title lang="es">Copa Davis. Fase Final: Partido 2 Italia - España</title>
     <desc lang="es">España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Martínez y Marcel Granollers.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4522447" />
   </programme>
-  <programme start="20261129193000 +0100" stop="20261129200000 +0100" channel="Movistar Plus">
+  <programme start="20261129203000 +0100" stop="20261129204500 +0100" channel="Movistar Plus">
     <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title lang="es">TBC</sub-title>
+    <sub-title lang="es">Final Italia-España</sub-title>
     <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2713305V4438288" />
   </programme>
-  <programme start="20261129200000 +0100" stop="20261129203000 +0100" channel="Movistar Plus">
-    <title lang="es">DeportePlus Domingo</title>
-    <sub-title lang="es">29/11/2026</sub-title>
-    <desc lang="es">Un lugar donde cabe todo el deporte que se juega en el planeta de la mano de Juanma Castaño. La emoción y la pasión con las mejores imágenes, las previas, los resúmenes, los testimonios y el análisis de nuestros expertos.</desc>
+  <programme start="20261129204500 +0100" stop="20261129215500 +0100" channel="Movistar Plus">
+    <title lang="es">Copa Davis. Fase Final: Final Partido 3</title>
+    <desc lang="es">España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Martínez y Marcel Granollers.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4488160" />
-    <episode-num system="onscreen">T26/27</episode-num>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4522449" />
   </programme>
-  <programme start="20261129203000 +0100" stop="20261129205900 +0100" channel="Movistar Plus">
+  <programme start="20261129215500 +0100" stop="20261129221000 +0100" channel="Movistar Plus">
+    <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
+    <sub-title lang="es">Post Italia-España</sub-title>
+    <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2722095V4438286" />
+  </programme>
+  <programme start="20261129221000 +0100" stop="20261129223900 +0100" channel="Movistar Plus">
     <title lang="es">Leo Talks</title>
     <sub-title lang="es">Quemando tarjeta</sub-title>
     <desc lang="es">Leo Talks es una parodia de las charlas TED protagonizada por Leo Harlem, con un objetivo completamente opuesto al tono positivo y motivacional que caracteriza a las originales. Un formato que reinventa el monólogo clásico con una puesta en escena dinámica y un ritmo ágil.</desc>
@@ -3317,19 +3321,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4504307" />
     <episode-num system="onscreen">T7</episode-num>
   </programme>
-  <programme start="20261129205900 +0100" stop="20261129213100 +0100" channel="Movistar Plus">
+  <programme start="20261129223900 +0100" stop="20261129230000 +0100" channel="Movistar Plus">
     <title lang="es">Ilustres ignorantes</title>
     <sub-title lang="es">La vida laboral</sub-title>
     <desc lang="es">Ilustres Ignorantes, el programa más influyente de la comedia televisiva, es un debate absurdo e improvisado sobre los temas más variados. Nuestros tres presentadores junto a dos invitados de renombre tratan de abordar los grandes enigmas a los que se enfrenta la humanidad: la Inteligencia Artificial, la vida extraterrestre, los cortes de pelo de la Generación Z o cómo sacar las manchas de tomate de un túper. Un programa que lleva casi dos décadas en antena y por el que han pasado decenas de personalidades que se enfrentan al reto de hacer comedia con los grandes maestros del humor. Un espacio único en televisión donde solo tiene lugar la comedia irreverente y universal.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4515818" />
     <episode-num system="onscreen">T20</episode-num>
-  </programme>
-  <programme start="20261129213100 +0100" stop="20261129230000 +0100" channel="Movistar Plus">
-    <title lang="es">El pasajero</title>
-    <desc lang="es">Las dificultades económicas empujan a un conductor somalí-estadounidense, Hassan, a aceptar un encargo fuera de las normas: trasladar a un joven desde el aeropuerto de Minneapolis hasta Chicago. Sin embargo, las preguntas, los silencios y el comportamiento de su pasajero convierten el trayecto en una amenaza creciente de la que no resulta fácil escapar.</desc>
-    <category lang="es">Cine</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491937" />
   </programme>
   <programme start="20261129230000 +0100" stop="20261130003000 +0100" channel="Movistar Plus">
     <title lang="es">DeportePlus con Juanma Castaño</title>
@@ -11593,19 +11591,26 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4504049" />
   </programme>
-  <programme start="20261129145500 +0100" stop="20261129172000 +0100" channel="M+ Vamos">
+  <programme start="20261129145500 +0100" stop="20261129170000 +0100" channel="M+ Vamos">
     <title lang="es">Serie A Calcio: Sassuolo - Nápoles</title>
     <desc lang="es">El fútbol italiano cuenta con uno de los campeonatos más prestigiosos de todo el planeta, la Serie A. La liga cuenta con gigantes del fútbol mundial y cultiva alguna de las rivalidades más encarnizadas de este deporte. El Inter defiende 'Scudetto'.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4495117" />
   </programme>
-  <programme start="20261129172000 +0100" stop="20261129192000 +0100" channel="M+ Vamos">
+  <programme start="20261129170000 +0100" stop="20261129172000 +0100" channel="M+ Vamos">
+    <title lang="es">Bakalá</title>
+    <desc lang="es">Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4414957" />
+    <episode-num system="onscreen">T26/27 Ep.10</episode-num>
+  </programme>
+  <programme start="20261129172000 +0100" stop="20261129192900 +0100" channel="M+ Vamos">
     <title lang="es">Premier League: Arsenal - Manchester City</title>
     <desc lang="es">El Arsenal, líder y con pleno de victorias en casa, pone a prueba a un Manchester City que llega a seis puntos de sus rivales después de cuatro partidos de liga sin victoria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4500570" />
   </programme>
-  <programme start="20261129192000 +0100" stop="20261129213000 +0100" channel="M+ Vamos">
+  <programme start="20261129192900 +0100" stop="20261129213000 +0100" channel="M+ Vamos">
     <title lang="es">Bundesliga: Borussia Dortmund- Bayer Leverkusen</title>
     <desc lang="es">La Bundesliga pone un año más en juego la Ensaladera de Plata más famosa del fútbol continental. Sus 18 equipos despliegan un juego táctico e intenso en estadios siempre llenos y coloridos. El hegemónico Bayern defiende título.</desc>
     <category lang="es">Deportes</category>
@@ -12851,43 +12856,35 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4504050" />
     <episode-num system="onscreen">T52</episode-num>
   </programme>
-  <programme start="20261130032200 +0100" stop="20261130043000 +0100" channel="M+ Documentales">
-    <title lang="es">La última llamada</title>
-    <sub-title lang="es">Felipe González</sub-title>
-    <desc lang="es">Serie documental que, por primera vez en la historia, reúne bajo el mismo título a los cuatro expresidentes vivos del Gobierno para explorar sus respectivos viajes personales y políticos, desde su llegada al poder, cuando encarnan la esperanza del cambio, hasta los momentos más críticos en los que deben tomar decisiones que definen el rumbo del país.</desc>
+  <programme start="20261130032200 +0100" stop="20261130041500 +0100" channel="M+ Documentales">
+    <title lang="es">Luz en la oscuridad: Daniela, Dulce y Bella - Parte I</title>
+    <desc lang="es">Josetxu no regresa a casa después de un viaje de fin de semana. Antes de salir de Getxo, le confesó a un amigo que había ligado con una chica por internet. Cuando la policía vasca comienza su búsqueda, el rastro de su coche se pierde en algún punto del desierto que rodea a la comarca de la Ribera Alta del Ebro. La Guardia Civil está al corriente de al menos otros dos casos similares ocurridos en la zona durante el verano de 2019. Dos hombres que acudieron a una cita en la que el deseo se transformó en violencia. Sin embargo, esas dos víctimas sobrevivieron para contarlo ¿Por qué Josetxu no aparece por ningún lado?</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4431868" />
-    <episode-num system="onscreen">T1 Ep.1</episode-num>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4412441" />
   </programme>
-  <programme start="20261130043000 +0100" stop="20261130053500 +0100" channel="M+ Documentales">
-    <title lang="es">La última llamada</title>
-    <sub-title lang="es">José María Aznar</sub-title>
-    <desc lang="es">Serie documental que, por primera vez en la historia, reúne bajo el mismo título a los cuatro expresidentes vivos del Gobierno para explorar sus respectivos viajes personales y políticos, desde su llegada al poder, cuando encarnan la esperanza del cambio, hasta los momentos más críticos en los que deben tomar decisiones que definen el rumbo del país.</desc>
+  <programme start="20261130041500 +0100" stop="20261130050900 +0100" channel="M+ Documentales">
+    <title lang="es">Luz en la oscuridad: Daniela, Dulce y Bella - Parte II</title>
+    <desc lang="es">La policía vasca y la guardia civil de Zaragoza buscan a Josetxu sin descanso hasta que una pista inesperada cambia por completo el caso. Un hombre se presenta en casa del desaparecido diciendo que ha comprado su coche. ¿Quién ha vendido su vehículo? Los investigadores tienen que encontrar quién hay detrás de estos asaltos porque están seguros que van a volver a atacar muy pronto. No hay tiempo que perder.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4431870" />
-    <episode-num system="onscreen">T1 Ep.2</episode-num>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4412445" />
   </programme>
-  <programme start="20261130053500 +0100" stop="20261130063100 +0100" channel="M+ Documentales">
-    <title lang="es">La última llamada</title>
-    <sub-title lang="es">José Luis Rodríguez Zapatero</sub-title>
-    <desc lang="es">Serie documental que, por primera vez en la historia, reúne bajo el mismo título a los cuatro expresidentes vivos del Gobierno para explorar sus respectivos viajes personales y políticos, desde su llegada al poder, cuando encarnan la esperanza del cambio, hasta los momentos más críticos en los que deben tomar decisiones que definen el rumbo del país.</desc>
+  <programme start="20261130050900 +0100" stop="20261130060400 +0100" channel="M+ Documentales">
+    <title lang="es">Luz en la oscuridad: El niño pintor - Parte I</title>
+    <desc lang="es">El 6 de abril 1987, en Málaga, David Guerrero sale de su casa y desaparece. A sus 13 años, es un niño prodigio de la pintura. Ese día le espera un periodista en la galería donde había expuesto por primera vez un cuadro. Pero David no se presenta. ¿Cómo puede ser que un niño salga de su casa y desaparezca sin que nadie vea nada? Casi 40 años después, esta pregunta aún no tiene respuesta. La policía mantiene abierta la investigación y la familia de David continúa esperando que, un día, su hijo vuelva a casa.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4431872" />
-    <episode-num system="onscreen">T1 Ep.3</episode-num>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4412449" />
   </programme>
-  <programme start="20261130063100 +0100" stop="20261130073300 +0100" channel="M+ Documentales">
-    <title lang="es">La última llamada</title>
-    <sub-title lang="es">Mariano Rajoy</sub-title>
-    <desc lang="es">Serie documental que, por primera vez en la historia, reúne bajo el mismo título a los cuatro expresidentes vivos del Gobierno para explorar sus respectivos viajes personales y políticos, desde su llegada al poder, cuando encarnan la esperanza del cambio, hasta los momentos más críticos en los que deben tomar decisiones que definen el rumbo del país.</desc>
+  <programme start="20261130060400 +0100" stop="20261130065700 +0100" channel="M+ Documentales">
+    <title lang="es">Luz en la oscuridad: El niño pintor - Parte II</title>
+    <desc lang="es">El 6 de abril 1987, en Málaga, David Guerrero sale de su casa y desaparece. A sus 13 años, es un niño prodigio de la pintura. Ese día le espera un periodista en la galería donde había expuesto por primera vez un cuadro. Pero David no se presenta. ¿Cómo puede ser que un niño salga de su casa y desaparezca sin que nadie vea nada? Casi 40 años después, esta pregunta aún no tiene respuesta. La policía mantiene abierta la investigación y la familia de David continúa esperando que, un día, su hijo vuelva a casa.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4431874" />
-    <episode-num system="onscreen">T1 Ep.4</episode-num>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4412453" />
   </programme>
-  <programme start="20261130073300 +0100" stop="20261130080000 +0100" channel="M+ Documentales">
-    <title lang="es">One Zoo Three: Día de práctica</title>
-    <desc lang="es">Hoy los chicos no solo van a aprender mucho. También les espera un día de lo más emocionante en el zoo. Aaron llevará al zoo a una serpiente gigantesca. Cam se pateará todo el zoo para esconderse de sus perseguidores.</desc>
+  <programme start="20261130065700 +0100" stop="20261130080000 +0100" channel="M+ Documentales">
+    <title lang="es">La maldición del azúcar</title>
+    <desc lang="es">¿Cuál es el precio del azúcar? Esta investigación histórica revela un sistema global que, aún hoy, se alimenta de la explotación de la tierra y de las personas, con raíces profundas en su origen más oscuro: la esclavitud.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4099551" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4408967" />
   </programme>
   <programme start="20261130080000 +0100" stop="20261130084900 +0100" channel="M+ Documentales">
     <title lang="es">La cara oculta de Pompeya</title>
@@ -22217,20 +22214,20 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4334698" />
   </programme>
-  <programme start="20261129144500 +0100" stop="20261129174000 +0100" channel="M+ Vamos 2">
+  <programme start="20261129144500 +0100" stop="20261129174400 +0100" channel="M+ Vamos 2">
     <title lang="es">OXER Hípica</title>
     <sub-title lang="es">Longines FEI Jumping World Cup Gran Premio Mutua Ciudad de Madrid</sub-title>
     <desc lang="es">La Liga Nacional de Saltos de la RFHE afronta en 2026 su cuarta temporada consolidada como el gran circuito del salto de obstáculos en España. Integrada por concursos nacionales de máxima categoría (CSN5*), la Liga reúne a los mejores binomios del panorama nacional en un calendario común que reparte premios propios en cada sede y culmina con una clasificación final que reconoce la regularidad y la excelencia deportiva.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4107606" />
   </programme>
-  <programme start="20261129174000 +0100" stop="20261129180000 +0100" channel="M+ Vamos 2">
+  <programme start="20261129174400 +0100" stop="20261129175100 +0100" channel="M+ Vamos 2">
     <title lang="es">Previas Ventanas FIBA</title>
     <sub-title lang="es">España - Grecia</sub-title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4463221" />
   </programme>
-  <programme start="20261129180000 +0100" stop="20261129201000 +0100" channel="M+ Vamos 2">
+  <programme start="20261129175100 +0100" stop="20261129201000 +0100" channel="M+ Vamos 2">
     <title lang="es">FIBA Copa del Mundo. Clasificatorios: España - Grecia</title>
     <desc lang="es">Tras vencer a Montenegro, la Selección de Chus Mateo respira más tranquila. A Fontes Do Sar llega una Grecia contra las cuerdas. Si la supera, España podría tener pie y medio en Catar.</desc>
     <category lang="es">Deportes</category>
@@ -22318,54 +22315,46 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4484048" />
   </programme>
-  <programme start="20261129173000 +0100" stop="20261129194000 +0100" channel="M+ Vamos 3">
+  <programme start="20261129173000 +0100" stop="20261129200700 +0100" channel="M+ Vamos 3">
     <title lang="es">Nations Championship: Sudáfrica - Francia</title>
     <desc lang="es">Sudáfrica y Francia, los colosos del Sur y del Norte, respectivamente, se juegan la primera corona del Nations Championship en un partidazo en Twickenham.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520158" />
   </programme>
-  <programme start="20261129194000 +0100" stop="20261129195500 +0100" channel="M+ Vamos 3">
-    <title lang="es">Lo mejor de la Diamond League</title>
-    <sub-title lang="es">Zurich</sub-title>
-    <desc lang="es">Repasamos los momentos más destacados y las mejores imágenes de las 14 citas de la temporada de Diamond League: desde Doha hasta Bruselas.</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4477726" />
-  </programme>
-  <programme start="20261129195500 +0100" stop="20261129220000 +0100" channel="M+ Vamos 3">
+  <programme start="20261129200700 +0100" stop="20261129220500 +0100" channel="M+ Vamos 3">
     <title lang="es">Brasileirao: Coritiba - Flamengo</title>
     <desc lang="es">Con dos jornadas aún por disputar Flamengo ya es campeón por décima vez del Brasileirao. El empate ante Palmeiras ha asegurado el título para los de Leonardo Jardim. Coritiba ya tiene en el bolsillo la salvación.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518758" />
   </programme>
-  <programme start="20261129220000 +0100" stop="20261129230000 +0100" channel="M+ Vamos 3">
-    <title lang="es">Las Carreras</title>
-    <sub-title lang="es">Hipódromo de La Zarzuela 29/11/2026</sub-title>
-    <desc lang="es">Las mejores carreras de caballos del Circuito Profesional donde están presentes los mejores jinetes y caballos de nuestro país desde los hipódromos más prestigiosos y famosos. Las temporadas de primavera, otoño y las carreras nocturnas.</desc>
+  <programme start="20261129220500 +0100" stop="20261129230500 +0100" channel="M+ Vamos 3">
+    <title lang="es">Informe Plus+. Todas las cartas a Celia</title>
+    <desc lang="es">Celia era una de las grandes promesas del golf español hasta que fue brutalmente asesinada en el campus de Iowa donde estudiaba. Cinco años después de su marcha la figura de Celia se ha convertido en todo un símbolo.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4474401" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4336157" />
   </programme>
-  <programme start="20261129230000 +0100" stop="20261130000000 +0100" channel="M+ Vamos 3">
+  <programme start="20261129230500 +0100" stop="20261130000500 +0100" channel="M+ Vamos 3">
     <title lang="es">Informe Plus. La fe de Vicky</title>
     <desc lang="es">La mejor futbolista joven de Europa. Dos veces premio Kopa. A sus 20 años, Vicky López tiene ya un palmarés futbolístico impresionante, con el FC Barcelona y con la selección española. Y una historia personal marcada por su talento precoz y por el prematuro fallecimiento de su madre, Joy, cuando Vicky era apenas una niña. Rompió récords en el Madrid CFF, acumula títulos con el Barça y es una fija en la Roja. Muchos ponen un Balón de Oro en su horizonte. Ella aspira a seguir bailando sobre el césped.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4516342" />
   </programme>
-  <programme start="20261130000000 +0100" stop="20261130005500 +0100" channel="M+ Vamos 3">
+  <programme start="20261130000500 +0100" stop="20261130010000 +0100" channel="M+ Vamos 3">
     <title lang="es">Carolina Marín: la lucha infinita</title>
     <desc lang="es">La tres veces campeona del mundo y única jugadora de bádminton occidental en ser campeona olímpica, ha anunciado su retirada. Este documental muestra cómo la ganadora del premio Princesa de Asturias de los deportes 2024 lo arriesgó todo con una preparación extrema, física y mental. Una historia de éxito, dolor, sacrificio, esfuerzo y resiliencia sobre cómo el deporte puede ser cruel, pero la vida también puede ser reparadora.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4323015" />
   </programme>
-  <programme start="20261130005500 +0100" stop="20261130075500 +0100" channel="M+ Vamos 3">
+  <programme start="20261130010000 +0100" stop="20261130080000 +0100" channel="M+ Vamos 3">
     <title lang="es">M+ Vamos 3</title>
     <desc lang="es">Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2497185V4246862" />
   </programme>
-  <programme start="20261130075500 +0100" stop="20261130195500 +0100" channel="M+ Vamos 3">
+  <programme start="20261130080000 +0100" stop="20261130200000 +0100" channel="M+ Vamos 3">
     <title lang="es">M+ Vamos 3</title>
   </programme>
-  <programme start="20261130195500 +0100" stop="20261201000000 +0100" channel="M+ Vamos 3">
+  <programme start="20261130200000 +0100" stop="20261201000000 +0100" channel="M+ Vamos 3">
     <title lang="es">M+ Vamos 3</title>
   </programme>
   <programme start="20261129001000 +0100" stop="20261129012700 +0100" channel="M+ LALIGA">
@@ -23711,49 +23700,62 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3824946" />
     <episode-num system="onscreen">T46</episode-num>
   </programme>
-  <programme start="20261129110000 +0100" stop="20261129125000 +0100" channel="M+ Deportes">
+  <programme start="20261129110000 +0100" stop="20261129130800 +0100" channel="M+ Deportes">
     <title lang="es">SailGP: Abu Dabi Jornada 2</title>
     <desc lang="es">La temporada 2025/26 de SailGP reúne a los mejores equipos  en una competición global de alta velocidad con los espectaculares catamaranes F50.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4380288" />
   </programme>
-  <programme start="20261129125000 +0100" stop="20261129144500 +0100" channel="M+ Deportes">
-    <title lang="es">Top 14 Rugby: Racing 92 - Section Paloise</title>
-    <desc lang="es">Un Racing 92 en apuros retorna a su Plenitude Arena de París para recibir a una pletórica Section Paloise por la 10ª jornada del TOP 14.</desc>
+  <programme start="20261129130800 +0100" stop="20261129140500 +0100" channel="M+ Deportes">
+    <title lang="es">Informe Plus. Toni Bou, 40 de 40</title>
+    <desc lang="es">Toni Bou lleva casi dos décadas haciendo posible lo imposible. Desde 2007, el piloto de trial ha construido una trayectoria sin precedentes hasta alcanzar una cifra extraordinaria: 40 títulos mundiales. Pero detrás de los récords, las victorias y una superioridad que parece no tener fin, hay una historia de sacrificio, dolor, evolución y una ambición intacta.Este Informe Plus muestra desde dentro la conquista de su Mundial número 40, un hito con el que Toni Bou ha vuelto a hacer historia y se consagra como uno de los deportistas más laureados de todos los tiempos.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4519167" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4510777" />
   </programme>
-  <programme start="20261129144500 +0100" stop="20261129172000 +0100" channel="M+ Deportes">
+  <programme start="20261129140500 +0100" stop="20261129144500 +0100" channel="M+ Deportes">
+    <title lang="es">Gracias, Carolina. Una mirada hacia delante</title>
+    <desc lang="es">Carolina Marín, campeona europea, mundial y olímpica de bádminton, se sienta con Amaya Valdemoro, la mejor jugadora de la historia del baloncesto español, para reflexionar sobre su nueva vida tras anunciar la retirada. Dos mujeres, deportistas de elite y pioneras, conversan además sobre causas y consecuencias de unas carreras llenas de esfuerzo, sacrificios, obstáculos y, por supuesto, éxitos.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4482073" />
+  </programme>
+  <programme start="20261129144500 +0100" stop="20261129174800 +0100" channel="M+ Deportes">
     <title lang="es">OXER Hípica</title>
     <sub-title lang="es">Longines FEI Jumping World Cup Gran Premio Mutua Ciudad de Madrid</sub-title>
     <desc lang="es">La Liga Nacional de Saltos de la RFHE afronta en 2026 su cuarta temporada consolidada como el gran circuito del salto de obstáculos en España. Integrada por concursos nacionales de máxima categoría (CSN5*), la Liga reúne a los mejores binomios del panorama nacional en un calendario común que reparte premios propios en cada sede y culmina con una clasificación final que reconoce la regularidad y la excelencia deportiva.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4107606" />
   </programme>
-  <programme start="20261129172000 +0100" stop="20261129191000 +0100" channel="M+ Deportes">
+  <programme start="20261129174800 +0100" stop="20261129193900 +0100" channel="M+ Deportes">
     <title lang="es">Premier Padel. México: Alfonso/Libaak - Leal/Guerrero</title>
     <desc lang="es">Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4459286" />
   </programme>
-  <programme start="20261129191000 +0100" stop="20261129203800 +0100" channel="M+ Deportes">
+  <programme start="20261129193900 +0100" stop="20261129214600 +0100" channel="M+ Deportes">
     <title lang="es">SailGP: Abu Dabi Jornada 2</title>
     <desc lang="es">La temporada 2025/26 de SailGP reúne a los mejores equipos  en una competición global de alta velocidad con los espectaculares catamaranes F50.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4380288" />
   </programme>
-  <programme start="20261129203800 +0100" stop="20261129210500 +0100" channel="M+ Deportes">
+  <programme start="20261129214600 +0100" stop="20261129221300 +0100" channel="M+ Deportes">
     <title lang="es">Vela Panorama</title>
     <sub-title lang="es">Copa de España de Snipe. Clasificatoria para el Mundial. Los Nietos Cartagena</sub-title>
     <desc lang="es">Las mejores competiciones vinculadas a la vela y el mar.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2563934V4305990" />
   </programme>
-  <programme start="20261129210500 +0100" stop="20261129230000 +0100" channel="M+ Deportes">
-    <title lang="es">Nations Championship: Sudáfrica - Francia</title>
-    <desc lang="es">Sudáfrica y Francia, los colosos del Sur y del Norte, respectivamente, se juegan la primera corona del Nations Championship en un partidazo en Twickenham.</desc>
+  <programme start="20261129221300 +0100" stop="20261129224400 +0100" channel="M+ Deportes">
+    <title lang="es">World of free sports</title>
+    <desc lang="es">El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520158" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4022933" />
+    <episode-num system="onscreen">T46</episode-num>
+  </programme>
+  <programme start="20261129224400 +0100" stop="20261129230000 +0100" channel="M+ Deportes">
+    <title lang="es">Vitoria-Gasteiz BTT Basque Country</title>
+    <desc lang="es">Vitoria-Gasteiz BTT Basque Country.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2569899V4307551" />
   </programme>
   <programme start="20261129230000 +0100" stop="20261130012500 +0100" channel="M+ Deportes">
     <title lang="es">Premier Padel. México: Sánchez/Ustero - Josemaría/González</title>
@@ -23877,66 +23879,66 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4406652" />
   </programme>
-  <programme start="20261129143000 +0100" stop="20261129150000 +0100" channel="M+ Deportes 2">
+  <programme start="20261129143000 +0100" stop="20261129151900 +0100" channel="M+ Deportes 2">
     <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title lang="es">TBC</sub-title>
+    <sub-title lang="es">Final Italia-España</sub-title>
     <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2713305V4438288" />
   </programme>
-  <programme start="20261129150000 +0100" stop="20261129170000 +0100" channel="M+ Deportes 2">
-    <title lang="es">Copa Davis. Fase Final: Final Partido 1</title>
+  <programme start="20261129151900 +0100" stop="20261129182500 +0100" channel="M+ Deportes 2">
+    <title lang="es">Copa Davis. Fase Final: Partido 1 Italia - España</title>
     <desc lang="es">España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Martínez y Marcel Granollers.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4522445" />
   </programme>
-  <programme start="20261129170000 +0100" stop="20261129171500 +0100" channel="M+ Deportes 2">
+  <programme start="20261129182500 +0100" stop="20261129184400 +0100" channel="M+ Deportes 2">
     <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title lang="es">TBC</sub-title>
+    <sub-title lang="es">Final Italia-España</sub-title>
     <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2713305V4438288" />
   </programme>
-  <programme start="20261129171500 +0100" stop="20261129191500 +0100" channel="M+ Deportes 2">
-    <title lang="es">Copa Davis. Fase Final: Final Partido 2</title>
+  <programme start="20261129184400 +0100" stop="20261129203000 +0100" channel="M+ Deportes 2">
+    <title lang="es">Copa Davis. Fase Final: Partido 2 Italia - España</title>
     <desc lang="es">España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Martínez y Marcel Granollers.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4522447" />
   </programme>
-  <programme start="20261129191500 +0100" stop="20261129193000 +0100" channel="M+ Deportes 2">
+  <programme start="20261129203000 +0100" stop="20261129204500 +0100" channel="M+ Deportes 2">
     <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title lang="es">TBC</sub-title>
+    <sub-title lang="es">Final Italia-España</sub-title>
     <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2713305V4438288" />
   </programme>
-  <programme start="20261129193000 +0100" stop="20261129213000 +0100" channel="M+ Deportes 2">
+  <programme start="20261129204500 +0100" stop="20261129224500 +0100" channel="M+ Deportes 2">
     <title lang="es">Copa Davis. Fase Final: Final Partido 3</title>
     <desc lang="es">España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Martínez y Marcel Granollers.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4522449" />
   </programme>
-  <programme start="20261129213000 +0100" stop="20261129214500 +0100" channel="M+ Deportes 2">
+  <programme start="20261129224500 +0100" stop="20261129230000 +0100" channel="M+ Deportes 2">
     <title lang="es">La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title lang="es">TBC</sub-title>
+    <sub-title lang="es">Post Italia-España</sub-title>
     <desc lang="es">Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2713305V4438288" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2722095V4438286" />
   </programme>
-  <programme start="20261129214500 +0100" stop="20261130044500 +0100" channel="M+ Deportes 2">
+  <programme start="20261129230000 +0100" stop="20261130060000 +0100" channel="M+ Deportes 2">
     <title lang="es">M+  Deportes 2</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4406652" />
   </programme>
-  <programme start="20261130044500 +0100" stop="20261130080000 +0100" channel="M+ Deportes 2">
+  <programme start="20261130060000 +0100" stop="20261130091500 +0100" channel="M+ Deportes 2">
     <title lang="es">M+  Deportes 2</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4406652" />
   </programme>
-  <programme start="20261130080000 +0100" stop="20261130200000 +0100" channel="M+ Deportes 2">
+  <programme start="20261130091500 +0100" stop="20261130211500 +0100" channel="M+ Deportes 2">
     <title lang="es">M+ Deportes 2</title>
   </programme>
-  <programme start="20261130200000 +0100" stop="20261201000000 +0100" channel="M+ Deportes 2">
+  <programme start="20261130211500 +0100" stop="20261201000000 +0100" channel="M+ Deportes 2">
     <title lang="es">M+ Deportes 2</title>
   </programme>
   <programme start="20261129010000 +0100" stop="20261129074500 +0100" channel="M+ Deportes 3">
@@ -24180,44 +24182,44 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4515972" />
   </programme>
-  <programme start="20261129140000 +0100" stop="20261129170000 +0100" channel="M+ Golf">
+  <programme start="20261129140000 +0100" stop="20261129171300 +0100" channel="M+ Golf">
     <title lang="es">Ladies European Tour: Andalucía Costa del Sol. Open de España. Jornada 4</title>
     <desc lang="es">La Cala Resort en Mijas pone el broche de oro a la temporada en el Ladies European Tour. En esta 24 edición de nuestro Open, 14 españolas pelearán por ganar en casa y sumar el quinto trofeo para España en este torneo.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4515972" />
   </programme>
-  <programme start="20261129170000 +0100" stop="20261129180000 +0100" channel="M+ Golf">
+  <programme start="20261129171300 +0100" stop="20261129181300 +0100" channel="M+ Golf">
     <title lang="es">The 154th  Open Championship</title>
     <sub-title lang="es">Película Oficial The Open 2026</sub-title>
     <desc lang="es">Royal Birkdale acoge la edición 154 del Open en la que Ryan Fox acabará haciendo historia para su país a los 39 años.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4486970" />
   </programme>
-  <programme start="20261129180000 +0100" stop="20261129193000 +0100" channel="M+ Golf">
+  <programme start="20261129181300 +0100" stop="20261129194300 +0100" channel="M+ Golf">
     <title lang="es">PGA Tour Champions: Charles Schwab Cup Championship. Jornada 3</title>
     <desc lang="es">El campeón defensor de la Charles Schwab Cup, Stewart Cink, y Zach Johnson, se juegan terminar como Nº1 de la temporada en el PGA Tour Champions. Miguel Ángel Jiménez es el único español presente en Phoenix.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/GCPLPC2230" />
   </programme>
-  <programme start="20261129193000 +0100" stop="20261129210000 +0100" channel="M+ Golf">
+  <programme start="20261129194300 +0100" stop="20261129211300 +0100" channel="M+ Golf">
     <title lang="es">PGA Tour Champions: Charles Schwab Cup Championship. Jornada 4</title>
     <desc lang="es">El campeón defensor de la Charles Schwab Cup, Stewart Cink, y Zach Johnson, se juegan terminar como Nº1 de la temporada en el PGA Tour Champions. Miguel Ángel Jiménez es el único español presente en Phoenix.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/GCPLPC2230" />
   </programme>
-  <programme start="20261129210000 +0100" stop="20261130000000 +0100" channel="M+ Golf">
+  <programme start="20261129211300 +0100" stop="20261130002600 +0100" channel="M+ Golf">
     <title lang="es">Ladies European Tour: Andalucía Costa del Sol. Open de España. Jornada 4</title>
     <desc lang="es">La Cala Resort en Mijas pone el broche de oro a la temporada en el Ladies European Tour. En esta 24 edición de nuestro Open, 14 españolas pelearán por ganar en casa y sumar el quinto trofeo para España en este torneo.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4515972" />
   </programme>
-  <programme start="20261130000000 +0100" stop="20261130010000 +0100" channel="M+ Golf">
+  <programme start="20261130002600 +0100" stop="20261130012600 +0100" channel="M+ Golf">
     <title lang="es">PGA Tour: Presidents Cup. Película Oficial 2026</title>
     <desc lang="es">Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4486108" />
   </programme>
-  <programme start="20261130010000 +0100" stop="20261130080000 +0100" channel="M+ Golf">
+  <programme start="20261130012600 +0100" stop="20261130080000 +0100" channel="M+ Golf">
     <title lang="es">M+ Golf</title>
     <desc lang="es">M+ Golf.</desc>
     <category lang="es">Sin clasificar</category>
@@ -24367,108 +24369,106 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518447" />
   </programme>
-  <programme start="20261129112700 +0100" stop="20261129124800 +0100" channel="DAZN F1">
+  <programme start="20261129112700 +0100" stop="20261129125500 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Catar</title>
     <sub-title lang="es">Clasificación</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518449" />
   </programme>
-  <programme start="20261129124800 +0100" stop="20261129141900 +0100" channel="DAZN F1">
+  <programme start="20261129125500 +0100" stop="20261129150000 +0100" channel="DAZN F1">
     <title lang="es">Campeonato F2 de la FIA - Catar</title>
     <sub-title lang="es">Carrera</sub-title>
     <desc lang="es">Las Fórmula 2 es la antesala de la Fórmula 1 y prepara a jóvenes pilotos para sobresalir después en la categoría reina. Un campeonato que finalizará en el trazado árabe de Yas Marina el 26 de noviembre, después de celebrar 22 carreras en 11 prestigiosos circuitos.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518731" />
   </programme>
-  <programme start="20261129141900 +0100" stop="20261129150000 +0100" channel="DAZN F1">
-    <title lang="es">Gearbox</title>
-    <desc lang="es">Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2706425V4220782" />
-    <episode-num system="onscreen">T29</episode-num>
-  </programme>
-  <programme start="20261129150000 +0100" stop="20261129170000 +0100" channel="DAZN F1">
+  <programme start="20261129150000 +0100" stop="20261129165500 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Catar</title>
     <sub-title lang="es">Previo Carrera</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518451" />
   </programme>
-  <programme start="20261129170000 +0100" stop="20261129190000 +0100" channel="DAZN F1">
+  <programme start="20261129165500 +0100" stop="20261129185500 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Catar</title>
     <sub-title lang="es">Carrera</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518451" />
   </programme>
-  <programme start="20261129190000 +0100" stop="20261129203500 +0100" channel="DAZN F1">
+  <programme start="20261129185500 +0100" stop="20261129195200 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Catar</title>
     <sub-title lang="es">El Post de la Fórmula 1</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518453" />
   </programme>
-  <programme start="20261129203500 +0100" stop="20261129221000 +0100" channel="DAZN F1">
+  <programme start="20261129195200 +0100" stop="20261129211700 +0100" channel="DAZN F1">
     <title lang="es">Campeonato F2 de la FIA - Catar</title>
     <sub-title lang="es">Carrera</sub-title>
     <desc lang="es">Las Fórmula 2 es la antesala de la Fórmula 1 y prepara a jóvenes pilotos para sobresalir después en la categoría reina. Un campeonato que finalizará en el trazado árabe de Yas Marina el 26 de noviembre, después de celebrar 22 carreras en 11 prestigiosos circuitos.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518731" />
   </programme>
-  <programme start="20261129221000 +0100" stop="20261130001000 +0100" channel="DAZN F1">
+  <programme start="20261129211700 +0100" stop="20261129231500 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Catar</title>
     <sub-title lang="es">Carrera</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4518451" />
   </programme>
-  <programme start="20261130001000 +0100" stop="20261130004500 +0100" channel="DAZN F1">
+  <programme start="20261129231500 +0100" stop="20261129235000 +0100" channel="DAZN F1">
     <title lang="es">Gearbox</title>
     <desc lang="es">Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2706425V4220782" />
     <episode-num system="onscreen">T29</episode-num>
   </programme>
-  <programme start="20261130004500 +0100" stop="20261130025000 +0100" channel="DAZN F1">
+  <programme start="20261129235000 +0100" stop="20261130015500 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Brasil</title>
     <sub-title lang="es">Carrera</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4436763" />
   </programme>
-  <programme start="20261130025000 +0100" stop="20261130050000 +0100" channel="DAZN F1">
+  <programme start="20261130015500 +0100" stop="20261130040200 +0100" channel="DAZN F1">
     <title lang="es">Mundial de Fórmula 1: GP de Azerbaiyán: Carrera</title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4286292" />
   </programme>
-  <programme start="20261130050000 +0100" stop="20261130070000 +0100" channel="DAZN F1">
+  <programme start="20261130040200 +0100" stop="20261130060400 +0100" channel="DAZN F1">
     <title lang="es">Mundial de Fórmula 1: GP de Miami: Carrera</title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4098484" />
   </programme>
-  <programme start="20261130070000 +0100" stop="20261130091500 +0100" channel="DAZN F1">
+  <programme start="20261130060400 +0100" stop="20261130070000 +0100" channel="DAZN F1">
+    <title lang="es">Bravissimo</title>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2470416V4215349" />
+  </programme>
+  <programme start="20261130070000 +0100" stop="20261130091700 +0100" channel="DAZN F1">
     <title lang="es">Mundial de Fórmula 1: GP de Singapur: Carrera</title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4291808" />
   </programme>
-  <programme start="20261130091500 +0100" stop="20261130112000 +0100" channel="DAZN F1">
+  <programme start="20261130091700 +0100" stop="20261130112000 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Las Vegas</title>
     <sub-title lang="es">Carrera</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4440268" />
   </programme>
-  <programme start="20261130112000 +0100" stop="20261130133000 +0100" channel="DAZN F1">
+  <programme start="20261130112000 +0100" stop="20261130133200 +0100" channel="DAZN F1">
     <title lang="es">Mundial de Fórmula 1: GP de Estados Unidos: Carrera</title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4306941" />
   </programme>
-  <programme start="20261130133000 +0100" stop="20261130153500 +0100" channel="DAZN F1">
+  <programme start="20261130133200 +0100" stop="20261130153500 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Barcelona. Catalunya</title>
     <sub-title lang="es">Carrera</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
@@ -24516,14 +24516,14 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4484323" />
   </programme>
-  <programme start="20261130223500 +0100" stop="20261130230000 +0100" channel="DAZN F1">
+  <programme start="20261130223500 +0100" stop="20261130230300 +0100" channel="DAZN F1">
     <title lang="es">Código F1</title>
     <sub-title lang="es">Gran Bretaña</sub-title>
     <desc lang="es">Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2604573V4220717" />
   </programme>
-  <programme start="20261130230000 +0100" stop="20261201004000 +0100" channel="DAZN F1">
+  <programme start="20261130230300 +0100" stop="20261201004000 +0100" channel="DAZN F1">
     <title lang="es">Mundial F1 - GP de Bélgica</title>
     <sub-title lang="es">Box, Box</sub-title>
     <desc lang="es">Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
@@ -58775,17 +58775,17 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4521224" />
   </programme>
-  <programme start="20261129153500 +0100" stop="20261129173500 +0100" channel="M+ Deportes 4">
+  <programme start="20261129153500 +0100" stop="20261129180000 +0100" channel="M+ Deportes 4">
     <title lang="es">World Rugby Sevens Series: Domingo Dubai Session 4</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4521224" />
   </programme>
-  <programme start="20261129173500 +0100" stop="20261130003500 +0100" channel="M+ Deportes 4">
+  <programme start="20261129180000 +0100" stop="20261130010000 +0100" channel="M+ Deportes 4">
     <title lang="es">M+ Deportes 4</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1853471V1621459" />
   </programme>
-  <programme start="20261130003500 +0100" stop="20261130072500 +0100" channel="M+ Deportes 4">
+  <programme start="20261130010000 +0100" stop="20261130072500 +0100" channel="M+ Deportes 4">
     <title lang="es">M+ Deportes 4</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1853471V1621459" />
@@ -82739,7 +82739,7 @@
     <category lang="es">Igualdad</category>
     <icon src="https://img.rtve.es/imagenes/al-cielo-con-ella/01790687225784.jpg" />
   </programme>
-  <programme start="20261129001907 +0100" stop="20261129040000 +0100" channel="TV3_CAT">
+  <programme start="20261129001857 +0100" stop="20261129040000 +0100" channel="TV3_CAT">
     <title lang="es">Notícies 3CatInfo</title>
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
