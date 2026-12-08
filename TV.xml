@@ -1650,10 +1650,10 @@
   <programme start="20261208153500 +0100" stop="20261208181200 +0100" channel="Cuatro.TV">
     <title lang="es">Cine</title>
   </programme>
-  <programme start="20261208181200 +0100" stop="20261208200000 +0100" channel="Cuatro.TV">
+  <programme start="20261208181200 +0100" stop="20261208200800 +0100" channel="Cuatro.TV">
     <title lang="es">Cine</title>
   </programme>
-  <programme start="20261208200000 +0100" stop="20261208204500 +0100" channel="Cuatro.TV">
+  <programme start="20261208200800 +0100" stop="20261208204500 +0100" channel="Cuatro.TV">
     <title lang="es">Noticias Cuatro</title>
     <desc lang="es">Informativo vespertino de Cuatro que ofrece las noticias tanto nacionales como internacionales, y que pretende ser una ventana abierta a la actualidad, la reflexión y el análisis. Javier Ruiz se encarga de conducir el espacio.</desc>
     <category lang="es">Información</category>
@@ -1686,10 +1686,10 @@
   </programme>
   <programme start="20261209024000 +0100" stop="20261209035000 +0100" channel="Cuatro.TV">
     <title lang="es">En el punto de mira</title>
-    <desc lang="es">El año pasado se dispararon los accidentes laborales en carretera, ¿cuántos son por cansancio? Los reporteros de Cuatro viajan por todo el país para recoger el testimonio de conductores y trabajadores de bares y restaurantes que sufren condiciones abusivas y a los que algunos califican como esclavos del siglo XXI.</desc>
+    <sub-title lang="es">Trabajar sin descansar</sub-title>
+    <desc lang="es">Programa de investigación periodística en el que, experimentados reporteros, enseñan la cara oculta de la actualidad social de mayor interés. Para ello, se sirven de las últimas tecnologías empleando drones y sistemas de grabación multicámara con dispositivos ocultos.</desc>
     <category lang="es">Información</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4472836" />
-    <episode-num system="onscreen">T7 Ep.16</episode-num>
+    <episode-num system="onscreen">T8</episode-num>
   </programme>
   <programme start="20261209035000 +0100" stop="20261209070000 +0100" channel="Cuatro.TV">
     <title lang="es">Puro Cuatro</title>
@@ -18508,291 +18508,261 @@
     <desc lang="eu">A Seriea: Jaka-Mariezkurrena II/Artola-Albisu. B Seriea: Senar-Eskiroz vs Amiano-Aranguren. Beotibar, Tolosa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/f25d542c-1811-45da-9e9b-66f1f9c2c92c.jpg" />
   </programme>
-  <programme start="20261208190009 +0000" stop="20261208193509 +0000" channel="ETB1.TV">
+  <programme start="20261208190009 +0000" stop="20261208193455 +0000" channel="ETB1.TV">
     <title lang="eu">Gaur egun</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/88254b05-255d-4dfc-af13-6a01ac8207a5.jpg" />
   </programme>
-  <programme start="20261208193509 +0000" stop="20261208195525 +0000" channel="ETB1.TV">
+  <programme start="20261208193455 +0000" stop="20261208230455 +0000" channel="ETB1.TV">
     <title lang="eu">Kirolak</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/7813dbe0-44f2-4ff7-bce6-53980c97ab64.jpg" />
   </programme>
-  <programme start="20261208195525 +0000" stop="20261208200715 +0000" channel="ETB1.TV">
-    <title lang="eu">Eguraldia</title>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/3a014803-b97f-44e4-9fe7-626321923fe6.jpg" />
-  </programme>
-  <programme start="20261208200715 +0000" stop="20261208201211 +0000" channel="ETB1.TV">
-    <title lang="eu">Bertsolari Perfilak</title>
-    <sub-title lang="eu">Beñat Gaztelumendi</sub-title>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/bf9375b9-8524-4114-9fdb-d48a5c08b71e.jpg" />
-  </programme>
-  <programme start="20261208201211 +0000" stop="20261208210744 +0000" channel="ETB1.TV">
-    <title lang="eu">Mihiluze</title>
-    <sub-title lang="eu">10.atala</sub-title>
-    <desc lang="eu">Lehiakideak: Jon Arana, Unai Etxabe, Aitor Iñiguez de Heredia, Omar Herrera, Alicia Santamaria eta Amaia Santamaria.</desc>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7526b45-ffcd-45e6-9178-0be8b56f3be3.jpg" />
-  </programme>
-  <programme start="20261208210744 +0000" stop="20261208223855 +0000" channel="ETB1.TV">
-    <title lang="eu">Gaupasa</title>
-    <sub-title lang="eu">Kepa Errasti</sub-title>
-    <desc lang="eu">Kepa Errasti da entrega honen protagonista nagusia. Platerean elkarrizketa bat egiten da, eta, bertan, programan parte hartzen duten hainbat aktore definitzen dira, besteak beste, Jon Plazaola. Aktoreak, gainera, bere musika-alderdia erakusten du, fado bat interpretatuz eta gitarra ukituz. Gauean, Aitziber Garmendiarekin, Puri San Demetrio euskaltzainarekin, eta Jon Plazaolarekin, El Penorekin, skettxeak egingo dira, Gaubandak Piratarekin egingo duen emanaldiarekin batera.</desc>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/39a20c37-3c72-4f4f-ac17-7ba41135016a.jpg" />
-  </programme>
-  <programme start="20261208223855 +0000" stop="20261208230355 +0000" channel="ETB1.TV">
-    <title lang="eu">DA! Kulturaren Jaialdia</title>
-    <sub-title lang="eu">5. eguna</sub-title>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/29767330-5ca9-42d0-9355-fe5246f5ea95.jpg" />
-  </programme>
-  <programme start="20261208230355 +0000" stop="20261208230850 +0000" channel="ETB1.TV">
+  <programme start="20261208230455 +0000" stop="20261208230951 +0000" channel="ETB1.TV">
     <title lang="eu">KULT_planak</title>
     <sub-title lang="eu">Abenduaren 8ko kultur planak</sub-title>
     <desc lang="eu">Etzakit taldearen kontzertua Bilbon, “Mugarri” antzezlana Leitzan, Xiberoa Zinez zinema zikloa Maulen, “Murren bidaia” haur-antzezlana Donostian eta Mugan eta Kattalin eta Nenufarrak taldeen kontzertuak Gasteizen.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/b42d79e4-ec43-4e26-bd67-5b96e2c36a73.jpg" />
   </programme>
-  <programme start="20261208230850 +0000" stop="20261208233937 +0000" channel="ETB1.TV">
+  <programme start="20261208230951 +0000" stop="20261208234038 +0000" channel="ETB1.TV">
     <title lang="eu">Sustraia</title>
     <sub-title lang="eu">30.atala</sub-title>
     <desc lang="eu">Gaurko saioan Saratxo mendira igoko gara Gueñesen, Olmos Forestal enpresaren bakanketa-lanak bertatik bertara ikusteko. Ondoren, bi albiste jorratuko ditugu: Ardoaraba azoka eta nekazaritzan eta abeltzaintzan hasi nahi duten gazteentzako laguntzak. Jarraian, Mahalako instalazioak bisitatuko ditugu. Familia-enpresa honek esnekiak egin eta Euskadi osoan merkaturatzen  ditu. Kursaal Jauregian amaituko dugu, Gure Lurra biltzarraren bederatzigarren edizioarekin. Biltzarrak landa-eremuaren eta hiriaren arteko zubi-lana egiten du.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/572c98fe-acd9-4bb5-bb35-c1be8fb0ffa6.jpg" />
   </programme>
-  <programme start="20261208233937 +0000" stop="20261208234806 +0000" channel="ETB1.TV">
+  <programme start="20261208234038 +0000" stop="20261208234907 +0000" channel="ETB1.TV">
     <title lang="eu">EITB Kultura proposamenak Proposamenak</title>
     <sub-title lang="eu">Aitor E. Elordi musikariaren proposamenak</sub-title>
     <desc lang="eu">TOC taldeko gitarra jolea da Aitor Etxeberria Elordi eta azken aldian ikus-entzunetara bideratutako musika sortzen hasi da. Beraz, ez da kasualitatea zinemarekin lotutako proposamenak ekarri izana.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5c307231-bb15-4544-a783-2058b7a7bb0d.jpg" />
   </programme>
-  <programme start="20261208234806 +0000" stop="20261209005902 +0000" channel="ETB1.TV">
+  <programme start="20261208234907 +0000" stop="20261209010003 +0000" channel="ETB1.TV">
     <title lang="eu">Herri txiki infernu handi</title>
     <sub-title lang="eu">Otsagabia</sub-title>
     <desc lang="eu">Mikel Pagadi eta Miren Nogalesek aukezten duten umore saioa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/71bddded-d466-4af8-80b5-7e7a70817f7e.jpg" />
   </programme>
-  <programme start="20261209005902 +0000" stop="20261209020443 +0000" channel="ETB1.TV">
+  <programme start="20261209010003 +0000" stop="20261209020544 +0000" channel="ETB1.TV">
     <title lang="eu">Herri txiki infernu handi</title>
     <sub-title lang="eu">Elorregi</sub-title>
     <desc lang="eu">Miren Nogales eta Mikel Pagadik aurkezten duten umore saioa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/71bddded-d466-4af8-80b5-7e7a70817f7e.jpg" />
   </programme>
-  <programme start="20261209020443 +0000" stop="20261209031349 +0000" channel="ETB1.TV">
+  <programme start="20261209020544 +0000" stop="20261209031450 +0000" channel="ETB1.TV">
     <title lang="eu">Herri txiki infernu handi</title>
     <sub-title lang="eu">Urrotz</sub-title>
     <desc lang="eu">Miren Nogales eta Mikel Pagadik aurkezten duten umore saioa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/71bddded-d466-4af8-80b5-7e7a70817f7e.jpg" />
   </programme>
-  <programme start="20261209031349 +0000" stop="20261209035901 +0000" channel="ETB1.TV">
+  <programme start="20261209031450 +0000" stop="20261209040001 +0000" channel="ETB1.TV">
     <title lang="eu">WAZEMANK</title>
     <sub-title lang="eu">16. atala</sub-title>
     <desc lang="eu">Arregitarrak saioan, bizilagunek ordenagailuarekin arazo dibertigarriak dituzte. Atsuak taldeak rokodromoan eskalada ikasten du, eta Tolosa-Euskitze-n euli-zopa harrigarria prestatzen ari dira. Mañukorta lehiaketako protagonista izango da odol-analisia egin ondoren, eta Kupela-n sagardotegiko abenturak biziko ditugu.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5ece2780-4d87-4f06-8325-70c83dcde24b.jpg" />
   </programme>
-  <programme start="20261209035901 +0000" stop="20261209045249 +0000" channel="ETB1.TV">
+  <programme start="20261209040001 +0000" stop="20261209045350 +0000" channel="ETB1.TV">
     <title lang="eu">Mihiluze</title>
     <sub-title lang="eu">Mihiluze 32</sub-title>
     <desc lang="eu">Antton Telleriak eta Ilaski Serranok aurkeztutako lehiaketa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7526b45-ffcd-45e6-9178-0be8b56f3be3.jpg" />
   </programme>
-  <programme start="20261209045249 +0000" stop="20261209054426 +0000" channel="ETB1.TV">
+  <programme start="20261209045350 +0000" stop="20261209054526 +0000" channel="ETB1.TV">
     <title lang="eu">Mihiluze</title>
     <sub-title lang="eu">Mihiluze 33</sub-title>
     <desc lang="eu">Antton Telleriak eta Ilaski Serramo aurkeztutako lehiaketa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7526b45-ffcd-45e6-9178-0be8b56f3be3.jpg" />
   </programme>
-  <programme start="20261209054426 +0000" stop="20261209061022 +0000" channel="ETB1.TV">
+  <programme start="20261209054526 +0000" stop="20261209061123 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herritik</title>
     <sub-title lang="eu">Apostuak</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8401483e-8764-4fd3-8e60-e3e098988cb3.jpg" />
   </programme>
-  <programme start="20261209061022 +0000" stop="20261209061500 +0000" channel="ETB1.TV">
+  <programme start="20261209061123 +0000" stop="20261209065014 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herritik</title>
     <sub-title lang="eu">Farmetan</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8401483e-8764-4fd3-8e60-e3e098988cb3.jpg" />
   </programme>
-  <programme start="20261209061500 +0000" stop="20261209062500 +0000" channel="ETB1.TV">
+  <programme start="20261209065014 +0000" stop="20261209070423 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal sukaldaritzaren ezinbestekoak</title>
     <sub-title lang="eu">Ttoro zopa</sub-title>
     <desc lang="eu">Javi Rivero sukaldariaren eskutik, gure sukaldaritza munduko onenetakoa bihurtu duten ezinbesteko platerak ezagutuko ditugu. Gaur Iparraldeko arrantzaleen plater tradizionalen bat prestatuko dugu, gure kostaldeko arrain eta itsaskien zapore guztia konbinatzen duena; Ttoro zopa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/365bd9d9-9641-4c73-ba08-a4dc044b4c6f.jpg" />
   </programme>
-  <programme start="20261209062500 +0000" stop="20261209071500 +0000" channel="ETB1.TV">
+  <programme start="20261209070423 +0000" stop="20261209075040 +0000" channel="ETB1.TV">
     <title lang="eu">Txoriene</title>
     <sub-title lang="eu">Ganba risottoa ganba tartarrarekin</sub-title>
     <desc lang="eu">Programa ganba festa batekin hasiko du Patriziak bi errezeta klasiko batuz, risottoa eta tartarra. Goi-sukaldaritzako plater krematsua, marinel-risotto baten goxotasuna eta gainean ganba gordinezko tartar baten freskotasun eta dotoretasuna konbinatzen dituena. Saioa bukatzeko Zigorrek Oilasko opil asiatarra ekartzen digu. Opil asiatarra, Baozi edo Bao ogia bezala ezagutzen dena, masa suabe eta harroko ogia da, lurrunetan prestatzen dena eta barrualdean betegarria duena, kasu honetan oilaskoa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8f825cad-8970-4cb1-84de-3bb241ad7495.jpg" />
   </programme>
-  <programme start="20261209071500 +0000" stop="20261209080000 +0000" channel="ETB1.TV">
+  <programme start="20261209075040 +0000" stop="20261209083632 +0000" channel="ETB1.TV">
     <title lang="eu">Sukalerrian</title>
     <sub-title lang="eu">Patata entsalada</sub-title>
     <desc lang="eu">Gonbidatuak: Jon Muñoz eta Mikele Arizkorreta.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5999d0aa-22ce-4550-8927-8371c4fc0f38.jpg" />
   </programme>
-  <programme start="20261209080000 +0000" stop="20261209100000 +0000" channel="ETB1.TV">
+  <programme start="20261209083632 +0000" stop="20261209103635 +0000" channel="ETB1.TV">
     <title lang="eu">Egun on</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/1ae463bc-3cab-4151-9bcb-3b0f0c546e97.jpg" />
   </programme>
-  <programme start="20261209100000 +0000" stop="20261209104000 +0000" channel="ETB1.TV">
+  <programme start="20261209103635 +0000" stop="20261209111556 +0000" channel="ETB1.TV">
     <title lang="eu">Adinberri</title>
     <sub-title lang="eu">25.atala</sub-title>
     <desc lang="eu">Adinberriko atal honetan Iñigo Vicens-ek koordinazio ariketak egingo ditu. Ariketa hauen helburu nagusia gorputz mugimenduak eraginkorragoak eta zehatzagoak bihurtzea da. Jarraian, Esther Larrañaga medikuak B12 Bitamina eta folatoen gabeziaren inguruan hitz egingo du. Amaitzeko, saioa meditazio gidatu batekin ixten da gorputzak eta adimenak atseden hartzeko eta saioaren onurak barneratzeko.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/1f21fa09-7b78-48f2-8d44-b23b4f501aed.jpg" />
   </programme>
-  <programme start="20261209104000 +0000" stop="20261209104500 +0000" channel="ETB1.TV">
+  <programme start="20261209111556 +0000" stop="20261209112315 +0000" channel="ETB1.TV">
     <title lang="eu">EITB Kultura Sortzaileak</title>
     <sub-title lang="eu">Hemen dago Garazi Esnaola</sub-title>
     <desc lang="eu">Aspalditik sortzen du Garazi Esnaolak musikari ezberdinekin. Orain bere bakarkako lehen lana publikatu berri du: `Ez Gaude Hemen¿. Pianoa da bere instrumentu nagusia, baina zuzenekoak elementu askorekin prestatu ditu.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/9921778a-2274-44c5-8799-be6cfc20f796.jpg" />
   </programme>
-  <programme start="20261209104500 +0000" stop="20261209111500 +0000" channel="ETB1.TV">
+  <programme start="20261209112315 +0000" stop="20261209115354 +0000" channel="ETB1.TV">
     <title lang="eu">Teknopolis</title>
     <sub-title lang="eu">Gure mikrobiotaren oreka</sub-title>
     <desc lang="eu">Ainize Peña EHUko Mikrobiologia eta Immunologiako ikertzailea, Basurtuko Ospitaleako Digestio Aparatuko zerbitzua eta BioGipuzkoako esklerosi anizkoitzaren gaineko ikerketa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d70dd034-4275-476e-9ea1-72ebc7585eaf.jpg" />
   </programme>
-  <programme start="20261209111500 +0000" stop="20261209112000 +0000" channel="ETB1.TV">
+  <programme start="20261209115354 +0000" stop="20261209115719 +0000" channel="ETB1.TV">
     <title lang="eu">KULT_planak</title>
     <sub-title lang="eu">Abenduaren 9ko kultur planak</sub-title>
     <desc lang="eu">Borla taldearen kontzertua Hazparnen, Bilboko Arte Liburu Azoka, “Mamuka” haur-ikuskizuna Donostian, Garazi Navas eta Tunipanea artisten emanaldia Gasteizen eta Burutik taldea Lautadako solasaldi musikatuan.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/b42d79e4-ec43-4e26-bd67-5b96e2c36a73.jpg" />
   </programme>
-  <programme start="20261209112000 +0000" stop="20261209112500 +0000" channel="ETB1.TV">
+  <programme start="20261209115719 +0000" stop="20261209120026 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herria hegan. Paisaiak</title>
     <sub-title lang="eu">EUSKAL HERRIA HEGAN. PAISAIAK_17_HONDARRIBIA</sub-title>
     <desc lang="eu">Euskal Herria Hegan dokumental sortatik ateratako Hondarribiari buruzko irudiak.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5b3df05b-eb1b-4cd8-a1c4-934e9961f28a.jpg" />
   </programme>
-  <programme start="20261209112500 +0000" stop="20261209121000 +0000" channel="ETB1.TV">
+  <programme start="20261209120026 +0000" stop="20261209120517 +0000" channel="ETB1.TV">
+    <title lang="eu">Euskal Herria hegan. Paisaiak</title>
+    <sub-title lang="eu">EUSKAL HERRIA HEGAN. PAISIAK_18_PASAI DONIBANE</sub-title>
+    <desc lang="eu">Euskal Herria Hegan dokumental sortatik ateratako Pasai Donibaneri buruzko irudiak.</desc>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/5b3df05b-eb1b-4cd8-a1c4-934e9961f28a.jpg" />
+  </programme>
+  <programme start="20261209120517 +0000" stop="20261209124940 +0000" channel="ETB1.TV">
     <title lang="eu">Sukalerrian</title>
     <sub-title lang="eu">Borrajak txipiroi salteatuekin</sub-title>
     <desc lang="eu">Gonbidatua: Iban Urreta 'Mutiko'.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5999d0aa-22ce-4550-8927-8371c4fc0f38.jpg" />
   </programme>
-  <programme start="20261209121000 +0000" stop="20261209130000 +0000" channel="ETB1.TV">
+  <programme start="20261209124940 +0000" stop="20261209133431 +0000" channel="ETB1.TV">
     <title lang="eu">Txoriene</title>
     <sub-title lang="eu">Galeperrak 'a la chita callando'</sub-title>
     <desc lang="eu">Programak bi errezeta klasiko jarraian aurkezten ditu asteazkenero bezala. Lehenik izen bereziko prestaketa prestatuko du Zigorrek, Galeperrak 'a la chita callando'.  Tira, bi errezeta esan dugu, baina Patrik bi baten truke emango dizkigu: 'Gilda errusiar entsalada' azkar eta freskoa prestatuko baitigu.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8f825cad-8970-4cb1-84de-3bb241ad7495.jpg" />
   </programme>
-  <programme start="20261209130000 +0000" stop="20261209133500 +0000" channel="ETB1.TV">
+  <programme start="20261209133431 +0000" stop="20261209133637 +0000" channel="ETB1.TV">
+    <title lang="eu">Bertsolari Perfilak</title>
+    <sub-title lang="eu">Aitor Mendiluze</sub-title>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/bf9375b9-8524-4114-9fdb-d48a5c08b71e.jpg" />
+  </programme>
+  <programme start="20261209133637 +0000" stop="20261209141137 +0000" channel="ETB1.TV">
     <title lang="eu">Gaur Egun</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/88254b05-255d-4dfc-af13-6a01ac8207a5.jpg" />
   </programme>
-  <programme start="20261209133500 +0000" stop="20261209135000 +0000" channel="ETB1.TV">
+  <programme start="20261209141137 +0000" stop="20261209143152 +0000" channel="ETB1.TV">
     <title lang="eu">Kirolak</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/7813dbe0-44f2-4ff7-bce6-53980c97ab64.jpg" />
   </programme>
-  <programme start="20261209135000 +0000" stop="20261209135500 +0000" channel="ETB1.TV">
+  <programme start="20261209143152 +0000" stop="20261209143509 +0000" channel="ETB1.TV">
     <title lang="eu">KULT_planak</title>
     <sub-title lang="eu">Abenduaren 9ko kultur planak</sub-title>
     <desc lang="eu">Borla taldearen kontzertua Hazparnen, Bilboko Arte Liburu Azoka, “Mamuka” haur-ikuskizuna Donostian, Garazi Navas eta Tunipanea artisten emanaldia Gasteizen eta Burutik taldea Lautadako solasaldi musikatuan.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/b42d79e4-ec43-4e26-bd67-5b96e2c36a73.jpg" />
   </programme>
-  <programme start="20261209135500 +0000" stop="20261209141000 +0000" channel="ETB1.TV">
+  <programme start="20261209143509 +0000" stop="20261209145114 +0000" channel="ETB1.TV">
     <title lang="eu">Eguraldia</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/3a014803-b97f-44e4-9fe7-626321923fe6.jpg" />
   </programme>
-  <programme start="20261209141000 +0000" stop="20261209142000 +0000" channel="ETB1.TV">
+  <programme start="20261209145114 +0000" stop="20261209150156 +0000" channel="ETB1.TV">
     <title lang="eu">Iparraldearen orena</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/33f600f1-f3c9-45a9-8f5b-7dcfa070c601.jpg" />
   </programme>
-  <programme start="20261209142000 +0000" stop="20261209175500 +0000" channel="ETB1.TV">
+  <programme start="20261209150156 +0000" stop="20261209183355 +0000" channel="ETB1.TV">
     <title lang="eu">BIBA ZUEK! 2026-2027</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/fa7eb279-5d83-485f-b03d-ecb86658576a.jpg" />
   </programme>
-  <programme start="20261209175500 +0000" stop="20261209184500 +0000" channel="ETB1.TV">
+  <programme start="20261209183355 +0000" stop="20261209192128 +0000" channel="ETB1.TV">
     <title lang="eu">Sukalerrian</title>
     <sub-title lang="eu">Bakailao konfitatua porruekin, patatekin eta entsalada berdearekin</sub-title>
     <desc lang="eu">Gonbidatua: Garbiñe Aizkorreta.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5999d0aa-22ce-4550-8927-8371c4fc0f38.jpg" />
   </programme>
-  <programme start="20261209184500 +0000" stop="20261209190000 +0000" channel="ETB1.TV">
+  <programme start="20261209192128 +0000" stop="20261209193637 +0000" channel="ETB1.TV">
     <title lang="eu">Eguraldia</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/3a014803-b97f-44e4-9fe7-626321923fe6.jpg" />
   </programme>
-  <programme start="20261209190000 +0000" stop="20261209193500 +0000" channel="ETB1.TV">
+  <programme start="20261209193637 +0000" stop="20261209201137 +0000" channel="ETB1.TV">
     <title lang="eu">Gaur egun</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/88254b05-255d-4dfc-af13-6a01ac8207a5.jpg" />
   </programme>
-  <programme start="20261209193500 +0000" stop="20261209195000 +0000" channel="ETB1.TV">
+  <programme start="20261209201137 +0000" stop="20261209203152 +0000" channel="ETB1.TV">
     <title lang="eu">Kirolak</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/7813dbe0-44f2-4ff7-bce6-53980c97ab64.jpg" />
   </programme>
-  <programme start="20261209195000 +0000" stop="20261209195500 +0000" channel="ETB1.TV">
+  <programme start="20261209203152 +0000" stop="20261209203326 +0000" channel="ETB1.TV">
     <title lang="eu">Bertsolari Perfilak</title>
+    <sub-title lang="eu">Amets Arzallus</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/bf9375b9-8524-4114-9fdb-d48a5c08b71e.jpg" />
   </programme>
-  <programme start="20261209195500 +0000" stop="20261209200000 +0000" channel="ETB1.TV">
+  <programme start="20261209203326 +0000" stop="20261209204035 +0000" channel="ETB1.TV">
     <title lang="eu">KULT_planak</title>
     <sub-title lang="eu">Abenduaren 9ko kultur planak</sub-title>
     <desc lang="eu">Borla taldearen kontzertua Hazparnen, Bilboko Arte Liburu Azoka, “Mamuka” haur-ikuskizuna Donostian, Garazi Navas eta Tunipanea artisten emanaldia Gasteizen eta Burutik taldea Lautadako solasaldi musikatuan.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/b42d79e4-ec43-4e26-bd67-5b96e2c36a73.jpg" />
   </programme>
-  <programme start="20261209200000 +0000" stop="20261209205000 +0000" channel="ETB1.TV">
+  <programme start="20261209204035 +0000" stop="20261209213513 +0000" channel="ETB1.TV">
     <title lang="eu">Mihiluze</title>
     <sub-title lang="eu">11.atala</sub-title>
     <desc lang="eu">Lehiakideak: Aitor Iñiguez de Heredia, Omar Herrera, Alicia Santamaria, Amaia Santamaria, Mikel Zurutuza eta Danel Trecet.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7526b45-ffcd-45e6-9178-0be8b56f3be3.jpg" />
   </programme>
-  <programme start="20261209205000 +0000" stop="20261209221500 +0000" channel="ETB1.TV">
+  <programme start="20261209213513 +0000" stop="20261209233903 +0000" channel="ETB1.TV">
     <title lang="eu">Gaupasa</title>
     <sub-title lang="eu">Nerea Garmendia</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/39a20c37-3c72-4f4f-ac17-7ba41135016a.jpg" />
   </programme>
-  <programme start="20261209221500 +0000" stop="20261209225500 +0000" channel="ETB1.TV">
-    <title lang="eu">SONA 01 Bideopodcasta</title>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/0d531507-8649-4777-8faa-6a545a7e7398.jpg" />
-  </programme>
-  <programme start="20261209225500 +0000" stop="20261210001000 +0000" channel="ETB1.TV">
+  <programme start="20261209233903 +0000" stop="20261210010144 +0000" channel="ETB1.TV">
     <title lang="eu">Urak aske</title>
     <sub-title lang="eu">Urak aske</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/e9730a1a-25e5-476d-8788-e955ad4e6db8.jpg" />
   </programme>
-  <programme start="20261210001000 +0000" stop="20261210004500 +0000" channel="ETB1.TV">
+  <programme start="20261210010144 +0000" stop="20261210013313 +0000" channel="ETB1.TV">
     <title lang="eu">Teknopolis</title>
     <sub-title lang="eu">Gure mikrobiotaren oreka</sub-title>
     <desc lang="eu">Ainize Peña EHUko Mikrobiologia eta Immunologiako ikertzailea, Basurtuko Ospitaleako Digestio Aparatuko zerbitzua eta BioGipuzkoako esklerosi anizkoitzaren gaineko ikerketa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d70dd034-4275-476e-9ea1-72ebc7585eaf.jpg" />
   </programme>
-  <programme start="20261210004500 +0000" stop="20261210041500 +0000" channel="ETB1.TV">
+  <programme start="20261210013313 +0000" stop="20261210050303 +0000" channel="ETB1.TV">
     <title lang="eu">BIBA ZUEK! 2026-2027</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/fa7eb279-5d83-485f-b03d-ecb86658576a.jpg" />
   </programme>
-  <programme start="20261210041500 +0000" stop="20261210042000 +0000" channel="ETB1.TV">
+  <programme start="20261210050303 +0000" stop="20261210051112 +0000" channel="ETB1.TV">
     <title lang="eu">EITB Kultura Sortzaileak</title>
     <sub-title lang="eu">Hemen dago Garazi Esnaola</sub-title>
     <desc lang="eu">Aspalditik sortzen du Garazi Esnaolak musikari ezberdinekin. Orain bere bakarkako lehen lana publikatu berri du: `Ez Gaude Hemen¿. Pianoa da bere instrumentu nagusia, baina zuzenekoak elementu askorekin prestatu ditu.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/9921778a-2274-44c5-8799-be6cfc20f796.jpg" />
   </programme>
-  <programme start="20261210042000 +0000" stop="20261210050500 +0000" channel="ETB1.TV">
+  <programme start="20261210051112 +0000" stop="20261210055512 +0000" channel="ETB1.TV">
     <title lang="eu">WAZEMANK</title>
     <sub-title lang="eu">17. atala</sub-title>
     <desc lang="eu">Arregitarrak saioan, kazetari infiltratu batek abentura bitxiak biziko ditu bizilagunen artean. Atsuak taldeak inauterietan murgilduko da, eta Tolosa-Euskitze-n “obra-ogitartekoa” berezia prestatzen ari dira. Mañukorta lehiaketako protagonista izango da odol-analisia egin ondoren, eta Kupela-n Aranzadiko adituak sagardotegira iritsiko dira aurkikuntza harrigarri bat aztertzeko. Musika-ukitua EKO-k jarriko du, Hertzainak bezalako talde mitikoen parodiekin.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5ece2780-4d87-4f06-8325-70c83dcde24b.jpg" />
   </programme>
-  <programme start="20261210050500 +0000" stop="20261210055500 +0000" channel="ETB1.TV">
+  <programme start="20261210055512 +0000" stop="20261210064547 +0000" channel="ETB1.TV">
     <title lang="eu">Mihiluze</title>
     <sub-title lang="eu">Mihiluze 34</sub-title>
     <desc lang="eu">Antton Telleriak eta Ilaski Serranok aurkeztutako lehiaketa.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7526b45-ffcd-45e6-9178-0be8b56f3be3.jpg" />
   </programme>
-  <programme start="20261210055500 +0000" stop="20261210061500 +0000" channel="ETB1.TV">
+  <programme start="20261210064547 +0000" stop="20261210071315 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herritik</title>
     <sub-title lang="eu">Kainabera ostean</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8401483e-8764-4fd3-8e60-e3e098988cb3.jpg" />
   </programme>
-  <programme start="20261210061500 +0000" stop="20261210062500 +0000" channel="ETB1.TV">
-    <title lang="eu">Euskal sukaldaritzaren ezinbestekoak</title>
-    <sub-title lang="eu">Arkumea barazkiekin</sub-title>
-    <desc lang="eu">Javi Rivero sukaldariaren eskutik, gure sukaldaritza munduko onenetakoa bihurtu duten ezinbesteko platerak ezagutuko ditugu. Arkumea prestatuko dugu, gure gastronomiaren ezinbesteko platera eta, gainera, aspalditik alaitasunaren, festaren eta ospakizunaren sinonimo dena; Arkumea barazkiekin.</desc>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/365bd9d9-9641-4c73-ba08-a4dc044b4c6f.jpg" />
-  </programme>
-  <programme start="20261210062500 +0000" stop="20261210071000 +0000" channel="ETB1.TV">
+  <programme start="20261210071315 +0000" stop="20261210080000 +0000" channel="ETB1.TV">
     <title lang="eu">Euskal Herritik</title>
     <sub-title lang="eu">Edariak</sub-title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/8401483e-8764-4fd3-8e60-e3e098988cb3.jpg" />
-  </programme>
-  <programme start="20261210071000 +0000" stop="20261210080000 +0000" channel="ETB1.TV">
-    <title lang="eu">Sukalerrian</title>
-    <sub-title lang="eu">Bakailao konfitatua porruekin, patatekin eta entsalada berdearekin</sub-title>
-    <desc lang="eu">Gonbidatua: Garbiñe Aizkorreta.</desc>
-    <icon src="https://cdnstorage.primeran.eus/directus/eitb/5999d0aa-22ce-4550-8927-8371c4fc0f38.jpg" />
   </programme>
   <programme start="20261210080000 +0000" stop="20261210100000 +0000" channel="ETB1.TV">
     <title lang="eu">Egun on</title>
@@ -19243,9 +19213,13 @@
     <desc lang="eu">Javier Aginagak sukaldariari igerileku natural batean, itsasoaren ondoan, urpekaritzaren munduan sartzen laguntzen dio. Juan Yurritak, 150 urteko historia duen kontserba-fabrikaren bosgarren belaunaldiak, harritzen gaitu  alga eta plankton kroketekin, eta Delirium Tremensen bateria gisa duen iragana ikusarazten du.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d8edc37a-2a11-42a6-832c-2cbaf9a70f3f.jpg" />
   </programme>
-  <programme start="20261210050031 +0000" stop="20261210060000 +0000" channel="ETB2.TV">
+  <programme start="20261210050031 +0000" stop="20261210051301 +0000" channel="ETB2.TV">
     <title lang="eu">Momentos Historias a bocados</title>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/b3ee6b72-da93-44e4-a56e-e82cad32f7d9.jpg" />
+  </programme>
+  <programme start="20261210051301 +0000" stop="20261210060000 +0000" channel="ETB2.TV">
+    <title lang="eu">INVISIBLES, LES S.4 (UNCALIMED)</title>
+    <icon src="https://cdnstorage.primeran.eus/directus/eitb/b7539d43-868a-42ea-b348-dc515d62fc51.jpg" />
   </programme>
   <programme start="20261210060000 +0000" stop="20261210085500 +0000" channel="ETB2.TV">
     <title lang="eu">Boulevard</title>
@@ -34266,113 +34240,129 @@
     <title lang="es">180º</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
   </programme>
-  <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Informatiu (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/â\u0080\u008Cinfo_1790158188154" />
+  <programme start="20261208004657 +0000" stop="20261208020534 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">bàsics</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/beteve_1758021777724" />
   </programme>
-  <programme start="20261208010000 +0000" stop="20261208020000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Arlequinat (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ARLEQUINAT_1790158035011" />
+  <programme start="20261208020534 +0000" stop="20261208023534 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Va passar aquí</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c6903b72cf6a404783bb3d440d6cd9d5/Images/e437a5beafab41659227f1cdecbab625" />
   </programme>
-  <programme start="20261208020000 +0000" stop="20261208030000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">La Mar De Bé (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA MAR DE BÃ\u0089_1784198328067" />
+  <programme start="20261208023534 +0000" stop="20261208030703 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Va passar aquí</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c6903b72cf6a404783bb3d440d6cd9d5/Images/e437a5beafab41659227f1cdecbab625" />
   </programme>
-  <programme start="20261208030000 +0000" stop="20261208033000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">En Primera Persona (R)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4118c191b5dc4aea876a0d67a63a46ec/Images/f3b27bc04e6541b39c2046b99bbf7088" />
+  <programme start="20261208030703 +0000" stop="20261208032638 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">B de gust. Tast de la setmana</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/beteve_1759915581384" />
   </programme>
-  <programme start="20261208033000 +0000" stop="20261208040000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Protagonistes (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/PROTAGONISTES_1788181554584" />
+  <programme start="20261208032638 +0000" stop="20261208040001 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Vides en primera persona: Pedro Clarós</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/vides_2025_1757921331213" />
   </programme>
-  <programme start="20261208040000 +0000" stop="20261208050000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Arlequinat (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ARLEQUINAT_1790158035011" />
+  <programme start="20261208040001 +0000" stop="20261208041904 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Slow: Passejant - En cotxe: per Gràcia</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/beteve_1758094423370" />
   </programme>
-  <programme start="20261208050000 +0000" stop="20261208053000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">En Primera Persona (R)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4118c191b5dc4aea876a0d67a63a46ec/Images/f3b27bc04e6541b39c2046b99bbf7088" />
+  <programme start="20261208041904 +0000" stop="20261208050016 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">L'hora del Podcast:</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
-  <programme start="20261208053000 +0000" stop="20261208060000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Informatiu (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/â\u0080\u008Cinfo_1790158188154" />
+  <programme start="20261208050016 +0000" stop="20261208060018 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Amb cita prèvia: Vicenta N'Dongo</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Picto-AMB-CITA-PREVIA_1789999446419" />
   </programme>
-  <programme start="20261208060000 +0000" stop="20261208070000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Connecta't (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/CONNECTA'T_1788181635131" />
+  <programme start="20261208061326 +0000" stop="20261208062641 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Catakrac - dibuixos: Lmn's Aventures en el Micromón</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
-  <programme start="20261208070000 +0000" stop="20261208073000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">En Primera Persona (R)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4118c191b5dc4aea876a0d67a63a46ec/Images/f3b27bc04e6541b39c2046b99bbf7088" />
+  <programme start="20261208062641 +0000" stop="20261208063749 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Catakrac - dibuixos: Pumpkin reports</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
-  <programme start="20261208073000 +0000" stop="20261208080000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Informatiu (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/â\u0080\u008Cinfo_1790158188154" />
+  <programme start="20261208063749 +0000" stop="20261208064859 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Catakrac - dibuixos: Pumpkin reports</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
-  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Arlequinat (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ARLEQUINAT_1790158035011" />
+  <programme start="20261208064859 +0000" stop="20261208071232 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Catakrac - dibuixos:</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
-  <programme start="20261208090000 +0000" stop="20261208093000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Ciutadella (R)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c0aa0b5ac11b4563aa6052434670e4c8/Images/a53e1311d4d642848f123d0e731fa11f" />
+  <programme start="20261208071232 +0000" stop="20261208073711 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Catakrac - dibuixos:</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
-  <programme start="20261208093000 +0000" stop="20261208100000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Informatiu (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/â\u0080\u008Cinfo_1790158188154" />
+  <programme start="20261208073711 +0000" stop="20261208080205 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Expedient Zack</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
-  <programme start="20261208100000 +0000" stop="20261208113000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261208080205 +0000" stop="20261208085619 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Documental: Planeta Xefs</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
+  </programme>
+  <programme start="20261208085619 +0000" stop="20261208100000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Efecte mosaic</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208105531 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Missa de Montserrat: Solemnitat de la Immaculada Concepció</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-69d0a28592244255_1793101900442" />
   </programme>
-  <programme start="20261208113000 +0000" stop="20261208172000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261208105531 +0000" stop="20261208113000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Estació d'enllaç</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
+  </programme>
+  <programme start="20261208113000 +0000" stop="20261208153002 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261208172000 +0000" stop="20261208190000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261208153002 +0000" stop="20261208172500 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Millors moments del Mundial de Xous i Quartets</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
+  </programme>
+  <programme start="20261208172500 +0000" stop="20261208172502 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Històries de proximitat: Jaume Cabré, la música de les paraules</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/44c6758b94344e508781830ad0daa913/Images/e6de488a03b34b6a9dbc60d2c143cc10" />
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261208190000 +0000" stop="20261208210000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261208172502 +0000" stop="20261208190000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Jaume Cabré, la música de les paraules</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208203439 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261208210000 +0000" stop="20261208213000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261208203439 +0000" stop="20261208210000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Jaciment Barcelona: Refugis, bateries antiaèries i un ase a La Rambla</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Jaciment-careta-petita-2026-10-08_1792047049297" />
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208210710 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Històries de proximitat: Operació Iperita. La trama civil de la guerra química</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261208213000 +0000" stop="20261208220000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Va de Moda (R)</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2ca940359a8341ba8baedaa4cbb48db1/Images/b5a1b9e97c80458fb99e5075c1b1a4a6" />
+  <programme start="20261208210710 +0000" stop="20261208220000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Primera sessió: Jake</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6de6686091b641a38a8d8d8a7b02bc04/Images/50d9189a390441a6b3650cf70c38001a" />
   </programme>
   <programme start="20261208220000 +0000" stop="20261208231000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Festival Inclús 2026</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261208231000 +0000" stop="20261209060000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261208231000 +0000" stop="20261209070000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261209060000 +0000" stop="20261209070000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">NOTÍCIES EN XARXA</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
-  </programme>
-  <programme start="20261209070000 +0000" stop="20261209080000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261209070000 +0000" stop="20261209085700 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Notícies en Xarxa</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
   </programme>
-  <programme start="20261209080000 +0000" stop="20261209090000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261209085700 +0000" stop="20261209090000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Emissió en proves de Cugat TV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209102706 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Efecte Mosaic. Matí</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
-  </programme>
-  <programme start="20261209090000 +0000" stop="20261209093000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Efecte Mosaic. Matí</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
-  </programme>
-  <programme start="20261209093000 +0000" stop="20261209102706 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Programació local</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6b76d3a06b3e40d3aa0f180825e49c3e/Images/f37ed4cb339546d1b8bd1f49315d0308" />
   </programme>
   <programme start="20261209102706 +0000" stop="20261209143000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Emissió en proves de Cugat TV</title>
@@ -34394,13 +34384,13 @@
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261209163000 +0000" stop="20261209173000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261209163000 +0000" stop="20261209175706 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Efecte Mosaic. Tarda</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
   </programme>
-  <programme start="20261209173000 +0000" stop="20261209180000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Torn de tarda</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976064528" />
+  <programme start="20261209175706 +0000" stop="20261209180000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Emissió en proves de Cugat TV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
   <programme start="20261209180000 +0000" stop="20261209185700 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">VIA 15</title>
@@ -34410,57 +34400,29 @@
     <title lang="es">Emissió en proves de Cugat TV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261209190000 +0000" stop="20261209195000 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261209190000 +0000" stop="20261209195700 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">180º</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
   </programme>
-  <programme start="20261209195000 +0000" stop="20261209201000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Torn de tarda (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976071491" />
+  <programme start="20261209195700 +0000" stop="20261209225700 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Emissió en proves de Cugat TV</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0a7002085b31450f9c507ba8fb0bac04/Images/8a47c083978f4c47845a1bb1a0589f96" />
   </programme>
-  <programme start="20261209201000 +0000" stop="20261209203000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">L'Informatiu - Anoia</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-INFORMATIU-2627_1788768439762" />
-  </programme>
-  <programme start="20261209203000 +0000" stop="20261209213000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Com Més Serem</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-CMS-2627_1789475741960" />
-  </programme>
-  <programme start="20261209213000 +0000" stop="20261209220000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">LA COMARCAL (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA COMARCAL 2025 CLARA_1757518342309" />
-  </programme>
-  <programme start="20261209220034 +0000" stop="20261209230555 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Informatiu Costa Brava</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
-  </programme>
-  <programme start="20261209230555 +0000" stop="20261209233641 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Al Dia Vespre - Comarques Gironines</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
-  </programme>
-  <programme start="20261209233641 +0000" stop="20261210000551 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Aventurístic</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-  </programme>
-  <programme start="20261210000551 +0000" stop="20261210010946 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Informatiu Costa Brava</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
-  </programme>
-  <programme start="20261210010946 +0000" stop="20261210020946 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">La Porteria</title>
+  <programme start="20261209225700 +0000" stop="20261209235735 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">La Porteria (r)</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
   </programme>
-  <programme start="20261210020946 +0000" stop="20261210031137 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Informatiu Costa Brava</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4710b8c020dc4441929c75e3a40d9a7d/Images/d9d6eb6060874af18e1ef3013efb3f50" />
+  <programme start="20261209235735 +0000" stop="20261210002732 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Comarca Informatiu (r)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/INFO NOU_1786965039745" />
   </programme>
-  <programme start="20261210031137 +0000" stop="20261210033837 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Gaudeix la Festa</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
+  <programme start="20261210002732 +0000" stop="20261210021358 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">El Magazín (r) : L'entrevista</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Magazin Generic_1720194362529" />
   </programme>
-  <programme start="20261210033837 +0000" stop="20261210040537 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Impuls</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-fe3fdc261467470d_1793101938606" />
+  <programme start="20261210021358 +0000" stop="20261210034400 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Efecte Mosaic. Tarda</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
   </programme>
   <programme start="20261210050005 +0000" stop="20261210053040 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Notícies Vespre (R)</title>
@@ -34474,105 +34436,97 @@
     <title lang="es">Notícies en Xarxa</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
   </programme>
-  <programme start="20261210080000 +0000" stop="20261210085706 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261210080000 +0000" stop="20261210093000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Efecte Mosaic</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
   </programme>
-  <programme start="20261210085706 +0000" stop="20261210090000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">I aquí què hi feu?</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/aqui que hi feu_1770744106747" />
+  <programme start="20261210093000 +0000" stop="20261210095000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">L'Informatiu - Anoia (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-INFORMATIU-2627_1788768444832" />
   </programme>
-  <programme start="20261210090000 +0000" stop="20261210110015 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">El Submarí</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/el-submari-portada-podcast_1772182810043" />
+  <programme start="20261210095000 +0000" stop="20261210102000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Referents (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-REFERENTS-2627_1789549718351" />
   </programme>
-  <programme start="20261210110015 +0000" stop="20261210113256 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies Vespre (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/noticies_1771836625457" />
+  <programme start="20261210102000 +0000" stop="20261210104000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Torn de tarda (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976071491" />
   </programme>
-  <programme start="20261210113256 +0000" stop="20261210120115 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Aventurístic</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
+  <programme start="20261210104000 +0000" stop="20261210110000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">L'Informatiu - Anoia (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-INFORMATIU-2627_1788768444832" />
   </programme>
-  <programme start="20261210120115 +0000" stop="20261210130014 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">VIA15 (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b178944a159949f0_1793101921614" />
+  <programme start="20261210110000 +0000" stop="20261210120000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Com Més Serem (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-CMS-2627_1789475751347" />
   </programme>
-  <programme start="20261210130014 +0000" stop="20261210132526 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies Migdia</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/notÃ­cies migdia_1770800693732" />
+  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Torn de tarda (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976071491" />
   </programme>
-  <programme start="20261210132526 +0000" stop="20261210133000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">El Temps</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/el temps_1770744001944" />
+  <programme start="20261210123000 +0000" stop="20261210133000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Connecta't</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-CONNECTAT2627_1788945869435" />
   </programme>
-  <programme start="20261210133000 +0000" stop="20261210143300 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261210133000 +0000" stop="20261210143000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">La Porteria</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
   </programme>
-  <programme start="20261210143300 +0000" stop="20261210150005 +0000" channel="Xarxa_Cugat_Media.TV">
+  <programme start="20261210143000 +0000" stop="20261210150000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">L'Orsai</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/e05f42bf976b4f1eaf757f075c4ca035/Images/f4c5fe28b1ec4ed8ae00398b063aac2b" />
   </programme>
-  <programme start="20261210150005 +0000" stop="20261210152521 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies Migdia (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/notÃ­cies migdia_1770805239374" />
-  </programme>
-  <programme start="20261210152521 +0000" stop="20261210153000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">El Temps</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/el temps_1770744001944" />
+  <programme start="20261210150000 +0000" stop="20261210153000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Torn de tarda (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976071491" />
   </programme>
   <programme start="20261210153000 +0000" stop="20261210170000 +0000" channel="Xarxa_Cugat_Media.TV">
     <title lang="es">Efecte Mosaic. Tarda</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
   </programme>
-  <programme start="20261210170000 +0000" stop="20261210180000 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">VIA15</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b178944a159949f0_1793101921614" />
+  <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">L'Orsai</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/e05f42bf976b4f1eaf757f075c4ca035/Images/f4c5fe28b1ec4ed8ae00398b063aac2b" />
   </programme>
-  <programme start="20261210180000 +0000" stop="20261210190013 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">180º</title>
+  <programme start="20261210173000 +0000" stop="20261210180000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Torn de tarda</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976064528" />
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210190000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">180 graus</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
   </programme>
-  <programme start="20261210190013 +0000" stop="20261210192525 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies Vespre</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/noticies_1771836661232" />
+  <programme start="20261210190000 +0000" stop="20261210192000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">L'Informatiu - Anoia</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-INFORMATIU-2627_1788768439762" />
   </programme>
-  <programme start="20261210192525 +0000" stop="20261210193043 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">El Temps</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/el temps_1770744001944" />
+  <programme start="20261210192000 +0000" stop="20261210195000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Fem Territori 2.0 (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-FT2_1792400148521" />
   </programme>
-  <programme start="20261210193043 +0000" stop="20261210203006 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Àrea de Joc (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/area de joc_1771836568429" />
+  <programme start="20261210195000 +0000" stop="20261210201000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Torn de tarda (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976071491" />
   </programme>
-  <programme start="20261210203006 +0000" stop="20261210210009 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Revolució</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d67e5fb358284badb5baf69cec70fadb/Images/7a71ad1e494948df8c3398cb8798ec56" />
+  <programme start="20261210201000 +0000" stop="20261210203000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">L'Informatiu - Anoia</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-INFORMATIU-2627_1788768439762" />
   </programme>
-  <programme start="20261210210009 +0000" stop="20261210212521 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Notícies Vespre (R)</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/noticies_1771836625457" />
+  <programme start="20261210203000 +0000" stop="20261210210000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Qui Sap!</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-QUISAP-2627_1792401767730" />
   </programme>
-  <programme start="20261210212521 +0000" stop="20261210212956 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">El Temps</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/el temps_1770744001944" />
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Protagonistes</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-PROTAGONISTES-2627_1793183378983" />
   </programme>
-  <programme start="20261210212956 +0000" stop="20261210215651 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Recòrrer</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6087b5a2ea864e13844208e6de0b7ef4/Images/1a2641642eb248bb9b9f03165eca893d" />
+  <programme start="20261210213000 +0000" stop="20261210220000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Torn de tarda (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-TORNDETARDA-2627_1789976071491" />
   </programme>
-  <programme start="20261210215651 +0000" stop="20261210215832 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">I aquí què hi feu?</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/aqui que hi feu_1770744106747" />
-  </programme>
-  <programme start="20261210215832 +0000" stop="20261210222657 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Impuls</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-e5b50a1d47f247c1_1793101934702" />
-  </programme>
-  <programme start="20261210222657 +0000" stop="20261210225510 +0000" channel="Xarxa_Cugat_Media.TV">
-    <title lang="es">Caminant per Catalunya</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d7cb7cccdf3949aaa141036aab7eef48/Images/1d451e78755a4bc2b4c6419bb87ca6b9" />
+  <programme start="20261210220000 +0000" stop="20261210223000 +0000" channel="Xarxa_Cugat_Media.TV">
+    <title lang="es">Referents (R)</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME-REFERENTS-2627_1789549718351" />
   </programme>
   <programme start="20261208001050 +0000" stop="20261208005325 +0000" channel="Xarxa_ETV.TV">
     <title lang="es">L'ull al dia</title>
@@ -38302,137 +38256,129 @@
     <title lang="es">Aventurístic</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
   </programme>
-  <programme start="20261208000000 +0000" stop="20261208001050 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208000000 +0000" stop="20261208000745 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208001050 +0000" stop="20261208003000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">L'ull al dia</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ull al dia - Andrea_1793116188398" />
+  <programme start="20261208000745 +0000" stop="20261208010000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: LA RAPITA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
   </programme>
-  <programme start="20261208003000 +0000" stop="20261208005325 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Teló de Fons</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/692121a120f84ad2b779dee628860e5b/Images/20c090cb1193436c987aafa8ef412a3a" />
+  <programme start="20261208010000 +0000" stop="20261208013000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Redacció Pla de l'Estany</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208005325 +0000" stop="20261208013000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">La porteria</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
-  </programme>
-  <programme start="20261208013000 +0000" stop="20261208025102 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208013000 +0000" stop="20261208060000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">MusicBox BanyolesTV</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261208025102 +0000" stop="20261208080000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Noctàmbuls del Llobregat</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
+  <programme start="20261208060000 +0000" stop="20261208072758 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Notícies en Xarxa</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
   </programme>
-  <programme start="20261208080000 +0000" stop="20261208092943 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208072758 +0000" stop="20261208080000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: LA FATARELLA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208084959 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Efecte Mosaic</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
   </programme>
-  <programme start="20261208092943 +0000" stop="20261208100000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Aixeca i Pica</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
+  <programme start="20261208084959 +0000" stop="20261208100000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">ENCESA LLUMS TORTOSA</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/db43c578923f403b866bf4a2cc432f20/Images/74b7346d141f49d4a499671c638a93c8" />
   </programme>
   <programme start="20261208100000 +0000" stop="20261208100002 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208100002 +0000" stop="20261208110000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Missa de Montserrat</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-69d0a28592244255_1793101900442" />
-  </programme>
-  <programme start="20261208110000 +0000" stop="20261208115723 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">La Porteria</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
-  </programme>
-  <programme start="20261208115723 +0000" stop="20261208120000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Enjoy</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
-  </programme>
-  <programme start="20261208120000 +0000" stop="20261208122637 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208100000 +0000" stop="20261208103000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208122637 +0000" stop="20261208130000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">L'ull al dia</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ull al dia - Andrea_1793116188398" />
-  </programme>
-  <programme start="20261208130000 +0000" stop="20261208130728 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Redacció Pla de l'Estany</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
-  </programme>
-  <programme start="20261208130728 +0000" stop="20261208133000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Impuls</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-fe3fdc261467470d_1793101938606" />
-  </programme>
-  <programme start="20261208133000 +0000" stop="20261208133437 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208103000 +0000" stop="20261208110000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Al Dia Comarques de Girona</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261208133437 +0000" stop="20261208143000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">La porteria</title>
+  <programme start="20261208110000 +0000" stop="20261208115352 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">La Porteria</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
   </programme>
-  <programme start="20261208143000 +0000" stop="20261208143445 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Teló de Fons</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/692121a120f84ad2b779dee628860e5b/Images/20c090cb1193436c987aafa8ef412a3a" />
+  <programme start="20261208115352 +0000" stop="20261208120000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: ALDEA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
   </programme>
-  <programme start="20261208143445 +0000" stop="20261208150000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">+Bàsquet</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/367b845f85a64770818f82aa821194b2/Images/651b0224e04b4edaa23b9b83f84b4f1d" />
-  </programme>
-  <programme start="20261208150000 +0000" stop="20261208150228 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208120000 +0000" stop="20261208122130 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208150228 +0000" stop="20261208153000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Veus que inspiren</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2a14cf7c1f234f0eb6c165f3399bd362/Images/fc985fa91e934f60a590ae9076065946" />
+  <programme start="20261208122130 +0000" stop="20261208130000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: LA FATARELLA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
   </programme>
-  <programme start="20261208153000 +0000" stop="20261208153002 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Efecte Mosaic</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
+  <programme start="20261208130000 +0000" stop="20261208131026 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Redacció Pla de l'Estany</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208153002 +0000" stop="20261208170000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Els millors moments del Mundial de Xous i Quartets</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
+  <programme start="20261208131026 +0000" stop="20261208133000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: LA RAPITA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
   </programme>
-  <programme start="20261208170000 +0000" stop="20261208172502 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208133000 +0000" stop="20261208133135 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Al Dia Comarques de Girona</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
+  </programme>
+  <programme start="20261208133135 +0000" stop="20261208140000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">LO CLATELLOT</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/lo clatellot canal 21_1779178837482" />
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208142848 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">Redacció Pla de l'Estany</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
+  </programme>
+  <programme start="20261208142848 +0000" stop="20261208152959 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: AMPOSTA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
+  </programme>
+  <programme start="20261208152959 +0000" stop="20261208170000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">MILLORS MOMENTS DEL MUNDIAL DE XOUS I QUARTETS</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/db43c578923f403b866bf4a2cc432f20/Images/74b7346d141f49d4a499671c638a93c8" />
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208172500 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">+Bàsquet</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/367b845f85a64770818f82aa821194b2/Images/651b0224e04b4edaa23b9b83f84b4f1d" />
   </programme>
-  <programme start="20261208172502 +0000" stop="20261208190000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Històries de proximitat: Jaume Cabré, la música de les paraules</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
+  <programme start="20261208172500 +0000" stop="20261208190000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">DOCUMENTAL JAUME CABRE</title>
+    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/db43c578923f403b866bf4a2cc432f20/Images/74b7346d141f49d4a499671c638a93c8" />
   </programme>
   <programme start="20261208190000 +0000" stop="20261208190025 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208190000 +0000" stop="20261208190243 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208190000 +0000" stop="20261208192018 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208190243 +0000" stop="20261208193000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">L'ull al dia</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ull al dia - Andrea_1793116188398" />
+  <programme start="20261208192018 +0000" stop="20261208193000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: ALDEA</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
   </programme>
-  <programme start="20261208193000 +0000" stop="20261208194353 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208193000 +0000" stop="20261208194756 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Al Dia Comarques de Girona</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
   </programme>
-  <programme start="20261208194353 +0000" stop="20261208200000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">CONSUM al gust</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/OTT-CONSUM al gust Emma_1790599665277" />
+  <programme start="20261208194756 +0000" stop="20261208200000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">FEM UNA ULLADA: ROQUETES</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/fem una ullada (1)_1762173250221" />
   </programme>
-  <programme start="20261208200000 +0000" stop="20261208200159 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208200000 +0000" stop="20261208200610 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208200159 +0000" stop="20261208203000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Panorama Municipal MOLINS DE REI</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/PMOTT_1711014818684" />
+  <programme start="20261208200610 +0000" stop="20261208203000 +0000" channel="Xarxa_Banyoles_TV.TV">
+    <title lang="es">DISTRICTE 21: NADAL A ROQUETES</title>
+    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/DISTRICTE 21_1758702183480" />
   </programme>
   <programme start="20261208203000 +0000" stop="20261208203002 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Comarca que Batega</title>
@@ -38442,45 +38388,29 @@
     <title lang="es">Comarca que Batega</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/batega_1715275011522" />
   </programme>
-  <programme start="20261208203000 +0000" stop="20261208204919 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208203000 +0000" stop="20261208210000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Comarca que Batega</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/batega_1715275011522" />
-  </programme>
-  <programme start="20261208204919 +0000" stop="20261208210000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Joc de Colors</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a528c7b40ff2404f89ca300fc24b459b/Images/757f5544e85d402db69a79a62c5eb93e" />
   </programme>
   <programme start="20261208210000 +0000" stop="20261208210002 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208210000 +0000" stop="20261208210655 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208210000 +0000" stop="20261208213000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208210655 +0000" stop="20261208213000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Vull una resposta</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/VUR_OTT_1709921697412" />
-  </programme>
-  <programme start="20261208213000 +0000" stop="20261208215729 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208213000 +0000" stop="20261208220000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Al Dia Comarques de Girona</title>
     <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0f6cd8ece2b04eafb93aab503324c005/Images/d377e3dbe0df4f948d282a54c966d684" />
-  </programme>
-  <programme start="20261208215729 +0000" stop="20261208220000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Càpsules</title>
-    <icon src="https://d1ct4xqmptmdqh.cloudfront.net/capsules_1774013591464" />
   </programme>
   <programme start="20261208220000 +0000" stop="20261208220028 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
   </programme>
-  <programme start="20261208220000 +0000" stop="20261208220621 +0000" channel="Xarxa_Banyoles_TV.TV">
+  <programme start="20261208220000 +0000" stop="20261208223000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Redacció Pla de l'Estany</title>
     <icon src="https://d1ct4xqmptmdqh.cloudfront.net/Redaccio1_1715274215369" />
-  </programme>
-  <programme start="20261208220621 +0000" stop="20261208223000 +0000" channel="Xarxa_Banyoles_TV.TV">
-    <title lang="es">Al teu servei</title>
-    <icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/5125c58d0dfd42b3b3caad16d90df701/Images/15d563868dd4456481c3b86f11ee36c2" />
   </programme>
   <programme start="20261208223000 +0000" stop="20261208230000 +0000" channel="Xarxa_Banyoles_TV.TV">
     <title lang="es">Comarca que Batega</title>
@@ -55659,6 +55589,16 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Programme de l'éditeur invité.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
+  <programme start="20261211031500 +0100" stop="20261211033000 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211033000 +0100" stop="20261211040000 +0100" channel="Medi1.TV">
+    <title lang="es">Dayf El Tahrir</title>
+    <desc lang="es">Programme de l'éditeur invité.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
   <programme start="20261208014500 +0100" stop="20261208021500 +0100" channel="TELEVIGO.TV">
     <title lang="es">El tarot de Rosi Vilas</title>
     <desc lang="es">Rosi Vilas responde en directo a las consultas de los televidentes.</desc>
@@ -56080,6 +56020,11 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <icon src="https://metadata.agiletv.es/_assets/45/bf/45bf14aa83770666b2063a73e7d04aa1c950cb2c51c2bf741f9bd86f2147ee5a.jpg" />
   </programme>
   <programme start="20261211020000 +0100" stop="20261211030000 +0100" channel="TELEVIGO.TV">
+    <title lang="es">Cambio de Rasante</title>
+    <desc lang="es">Cambio de Rasante es el programa del motor hecho para ti, que estás interesado en los últimos lanzamientos de las principales marcas y en toda la actualidad del mundo del motor.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/45/bf/45bf14aa83770666b2063a73e7d04aa1c950cb2c51c2bf741f9bd86f2147ee5a.jpg" />
+  </programme>
+  <programme start="20261211030000 +0100" stop="20261211040000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cambio de Rasante</title>
     <desc lang="es">Cambio de Rasante es el programa del motor hecho para ti, que estás interesado en los últimos lanzamientos de las principales marcas y en toda la actualidad del mundo del motor.</desc>
     <icon src="https://metadata.agiletv.es/_assets/45/bf/45bf14aa83770666b2063a73e7d04aa1c950cb2c51c2bf741f9bd86f2147ee5a.jpg" />
@@ -58110,7 +58055,7 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="eu">Euskal Herria Hegan dokumental sortatik ateratako Pasai Donibaneri buruzko irudiak.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/5b3df05b-eb1b-4cd8-a1c4-934e9961f28a.jpg" />
   </programme>
-  <programme start="20261208174533 +0000" stop="20261208193500 +0000" channel="ETB1ON.TV">
+  <programme start="20261208174533 +0000" stop="20261208190623 +0000" channel="ETB1ON.TV">
     <title lang="eu">Pilota: ETB Kantxa</title>
     <sub-title lang="eu">Binakako Txapelketa: 2. jardunaldia</sub-title>
     <desc lang="eu">A Seriea: Jaka-Mariezkurrena II/Artola-Albisu. B Seriea: Senar-Eskiroz vs Amiano-Aranguren. Beotibar, Tolosa.</desc>
@@ -58153,7 +58098,7 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="eu">Lehiakideak: Jon Arana, Unai Etxabe, Aitor Iñiguez de Heredia, Omar Herrera, Alicia Santamaria eta Amaia Santamaria.</desc>
     <icon src="https://cdnstorage.primeran.eus/directus/eitb/d7526b45-ffcd-45e6-9178-0be8b56f3be3.jpg" />
   </programme>
-  <programme start="20261208210718 +0000" stop="20261208223447 +0000" channel="ETB1ON.TV">
+  <programme start="20261208210718 +0000" stop="20261208212623 +0000" channel="ETB1ON.TV">
     <title lang="eu">Gaupasa</title>
     <sub-title lang="eu">Kepa Errasti</sub-title>
     <desc lang="eu">Kepa Errasti da entrega honen protagonista nagusia. Platerean elkarrizketa bat egiten da, eta, bertan, programan parte hartzen duten hainbat aktore definitzen dira, besteak beste, Jon Plazaola. Aktoreak, gainera, bere musika-alderdia erakusten du, fado bat interpretatuz eta gitarra ukituz. Gauean, Aitziber Garmendiarekin, Puri San Demetrio euskaltzainarekin, eta Jon Plazaolarekin, El Penorekin, skettxeak egingo dira, Gaubandak Piratarekin egingo duen emanaldiarekin batera.</desc>
@@ -64944,11 +64889,6 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Emisión de ESPACIO AZUL</desc>
     <icon src="https://i.ibb.co/d4R5YSSN/ALMERIA-24-TV.jpg" />
   </programme>
-  <programme start="20261208201535 +0100" stop="20261208204350 +0100" channel="TUYA.TV">
-    <title lang="es">ESPECIAL BARBATE ENCIENDE LA NAVIDAD</title>
-    <desc lang="es">Desde la plaza de la Inmaculada, Rocío F. Villarejo nos enseña como Barbate da la bienvenida a la Navidad.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
-  </programme>
   <programme start="20261208204350 +0100" stop="20261208212131 +0100" channel="TUYA.TV">
     <title lang="es">COMO LA VIDA</title>
     <desc lang="es">Programa 07 - Un programa de testimonios anónimos, historias de lucha y superación.  Cada semana, dos casos distintos.</desc>
@@ -64994,22 +64934,22 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Desde la plaza de España y la plaza de la Inmaculada, Raquel Ramírez y Rocío F Villarejo nos enseñan como Vejer y Barbate dan la bienvenida a la Navidad.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
   </programme>
-  <programme start="20261209013202 +0100" stop="20261209015757 +0100" channel="TUYA.TV">
+  <programme start="20261209013202 +0100" stop="20261209015758 +0100" channel="TUYA.TV">
     <title lang="es">ESPECIAL BARBATE ENCIENDE LA NAVIDAD</title>
     <desc lang="es">Desde la plaza de la Inmaculada, Rocío F. Villarejo nos enseña como Barbate da la bienvenida a la Navidad.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
   </programme>
-  <programme start="20261209015757 +0100" stop="20261209023857 +0100" channel="TUYA.TV">
+  <programme start="20261209015758 +0100" stop="20261209023857 +0100" channel="TUYA.TV">
     <title lang="es">ESPECIAL INAUGURACIÓN DE LA NAVIDAD EN CONIL</title>
     <desc lang="es">Acto inaugural de la Navidad en Conil de la Frontera con la actuación de Raya Real.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
   </programme>
-  <programme start="20261209023857 +0100" stop="20261209030815 +0100" channel="TUYA.TV">
+  <programme start="20261209023857 +0100" stop="20261209030816 +0100" channel="TUYA.TV">
     <title lang="es">CHICLANA EN NAVIDAD 2026</title>
     <desc lang="es">Especial con motivo de la inauguración del alumbrado extraordinario de Navidad en Chiclana.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
   </programme>
-  <programme start="20261209030815 +0100" stop="20261209034351 +0100" channel="TUYA.TV">
+  <programme start="20261209030816 +0100" stop="20261209034351 +0100" channel="TUYA.TV">
     <title lang="es">CHICLANA EN NAVIDAD 2026</title>
     <desc lang="es">Especial con motivo de la inauguración del alumbrado extraordinario de Navidad en Chiclana.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
@@ -65029,12 +64969,12 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Hoy, un espectáculo que une Navidad, pintura y música; la campaña de la asociación de comercios de Conil; los regalos de estas fiestas, y todo el programa navideño de Conil.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
   </programme>
-  <programme start="20261209054118 +0100" stop="20261209061643 +0100" channel="TUYA.TV">
+  <programme start="20261209054118 +0100" stop="20261209061644 +0100" channel="TUYA.TV">
     <title lang="es">¡ANDA QUE NO!</title>
     <desc lang="es">P37 - Fernando Santes. Pasea por los rincones de nuestros municipios con personalidades que tienen mucho que contar.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/andaqueno.jpg?v=1784716107" />
   </programme>
-  <programme start="20261209061643 +0100" stop="20261209064702 +0100" channel="TUYA.TV">
+  <programme start="20261209061644 +0100" stop="20261209064702 +0100" channel="TUYA.TV">
     <title lang="es">EL MERCADO</title>
     <desc lang="es">P13 - Recorre nuestros mercados con Raquel Ramírez. Consejos, precios, recetas y mucho más.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/elmercado.jpg?v=1784716108" />
@@ -65044,32 +64984,32 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Especial Chicha Exprés 2026. Los mejores cortos de la sexta edición del Chicharrón Film Festival.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/elproyector.jpg?v=1796243909" />
   </programme>
-  <programme start="20261209072210 +0100" stop="20261209080146 +0100" channel="TUYA.TV">
+  <programme start="20261209072210 +0100" stop="20261209080147 +0100" channel="TUYA.TV">
     <title lang="es">EL PROYECTOR</title>
     <desc lang="es">Especial Chicha Exprés 2026. Los mejores cortos de la sexta edición del Chicharrón Film Festival.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/elproyector.jpg?v=1796243909" />
   </programme>
-  <programme start="20261209080146 +0100" stop="20261209083046 +0100" channel="TUYA.TV">
+  <programme start="20261209080147 +0100" stop="20261209083046 +0100" channel="TUYA.TV">
     <title lang="es">PASO A PASO (R)</title>
     <desc lang="es">PASO A PASO P02 - Domi Gordillo te explica qué es un QR, cómo poner un temporizador o cómo usar la cámara de tu móvil.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
   </programme>
-  <programme start="20261209083046 +0100" stop="20261209084658 +0100" channel="TUYA.TV">
+  <programme start="20261209083046 +0100" stop="20261209084659 +0100" channel="TUYA.TV">
     <title lang="es">TUYA NOTICIAS - RESUMEN SEMANAL</title>
     <desc lang="es">Las noticias más destacadas de la semana para que estés informado de todo lo que ocurre en Chiclana y la comarca de la Janda.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
   </programme>
-  <programme start="20261209084658 +0100" stop="20261209091602 +0100" channel="TUYA.TV">
+  <programme start="20261209084659 +0100" stop="20261209091602 +0100" channel="TUYA.TV">
     <title lang="es">OTROS TIEMPOS</title>
     <desc lang="es">Episodio 01 - El Amor. Nuestros mayores nos cuentan experiencias del pasado y cómo viven el presente. Un programa realizado en colaboración con la residencia Novo Sancti Petri.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/otrostiempos.jpg?v=1792079589" />
   </programme>
-  <programme start="20261209091602 +0100" stop="20261209101655 +0100" channel="TUYA.TV">
+  <programme start="20261209091602 +0100" stop="20261209101656 +0100" channel="TUYA.TV">
     <title lang="es">MÁS DE CERCA</title>
     <desc lang="es">Hoy, un espectáculo que une Navidad, pintura y música; la campaña de la asociación de comercios de Conil; los regalos de estas fiestas, y todo el programa navideño de Conil.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
   </programme>
-  <programme start="20261209101655 +0100" stop="20261209104903 +0100" channel="TUYA.TV">
+  <programme start="20261209101656 +0100" stop="20261209104903 +0100" channel="TUYA.TV">
     <title lang="es">¡ANDA QUE NO!</title>
     <desc lang="es">P07 - María Parrado. Pasea por los rincones de nuestros municipios con personalidades que tienen mucho que mostrar.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/andaqueno.jpg?v=1784716107" />
@@ -65079,12 +65019,12 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">P28 - May Melero. Pasea por los rincones de nuestros municipios con personalidades que tienen mucho que contar.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/andaqueno.jpg?v=1784716107" />
   </programme>
-  <programme start="20261209112838 +0100" stop="20261209115839 +0100" channel="TUYA.TV">
+  <programme start="20261209112838 +0100" stop="20261209115840 +0100" channel="TUYA.TV">
     <title lang="es">EL MERCADO</title>
     <desc lang="es">P13 - Recorre nuestros mercados con Raquel Ramírez. Consejos, precios, recetas y mucho más.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/elmercado.jpg?v=1784716108" />
   </programme>
-  <programme start="20261209115839 +0100" stop="20261209123033 +0100" channel="TUYA.TV">
+  <programme start="20261209115840 +0100" stop="20261209123033 +0100" channel="TUYA.TV">
     <title lang="es">LAS COSAS DE JUANINO</title>
     <desc lang="es">Episodio 2 - Temporada 3 - Sigue a Juanino en el mejor programa para conocer las tradiciones, el trabajo del campo y el uso del burro. Rocío F Villarejo lo acompaña para aprender de él.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/juanino.jpg?v=1784716109" />
@@ -65134,22 +65074,22 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">P23 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
   </programme>
-  <programme start="20261209154452 +0100" stop="20261209162521 +0100" channel="TUYA.TV">
+  <programme start="20261209154452 +0100" stop="20261209162522 +0100" channel="TUYA.TV">
     <title lang="es">ESPECIAL INAUGURACIÓN DE LA NAVIDAD EN CONIL</title>
     <desc lang="es">Acto inaugural de la Navidad en Conil de la Frontera con la actuación de Raya Real.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
   </programme>
-  <programme start="20261209162521 +0100" stop="20261209163328 +0100" channel="TUYA.TV">
+  <programme start="20261209162522 +0100" stop="20261209163328 +0100" channel="TUYA.TV">
     <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
     <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 06. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
   </programme>
-  <programme start="20261209163328 +0100" stop="20261209170830 +0100" channel="TUYA.TV">
+  <programme start="20261209163328 +0100" stop="20261209170831 +0100" channel="TUYA.TV">
     <title lang="es">LAS COSAS DE JUANINO</title>
     <desc lang="es">Episodio 1 - Temporada 3 - Sigue a Juanino en el mejor programa para conocer las tradiciones, el trabajo del campo y el uso del burro. Rocío F Villarejo lo acompaña para aprender de él.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/juanino.jpg?v=1784716109" />
   </programme>
-  <programme start="20261209170830 +0100" stop="20261209174944 +0100" channel="TUYA.TV">
+  <programme start="20261209170831 +0100" stop="20261209174944 +0100" channel="TUYA.TV">
     <title lang="es">ZAGALILLOS</title>
     <desc lang="es">P10 - El programa con más inocencia y verdad de toda la televisión. Nuestros Zagalillos nos cuentan cómo ven el mundo.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/zagalillos.jpg?v=1784716112" />
@@ -65184,22 +65124,22 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
   </programme>
-  <programme start="20261209193255 +0100" stop="20261209200736 +0100" channel="TUYA.TV">
+  <programme start="20261209193255 +0100" stop="20261209200737 +0100" channel="TUYA.TV">
     <title lang="es">AQUÍ HAY TEMA</title>
     <desc lang="es">P22 Los reportajes con los temas que te interesan: planes, asociacionismo, sucesos...</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/aquihaytema.jpg?v=1784716107" />
   </programme>
-  <programme start="20261209200736 +0100" stop="20261209203810 +0100" channel="TUYA.TV">
+  <programme start="20261209200737 +0100" stop="20261209203810 +0100" channel="TUYA.TV">
     <title lang="es">PASO A PASO</title>
     <desc lang="es">P03 - Domi Gordillo te explica cómo mantener actualizada tu agenda de contactos o cómo llegar a los sitios usando Google Maps, entre otros trucos.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
   </programme>
-  <programme start="20261209203810 +0100" stop="20261209212750 +0100" channel="TUYA.TV">
+  <programme start="20261209203810 +0100" stop="20261209212751 +0100" channel="TUYA.TV">
     <title lang="es">MÁS DE CERCA</title>
     <desc lang="es">Hoy, un open de surf en la Barrosa; los secretos de Juanino; y los consejos para sobrevivir a la Navidad.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
   </programme>
-  <programme start="20261209212750 +0100" stop="20261209213832 +0100" channel="TUYA.TV">
+  <programme start="20261209212751 +0100" stop="20261209213832 +0100" channel="TUYA.TV">
     <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
     <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 01. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
@@ -65209,12 +65149,12 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Programa 07 - Temporada 02: Cada semana, una profesión curiosa o de toda la vida; personas divertidas; historias contadas por Rocío F Villarejo.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/genteautentica.jpg?v=1792082995" />
   </programme>
-  <programme start="20261209221002 +0100" stop="20261209224135 +0100" channel="TUYA.TV">
+  <programme start="20261209221002 +0100" stop="20261209224136 +0100" channel="TUYA.TV">
     <title lang="es">LAS COSAS DE JUANINO</title>
     <desc lang="es">Episodio 1 - Temporada 3 - Sigue a Juanino en el mejor programa para conocer las tradiciones, el trabajo del campo y el uso del burro. Rocío F Villarejo lo acompaña para aprender de él.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/juanino.jpg?v=1784716109" />
   </programme>
-  <programme start="20261209224135 +0100" stop="20261209231032 +0100" channel="TUYA.TV">
+  <programme start="20261209224136 +0100" stop="20261209231032 +0100" channel="TUYA.TV">
     <title lang="es">CHICLANA EN NAVIDAD 2026</title>
     <desc lang="es">Especial con motivo de la inauguración del alumbrado extraordinario de Navidad en Chiclana.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
@@ -65249,17 +65189,17 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Especial Chicha Exprés 2026. Los mejores cortos de la sexta edición del Chicharrón Film Festival.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/elproyector.jpg?v=1796243909" />
   </programme>
-  <programme start="20261210024132 +0100" stop="20261210032216 +0100" channel="TUYA.TV">
+  <programme start="20261210024132 +0100" stop="20261210032217 +0100" channel="TUYA.TV">
     <title lang="es">EL PROYECTOR</title>
     <desc lang="es">Especial Chicha Exprés 2026. Los mejores cortos de la sexta edición del Chicharrón Film Festival.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/elproyector.jpg?v=1796243909" />
   </programme>
-  <programme start="20261210032216 +0100" stop="20261210033553 +0100" channel="TUYA.TV">
+  <programme start="20261210032217 +0100" stop="20261210033554 +0100" channel="TUYA.TV">
     <title lang="es">TUYA NOTICIAS</title>
     <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
   </programme>
-  <programme start="20261210033553 +0100" stop="20261210033914 +0100" channel="TUYA.TV">
+  <programme start="20261210033554 +0100" stop="20261210033914 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
     <desc lang="es">#CHICLANA: Presentación de la colecta extraordinaria de sangre que tendrá lugar el próximo lunes 14 de diciembre en la Box.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
@@ -65299,12 +65239,12 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">Las noticias más destacadas de la jornada en Chiclana y la Janda Litoral contadas por Stilita Mosteiro.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/tuyanoticias.jpg?v=1784716112" />
   </programme>
-  <programme start="20261210064206 +0100" stop="20261210064526 +0100" channel="TUYA.TV">
+  <programme start="20261210064206 +0100" stop="20261210064527 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
     <desc lang="es">#CHICLANA: Presentación de la colecta extraordinaria de sangre que tendrá lugar el próximo lunes 14 de diciembre en la Box.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
   </programme>
-  <programme start="20261210064526 +0100" stop="20261210064828 +0100" channel="TUYA.TV">
+  <programme start="20261210064527 +0100" stop="20261210064828 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
     <desc lang="es">#CHICLANA: Vox celebra que las nuevas conexiones aereas entre Jerez y Madrid beneficien al destino turístico chiclanero.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
@@ -65314,10 +65254,20 @@ Joaquín López Bustamante (colaborador externo).</desc>
     <desc lang="es">#CHICLANA: El consistorio presenta una nueva edición de "Música en Navidad", una iniciativa que busca animar el centro de la ciudad.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
   </programme>
-  <programme start="20261210065616 +0100" stop="20261210074649 +0100" channel="TUYA.TV">
+  <programme start="20261210065616 +0100" stop="20261210074650 +0100" channel="TUYA.TV">
     <title lang="es">MÁS DE CERCA</title>
     <desc lang="es">Hoy, un open de surf en la Barrosa; los secretos de Juanino; y los consejos para sobrevivir a la Navidad.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
+  </programme>
+  <programme start="20261210074650 +0100" stop="20261210083147 +0100" channel="TUYA.TV">
+    <title lang="es">SUCEDIÓ EN... VEJER</title>
+    <desc lang="es">Acto oficial de la presentación de los reyes magos de Vejer.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/eventos.jpg" />
+  </programme>
+  <programme start="20261210083147 +0100" stop="20261210084952 +0100" channel="TUYA.TV">
+    <title lang="es">QUÉ BASTINAZO</title>
+    <desc lang="es">El programa donde tu participación es clave. Participa y pásalo en grande con Raquel Ramírez y Fernando Santes.</desc>
+    <icon src="https://tuyatv.com/assets/posters/epg/quebastinazo.jpg?v=1792105711" />
   </programme>
   <programme start="20261208000000 +0100" stop="20261208010000 +0100" channel="DiezTV_Ubeda.TV">
     <title lang="es">Noticias Diez TV: Úbeda</title>
@@ -69701,42 +69651,37 @@ Realitzat per la productora mallorquina La Rulot, "Cuina amb Santi Taura" és un
     <category lang="es">Entrevistas</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/2026/12/de-prop-merienda-solidaria-02-diciembre-2026.jpg" />
   </programme>
-  <programme start="20261208212000 +0100" stop="20261208213700 +0100" channel="TVAlmassora.TV">
-    <title lang="es">Programación nocturna</title>
+  <programme start="20261208212000 +0100" stop="20261208213400 +0100" channel="TVAlmassora.TV">
+    <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261208213700 +0100" stop="20261208213900 +0100" channel="TVAlmassora.TV">
-    <title lang="es">El Temps Almassora</title>
-    <category lang="es">El tiempo</category>
-    <icon src="https://www.tvalmassora.com/wp-content/uploads/tva-fotogrames/8b9a1a745328dbdc8bea814a.jpg?v=1796755381" />
-  </programme>
-  <programme start="20261208213900 +0100" stop="20261208215300 +0100" channel="TVAlmassora.TV">
+  <programme start="20261208213400 +0100" stop="20261208214800 +0100" channel="TVAlmassora.TV">
     <title lang="es">Exposició Fil i Sofia Perden la Pressa</title>
     <desc lang="es">Exposició Fil i Sofia Perden la Pressa (10 noviembre 2026)</desc>
     <category lang="es">Reportaje</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/2026/12/exposicio-fil-i-sofia-perden-la-pressa-10-noviembre-2026.jpg" />
   </programme>
-  <programme start="20261208215300 +0100" stop="20261208215800 +0100" channel="TVAlmassora.TV">
+  <programme start="20261208214800 +0100" stop="20261208215300 +0100" channel="TVAlmassora.TV">
     <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261208215800 +0100" stop="20261208221000 +0100" channel="TVAlmassora.TV">
+  <programme start="20261208215300 +0100" stop="20261208220500 +0100" channel="TVAlmassora.TV">
     <title lang="es">Roda de Prensa Programació de Nadal 2026</title>
     <desc lang="es">Actualidad Municipal: Rueda de prensa de la programación de Navidad 2026</desc>
     <category lang="es">Actualidad</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/2026/12/actualitat-municipal-video-roda-de-prensa-programacio-de-nad.jpg" />
   </programme>
-  <programme start="20261208221000 +0100" stop="20261208221500 +0100" channel="TVAlmassora.TV">
+  <programme start="20261208220500 +0100" stop="20261208221000 +0100" channel="TVAlmassora.TV">
     <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261208221500 +0100" stop="20261208230800 +0100" channel="TVAlmassora.TV">
+  <programme start="20261208221000 +0100" stop="20261208230300 +0100" channel="TVAlmassora.TV">
     <title lang="es">AMB ELS ULLS OBERTS programa 97</title>
     <desc lang="es">AMB ELS ULLS OBERTS programa 96</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/2020/07/AMB-ELS-ULLS-OBERTS.jpg" />
   </programme>
-  <programme start="20261208230800 +0100" stop="20261208231300 +0100" channel="TVAlmassora.TV">
+  <programme start="20261208230300 +0100" stop="20261208230800 +0100" channel="TVAlmassora.TV">
     <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261208231300 +0100" stop="20261208235900 +0100" channel="TVAlmassora.TV">
+  <programme start="20261208230800 +0100" stop="20261208235900 +0100" channel="TVAlmassora.TV">
     <title lang="es">MASH</title>
     <category lang="es">Película</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/tva-fotogrames/515d962c97c8b0ae07206f01.jpg?v=1795956672" />
@@ -69744,36 +69689,36 @@ Realitzat per la productora mallorquina La Rulot, "Cuina amb Santi Taura" és un
   <programme start="20261208235900 +0100" stop="20261209000000 +0100" channel="TVAlmassora.TV">
     <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261209000000 +0100" stop="20261209010900 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209000000 +0100" stop="20261209010400 +0100" channel="TVAlmassora.TV">
     <title lang="es">MASH</title>
     <category lang="es">Película</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/tva-fotogrames/515d962c97c8b0ae07206f01.jpg?v=1795956672" />
   </programme>
-  <programme start="20261209010900 +0100" stop="20261209011400 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209010400 +0100" stop="20261209010900 +0100" channel="TVAlmassora.TV">
     <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261209011400 +0100" stop="20261209021900 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209010900 +0100" stop="20261209021400 +0100" channel="TVAlmassora.TV">
     <title lang="es">Alejandro Magno</title>
     <category lang="es">Documental</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/tva-fotogrames/2230b2d6c3dc1b79803efba7.jpg?v=1796336048" />
   </programme>
-  <programme start="20261209021900 +0100" stop="20261209022400 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209021400 +0100" stop="20261209021900 +0100" channel="TVAlmassora.TV">
     <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261209022400 +0100" stop="20261209030700 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209021900 +0100" stop="20261209030200 +0100" channel="TVAlmassora.TV">
     <title lang="es">Carintia, País del Agua Los Secretos de la Naturaleza</title>
     <category lang="es">Documental</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/tva-fotogrames/6ddc3c020113a17542bc8565.jpg?v=1796336048" />
   </programme>
-  <programme start="20261209030700 +0100" stop="20261209031200 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209030200 +0100" stop="20261209030700 +0100" channel="TVAlmassora.TV">
     <title lang="es">Publicidad</title>
   </programme>
-  <programme start="20261209031200 +0100" stop="20261209040600 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209030700 +0100" stop="20261209040100 +0100" channel="TVAlmassora.TV">
     <title lang="es">Cuba, Isla Salvaje del Caribe Los Secretos de la Naturaleza</title>
     <category lang="es">Documental</category>
     <icon src="https://www.tvalmassora.com/wp-content/uploads/tva-fotogrames/b833adeda22d2c82ef0dff31.jpg?v=1796336048" />
   </programme>
-  <programme start="20261209040600 +0100" stop="20261209085800 +0100" channel="TVAlmassora.TV">
+  <programme start="20261209040100 +0100" stop="20261209085800 +0100" channel="TVAlmassora.TV">
     <title lang="es">Programación nocturna</title>
   </programme>
   <programme start="20261209085800 +0100" stop="20261209090000 +0100" channel="TVAlmassora.TV">
