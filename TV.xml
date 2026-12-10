@@ -874,9 +874,9 @@
     <icon src="https://pbs.twimg.com/profile_images/1304420799139454976/4DRbUjzQ_200x200.jpg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
-  <channel id="DiezTV_Ubeda.TV">
-    <display-name lang="es">DiezTV_Ubeda.TV</display-name>
-    <icon src="https://yt3.ggpht.com/ZQLwJT5GJVFI-Woh2HmXRqub3us3gqBYKiaEls9z4wciim0qMMTbgfWmjAZTaNk17m8xCT41=s200" />
+  <channel id="DiezTV_LasVillas.TV">
+    <display-name lang="es">DiezTV_LasVillas.TV</display-name>
+    <icon src="https://yt3.ggpht.com/ASecJ9n3KEwF1HX7SwCtF-RmPGpGxEsP1_Sy_oDUfQb8PfYoJvfUIOXuM0Z82pe_q2A9TWsmIrw=s200" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DiezTV_Andujar.TV">
@@ -53724,784 +53724,774 @@ Juanjo Martín (colaborador externo).</desc>
     <desc lang="es">Informativos diarios donde conoceras toda la actualidad de La Vall d'Uixó y alrededores.</desc>
     <icon src="https://punt3.es/epg/Noticias2021.jpg" />
   </programme>
-  <programme start="20261210010000 +0100" stop="20261210020000 +0100" channel="Vinx.TV">
+  <programme start="20261210020000 +0100" stop="20261210030000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210020000 +0100" stop="20261210040000 +0100" channel="Vinx.TV">
+  <programme start="20261210030000 +0100" stop="20261210050000 +0100" channel="Vinx.TV">
     <title lang="es">Diario de un hortelano</title>
     <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
     <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261210040000 +0100" stop="20261210083000 +0100" channel="Vinx.TV">
+  <programme start="20261210050000 +0100" stop="20261210093000 +0100" channel="Vinx.TV">
     <title lang="es">Despierta Asturias</title>
     <desc lang="es">Programa matinal de VINX.</desc>
     <icon src="https://i.ibb.co/QF1YX8yJ/DESPIERTA-ASTURIAS.png" />
   </programme>
-  <programme start="20261210083000 +0100" stop="20261210093000 +0100" channel="Vinx.TV">
+  <programme start="20261210093000 +0100" stop="20261210103000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210093000 +0100" stop="20261210110000 +0100" channel="Vinx.TV">
+  <programme start="20261210103000 +0100" stop="20261210120000 +0100" channel="Vinx.TV">
     <title lang="es">Despierta Asturias</title>
     <desc lang="es">Programa matinal de VINX.</desc>
     <icon src="https://i.ibb.co/QF1YX8yJ/DESPIERTA-ASTURIAS.png" />
-  </programme>
-  <programme start="20261210110000 +0100" stop="20261210120000 +0100" channel="Vinx.TV">
-    <title lang="es">Actualidad Asturias</title>
-    <desc lang="es">Actualidad informativa y deportiva.</desc>
-    <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
   <programme start="20261210120000 +0100" stop="20261210130000 +0100" channel="Vinx.TV">
-    <title lang="es">Diario de un hortelano</title>
-    <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
-    <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
-  </programme>
-  <programme start="20261210130000 +0100" stop="20261210140000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210140000 +0100" stop="20261210143000 +0100" channel="Vinx.TV">
-    <title lang="es">Diario Vinx</title>
-    <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
-    <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
+  <programme start="20261210130000 +0100" stop="20261210140000 +0100" channel="Vinx.TV">
+    <title lang="es">Diario de un hortelano</title>
+    <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
+    <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261210143000 +0100" stop="20261210150000 +0100" channel="Vinx.TV">
+  <programme start="20261210140000 +0100" stop="20261210150000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
   <programme start="20261210150000 +0100" stop="20261210153000 +0100" channel="Vinx.TV">
-    <title lang="es">Actualidad Asturias</title>
-    <desc lang="es">Actualidad informativa y deportiva.</desc>
-    <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
+    <title lang="es">Diario Vinx</title>
+    <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
+    <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
   <programme start="20261210153000 +0100" stop="20261210160000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210160000 +0100" stop="20261210180000 +0100" channel="Vinx.TV">
+  <programme start="20261210160000 +0100" stop="20261210163000 +0100" channel="Vinx.TV">
+    <title lang="es">Actualidad Asturias</title>
+    <desc lang="es">Actualidad informativa y deportiva.</desc>
+    <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
+  </programme>
+  <programme start="20261210163000 +0100" stop="20261210170000 +0100" channel="Vinx.TV">
+    <title lang="es">Actualidad Asturias</title>
+    <desc lang="es">Actualidad informativa y deportiva.</desc>
+    <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
+  </programme>
+  <programme start="20261210170000 +0100" stop="20261210190000 +0100" channel="Vinx.TV">
     <title lang="es">Deporte asturiano</title>
     <desc lang="es">Deporte asturiano.</desc>
     <icon src="https://i.ibb.co/GNgZpG4/DEPORTES-VINX.png" />
   </programme>
-  <programme start="20261210180000 +0100" stop="20261210183000 +0100" channel="Vinx.TV">
+  <programme start="20261210190000 +0100" stop="20261210193000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210183000 +0100" stop="20261210190000 +0100" channel="Vinx.TV">
+  <programme start="20261210193000 +0100" stop="20261210200000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210190000 +0100" stop="20261210200000 +0100" channel="Vinx.TV">
+  <programme start="20261210200000 +0100" stop="20261210210000 +0100" channel="Vinx.TV">
     <title lang="es">Diario de un hortelano</title>
     <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
     <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261210200000 +0100" stop="20261210203000 +0100" channel="Vinx.TV">
+  <programme start="20261210210000 +0100" stop="20261210213000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210203000 +0100" stop="20261210220000 +0100" channel="Vinx.TV">
+  <programme start="20261210213000 +0100" stop="20261210230000 +0100" channel="Vinx.TV">
     <title lang="es">Deporte asturiano</title>
     <desc lang="es">Deporte asturiano.</desc>
     <icon src="https://i.ibb.co/GNgZpG4/DEPORTES-VINX.png" />
   </programme>
-  <programme start="20261210220000 +0100" stop="20261210223000 +0100" channel="Vinx.TV">
+  <programme start="20261210230000 +0100" stop="20261210233000 +0100" channel="Vinx.TV">
     <title lang="es">Diario Vinx</title>
     <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
     <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
-  <programme start="20261210223000 +0100" stop="20261210230000 +0100" channel="Vinx.TV">
+  <programme start="20261210233000 +0100" stop="20261211000000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261210230000 +0100" stop="20261211010000 +0100" channel="Vinx.TV">
+  <programme start="20261211000000 +0100" stop="20261211020000 +0100" channel="Vinx.TV">
     <title lang="es">Deporte asturiano</title>
     <desc lang="es">Deporte asturiano.</desc>
     <icon src="https://i.ibb.co/GNgZpG4/DEPORTES-VINX.png" />
   </programme>
-  <programme start="20261211010000 +0100" stop="20261211013000 +0100" channel="Vinx.TV">
+  <programme start="20261211020000 +0100" stop="20261211023000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211013000 +0100" stop="20261211020000 +0100" channel="Vinx.TV">
+  <programme start="20261211023000 +0100" stop="20261211030000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211020000 +0100" stop="20261211040000 +0100" channel="Vinx.TV">
+  <programme start="20261211030000 +0100" stop="20261211050000 +0100" channel="Vinx.TV">
     <title lang="es">Diario de un hortelano</title>
     <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
     <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261211040000 +0100" stop="20261211083000 +0100" channel="Vinx.TV">
+  <programme start="20261211050000 +0100" stop="20261211093000 +0100" channel="Vinx.TV">
     <title lang="es">Despierta Asturias</title>
     <desc lang="es">Programa matinal de VINX.</desc>
     <icon src="https://i.ibb.co/QF1YX8yJ/DESPIERTA-ASTURIAS.png" />
   </programme>
-  <programme start="20261211083000 +0100" stop="20261211093000 +0100" channel="Vinx.TV">
+  <programme start="20261211093000 +0100" stop="20261211103000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211093000 +0100" stop="20261211110000 +0100" channel="Vinx.TV">
+  <programme start="20261211103000 +0100" stop="20261211120000 +0100" channel="Vinx.TV">
     <title lang="es">Despierta Asturias</title>
     <desc lang="es">Programa matinal de VINX.</desc>
     <icon src="https://i.ibb.co/QF1YX8yJ/DESPIERTA-ASTURIAS.png" />
-  </programme>
-  <programme start="20261211110000 +0100" stop="20261211120000 +0100" channel="Vinx.TV">
-    <title lang="es">Diario Vinx</title>
-    <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
-    <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
   <programme start="20261211120000 +0100" stop="20261211130000 +0100" channel="Vinx.TV">
+    <title lang="es">Diario Vinx</title>
+    <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
+    <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
+  </programme>
+  <programme start="20261211130000 +0100" stop="20261211140000 +0100" channel="Vinx.TV">
     <title lang="es">Diario de un hortelano</title>
     <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
     <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261211130000 +0100" stop="20261211140000 +0100" channel="Vinx.TV">
+  <programme start="20261211140000 +0100" stop="20261211150000 +0100" channel="Vinx.TV">
     <title lang="es">Diario Vinx</title>
     <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
     <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
-  <programme start="20261211140000 +0100" stop="20261211143000 +0100" channel="Vinx.TV">
+  <programme start="20261211150000 +0100" stop="20261211153000 +0100" channel="Vinx.TV">
     <title lang="es">Diario Vinx</title>
     <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
     <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
-  <programme start="20261211143000 +0100" stop="20261211160000 +0100" channel="Vinx.TV">
+  <programme start="20261211153000 +0100" stop="20261211170000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211160000 +0100" stop="20261211170000 +0100" channel="Vinx.TV">
+  <programme start="20261211170000 +0100" stop="20261211180000 +0100" channel="Vinx.TV">
     <title lang="es">Gala Voluntariado</title>
     <desc lang="es">Gala Voluntariado.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261211170000 +0100" stop="20261211183000 +0100" channel="Vinx.TV">
+  <programme start="20261211180000 +0100" stop="20261211193000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211183000 +0100" stop="20261211190000 +0100" channel="Vinx.TV">
+  <programme start="20261211193000 +0100" stop="20261211200000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211190000 +0100" stop="20261211200000 +0100" channel="Vinx.TV">
+  <programme start="20261211200000 +0100" stop="20261211210000 +0100" channel="Vinx.TV">
     <title lang="es">Diario de un hortelano</title>
     <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
     <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261211200000 +0100" stop="20261211220000 +0100" channel="Vinx.TV">
+  <programme start="20261211210000 +0100" stop="20261211230000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211220000 +0100" stop="20261211223000 +0100" channel="Vinx.TV">
+  <programme start="20261211230000 +0100" stop="20261211233000 +0100" channel="Vinx.TV">
     <title lang="es">Diario Vinx</title>
     <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
     <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
-  <programme start="20261211223000 +0100" stop="20261211230000 +0100" channel="Vinx.TV">
+  <programme start="20261211233000 +0100" stop="20261212000000 +0100" channel="Vinx.TV">
     <title lang="es">Actualidad Asturias</title>
     <desc lang="es">Actualidad informativa y deportiva.</desc>
     <icon src="https://i.ibb.co/N6zPc6kj/ACTUALIDAD-ASTURIAS.png" />
   </programme>
-  <programme start="20261211230000 +0100" stop="20261212010000 +0100" channel="Vinx.TV">
+  <programme start="20261212000000 +0100" stop="20261212020000 +0100" channel="Vinx.TV">
     <title lang="es">Enamorados de la vida con Capi</title>
     <desc lang="es">José Luis Capitán, Capi para los amigos, un atleta experto en carreras de montaña, padece ELA.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261212010000 +0100" stop="20261212030000 +0100" channel="Vinx.TV">
+  <programme start="20261212020000 +0100" stop="20261212040000 +0100" channel="Vinx.TV">
     <title lang="es">La camarina</title>
     <desc lang="es">Programa deportivo sobre el mundo del motor, con las pruebas más destacadas.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261212030000 +0100" stop="20261212050000 +0100" channel="Vinx.TV">
+  <programme start="20261212040000 +0100" stop="20261212060000 +0100" channel="Vinx.TV">
     <title lang="es">Fin de Emisión</title>
     <desc lang="es">Fin de Emisión.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261212050000 +0100" stop="20261212070000 +0100" channel="Vinx.TV">
+  <programme start="20261212060000 +0100" stop="20261212080000 +0100" channel="Vinx.TV">
     <title lang="es">Diario de un hortelano</title>
     <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
     <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261212070000 +0100" stop="20261212100000 +0100" channel="Vinx.TV">
+  <programme start="20261212080000 +0100" stop="20261212110000 +0100" channel="Vinx.TV">
     <title lang="es">Diario Vinx</title>
     <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
     <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
-  <programme start="20261212100000 +0100" stop="20261212113000 +0100" channel="Vinx.TV">
+  <programme start="20261212110000 +0100" stop="20261212123000 +0100" channel="Vinx.TV">
     <title lang="es">Mirando al futuro</title>
     <desc lang="es">Mirando al futuro.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261212113000 +0100" stop="20261212130000 +0100" channel="Vinx.TV">
+  <programme start="20261212123000 +0100" stop="20261212140000 +0100" channel="Vinx.TV">
     <title lang="es">Rugby asturiano</title>
     <desc lang="es">Partido de rugby entre equipos asturianos.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
     <episode-num system="onscreen">S2021 E19</episode-num>
   </programme>
-  <programme start="20261212130000 +0100" stop="20261212160000 +0100" channel="Vinx.TV">
+  <programme start="20261212140000 +0100" stop="20261212170000 +0100" channel="Vinx.TV">
     <title lang="es">Fin de Emisión</title>
     <desc lang="es">Fin de Emisión.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261212160000 +0100" stop="20261212180000 +0100" channel="Vinx.TV">
+  <programme start="20261212170000 +0100" stop="20261212190000 +0100" channel="Vinx.TV">
     <title lang="es">Diario Vinx</title>
     <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
     <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
-  <programme start="20261212180000 +0100" stop="20261212183000 +0100" channel="Vinx.TV">
+  <programme start="20261212190000 +0100" stop="20261212193000 +0100" channel="Vinx.TV">
     <title lang="es">Diario de un hortelano</title>
     <desc lang="es">Descubre cómo mantener a punto tu huerta, con todos los trucos e información necesaria.</desc>
     <icon src="https://i.ibb.co/JFkG44BZ/DIARIO-HORTELANO.png" />
   </programme>
-  <programme start="20261212183000 +0100" stop="20261212220000 +0100" channel="Vinx.TV">
+  <programme start="20261212193000 +0100" stop="20261212230000 +0100" channel="Vinx.TV">
     <title lang="es">Mirando al futuro</title>
     <desc lang="es">Mirando al futuro.</desc>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261212220000 +0100" stop="20261212230000 +0100" channel="Vinx.TV">
+  <programme start="20261212230000 +0100" stop="20261213000000 +0100" channel="Vinx.TV">
     <title lang="es">L'alderique</title>
     <icon src="https://i.ibb.co/TMmFmT4B/vinx-bug.png" />
   </programme>
-  <programme start="20261212230000 +0100" stop="20261213010000 +0100" channel="Vinx.TV">
+  <programme start="20261213000000 +0100" stop="20261213020000 +0100" channel="Vinx.TV">
     <title lang="es">Diario Vinx</title>
     <desc lang="es">Óscar Fernández es el encargado de llevar a todos los espectadores la actualidad del deporte de la región en Diario Vinx. Si quieres estar al día de todo lo que pasa en el deporte asturiano, tienes una cita.</desc>
     <icon src="https://i.ibb.co/hJxx2Dks/DIARIO-VINX.png" />
   </programme>
-  <programme start="20261210010000 +0100" stop="20261210070000 +0100" channel="Medi1.TV">
+  <programme start="20261210020000 +0100" stop="20261210080000 +0100" channel="Medi1.TV">
     <title lang="es">Masae El Akhebar</title>
     <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210070000 +0100" stop="20261210073000 +0100" channel="Medi1.TV">
+  <programme start="20261210080000 +0100" stop="20261210083000 +0100" channel="Medi1.TV">
     <title lang="es">Adabo almarid</title>
     <desc lang="es">Adib Al-Murid.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210073000 +0100" stop="20261210080000 +0100" channel="Medi1.TV">
+  <programme start="20261210083000 +0100" stop="20261210090000 +0100" channel="Medi1.TV">
     <title lang="es">Patch Work Ramadan</title>
     <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210080000 +0100" stop="20261210094500 +0100" channel="Medi1.TV">
+  <programme start="20261210090000 +0100" stop="20261210104500 +0100" channel="Medi1.TV">
     <title lang="es">Sabah El Akhbar</title>
     <desc lang="es">Nouvelles du matin en arabe.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210094500 +0100" stop="20261210100000 +0100" channel="Medi1.TV">
+  <programme start="20261210104500 +0100" stop="20261210110000 +0100" channel="Medi1.TV">
     <title lang="es">tariqo el maali</title>
     <desc lang="es">Un programme qui nous rappelle un ensemble de valeurs et comprend leur signification.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210100000 +0100" stop="20261210104500 +0100" channel="Medi1.TV">
+  <programme start="20261210110000 +0100" stop="20261210114500 +0100" channel="Medi1.TV">
     <title lang="es">Malaaib</title>
     <desc lang="es">Bulletin du matin.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210104500 +0100" stop="20261210111500 +0100" channel="Medi1.TV">
+  <programme start="20261210114500 +0100" stop="20261210121500 +0100" channel="Medi1.TV">
     <title lang="es">Adabo almarid</title>
     <desc lang="es">Adib Al-Murid.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210111500 +0100" stop="20261210114500 +0100" channel="Medi1.TV">
+  <programme start="20261210121500 +0100" stop="20261210124500 +0100" channel="Medi1.TV">
     <title lang="es">Sport Time</title>
     <desc lang="es">National and international sports news.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210114500 +0100" stop="20261210121500 +0100" channel="Medi1.TV">
+  <programme start="20261210124500 +0100" stop="20261210131500 +0100" channel="Medi1.TV">
     <title lang="es">Chhiwa whkaya</title>
     <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210121500 +0100" stop="20261210123000 +0100" channel="Medi1.TV">
+  <programme start="20261210131500 +0100" stop="20261210133000 +0100" channel="Medi1.TV">
     <title lang="es">wlad bladi</title>
     <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210123000 +0100" stop="20261210130000 +0100" channel="Medi1.TV">
+  <programme start="20261210133000 +0100" stop="20261210140000 +0100" channel="Medi1.TV">
     <title lang="es">Dayf El Tahrir</title>
     <desc lang="es">Programme de l'éditeur invité.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210130000 +0100" stop="20261210133000 +0100" channel="Medi1.TV">
+  <programme start="20261210140000 +0100" stop="20261210143000 +0100" channel="Medi1.TV">
     <title lang="es">Madar El Akhebar</title>
     <desc lang="es">Orbit news en arabe.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210133000 +0100" stop="20261210140000 +0100" channel="Medi1.TV">
+  <programme start="20261210143000 +0100" stop="20261210150000 +0100" channel="Medi1.TV">
     <title lang="es">Mojtama altahadi</title>
     <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210140000 +0100" stop="20261210150000 +0100" channel="Medi1.TV">
+  <programme start="20261210150000 +0100" stop="20261210160000 +0100" channel="Medi1.TV">
     <title lang="es">Mawdouaa El Yawm</title>
     <desc lang="es">Un talk-show quotidien qui traite des questions les plus actuelles de la journée. Le programme accueille des officiels, des experts et des acteurs de divers domaines afin de permettre au spectateur de mieux comprendre les enjeux de la société et du monde qui l'entoure. Il cherche, par des discussions interactives, à simplifier les dossiers d'affaires publiques et autres questions internationales et à répond.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210150000 +0100" stop="20261210151500 +0100" channel="Medi1.TV">
-    <title lang="es">Nachrato adahira</title>
-    <desc lang="es">Nachrato adahira.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210151500 +0100" stop="20261210153000 +0100" channel="Medi1.TV">
-    <title lang="es">tariqo el maali</title>
-    <desc lang="es">Un programme qui nous rappelle un ensemble de valeurs et comprend leur signification.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210153000 +0100" stop="20261210161500 +0100" channel="Medi1.TV">
+  <programme start="20261210160000 +0100" stop="20261210161500 +0100" channel="Medi1.TV">
     <title lang="es">Nachrato adahira</title>
     <desc lang="es">Nachrato adahira.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
   <programme start="20261210161500 +0100" stop="20261210163000 +0100" channel="Medi1.TV">
-    <title lang="es">Sport Time</title>
-    <desc lang="es">National and international sports news.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210163000 +0100" stop="20261210164500 +0100" channel="Medi1.TV">
-    <title lang="es">Madar El Akhebar</title>
-    <desc lang="es">Orbit news en arabe.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210164500 +0100" stop="20261210171500 +0100" channel="Medi1.TV">
-    <title lang="es">wlad bladi</title>
-    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210171500 +0100" stop="20261210173000 +0100" channel="Medi1.TV">
-    <title lang="es">Nohafid aal sihati</title>
-    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210173000 +0100" stop="20261210180000 +0100" channel="Medi1.TV">
-    <title lang="es">Mojtama altahadi</title>
-    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210180000 +0100" stop="20261210181500 +0100" channel="Medi1.TV">
-    <title lang="es">Ghorfat El Akhbar</title>
-    <desc lang="es">Salle de presse Une émission d'actualités qui met en lumière les principales actualités nationales et internationales.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210181500 +0100" stop="20261210183000 +0100" channel="Medi1.TV">
-    <title lang="es">Adabo almarid</title>
-    <desc lang="es">Adib Al-Murid.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210183000 +0100" stop="20261210190000 +0100" channel="Medi1.TV">
-    <title lang="es">Patch Work Ramadan</title>
-    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210190000 +0100" stop="20261210194500 +0100" channel="Medi1.TV">
-    <title lang="es">Ramadan maana</title>
-    <desc lang="es">Ramadan maana.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210194500 +0100" stop="20261210210000 +0100" channel="Medi1.TV">
-    <title lang="es">Chhiwa whkaya</title>
-    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210210000 +0100" stop="20261210214500 +0100" channel="Medi1.TV">
-    <title lang="es">Ramadan maana</title>
-    <desc lang="es">Ramadan maana.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210214500 +0100" stop="20261210220000 +0100" channel="Medi1.TV">
-    <title lang="es">Chhiwa whkaya</title>
-    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210220000 +0100" stop="20261210223000 +0100" channel="Medi1.TV">
-    <title lang="es">Nachrato atamina</title>
-    <desc lang="es">Nachrato atamina.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210223000 +0100" stop="20261210224500 +0100" channel="Medi1.TV">
-    <title lang="es">Masae El Akhebar</title>
-    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210224500 +0100" stop="20261210231500 +0100" channel="Medi1.TV">
-    <title lang="es">Nohafid aal sihati</title>
-    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210231500 +0100" stop="20261210233000 +0100" channel="Medi1.TV">
-    <title lang="es">Sport Time</title>
-    <desc lang="es">National and international sports news.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261210233000 +0100" stop="20261211000000 +0100" channel="Medi1.TV">
-    <title lang="es">Dayf El Tahrir</title>
-    <desc lang="es">Programme de l'éditeur invité.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211000000 +0100" stop="20261211010000 +0100" channel="Medi1.TV">
-    <title lang="es">Ma Warae El Hadat</title>
-    <desc lang="es">Au-delà de l'événement est un programme en direct qui tente de présenter des sujets de discussion liés à l'actualité, avec des invités spécialisés dans divers domaines.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211010000 +0100" stop="20261211070000 +0100" channel="Medi1.TV">
-    <title lang="es">Masae El Akhebar</title>
-    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211070000 +0100" stop="20261211073000 +0100" channel="Medi1.TV">
-    <title lang="es">Adabo almarid</title>
-    <desc lang="es">Adib Al-Murid.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211073000 +0100" stop="20261211080000 +0100" channel="Medi1.TV">
-    <title lang="es">Patch Work Ramadan</title>
-    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211080000 +0100" stop="20261211094500 +0100" channel="Medi1.TV">
-    <title lang="es">Sabah El Akhbar</title>
-    <desc lang="es">Nouvelles du matin en arabe.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211094500 +0100" stop="20261211100000 +0100" channel="Medi1.TV">
     <title lang="es">tariqo el maali</title>
     <desc lang="es">Un programme qui nous rappelle un ensemble de valeurs et comprend leur signification.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261211100000 +0100" stop="20261211104500 +0100" channel="Medi1.TV">
-    <title lang="es">Malaaib</title>
-    <desc lang="es">Bulletin du matin.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211104500 +0100" stop="20261211111500 +0100" channel="Medi1.TV">
-    <title lang="es">Adabo almarid</title>
-    <desc lang="es">Adib Al-Murid.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211111500 +0100" stop="20261211114500 +0100" channel="Medi1.TV">
-    <title lang="es">Sport Time</title>
-    <desc lang="es">National and international sports news.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211114500 +0100" stop="20261211121500 +0100" channel="Medi1.TV">
-    <title lang="es">Chhiwa whkaya</title>
-    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211121500 +0100" stop="20261211123000 +0100" channel="Medi1.TV">
-    <title lang="es">wlad bladi</title>
-    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211123000 +0100" stop="20261211130000 +0100" channel="Medi1.TV">
-    <title lang="es">Dayf El Tahrir</title>
-    <desc lang="es">Programme de l'éditeur invité.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211130000 +0100" stop="20261211133000 +0100" channel="Medi1.TV">
-    <title lang="es">Madar El Akhebar</title>
-    <desc lang="es">Orbit news en arabe.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211133000 +0100" stop="20261211140000 +0100" channel="Medi1.TV">
-    <title lang="es">Mojtama altahadi</title>
-    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211140000 +0100" stop="20261211150000 +0100" channel="Medi1.TV">
-    <title lang="es">Mawdouaa El Yawm</title>
-    <desc lang="es">Un talk-show quotidien qui traite des questions les plus actuelles de la journée. Le programme accueille des officiels, des experts et des acteurs de divers domaines afin de permettre au spectateur de mieux comprendre les enjeux de la société et du monde qui l'entoure. Il cherche, par des discussions interactives, à simplifier les dossiers d'affaires publiques et autres questions internationales et à répond.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211150000 +0100" stop="20261211151500 +0100" channel="Medi1.TV">
+  <programme start="20261210163000 +0100" stop="20261210171500 +0100" channel="Medi1.TV">
     <title lang="es">Nachrato adahira</title>
     <desc lang="es">Nachrato adahira.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261211151500 +0100" stop="20261211153000 +0100" channel="Medi1.TV">
+  <programme start="20261210171500 +0100" stop="20261210173000 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210173000 +0100" stop="20261210174500 +0100" channel="Medi1.TV">
+    <title lang="es">Madar El Akhebar</title>
+    <desc lang="es">Orbit news en arabe.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210174500 +0100" stop="20261210181500 +0100" channel="Medi1.TV">
+    <title lang="es">wlad bladi</title>
+    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210181500 +0100" stop="20261210183000 +0100" channel="Medi1.TV">
+    <title lang="es">Nohafid aal sihati</title>
+    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210183000 +0100" stop="20261210190000 +0100" channel="Medi1.TV">
+    <title lang="es">Mojtama altahadi</title>
+    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210190000 +0100" stop="20261210191500 +0100" channel="Medi1.TV">
+    <title lang="es">Ghorfat El Akhbar</title>
+    <desc lang="es">Salle de presse Une émission d'actualités qui met en lumière les principales actualités nationales et internationales.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210191500 +0100" stop="20261210193000 +0100" channel="Medi1.TV">
+    <title lang="es">Adabo almarid</title>
+    <desc lang="es">Adib Al-Murid.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210193000 +0100" stop="20261210200000 +0100" channel="Medi1.TV">
+    <title lang="es">Patch Work Ramadan</title>
+    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210200000 +0100" stop="20261210204500 +0100" channel="Medi1.TV">
+    <title lang="es">Ramadan maana</title>
+    <desc lang="es">Ramadan maana.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210204500 +0100" stop="20261210220000 +0100" channel="Medi1.TV">
+    <title lang="es">Chhiwa whkaya</title>
+    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210220000 +0100" stop="20261210224500 +0100" channel="Medi1.TV">
+    <title lang="es">Ramadan maana</title>
+    <desc lang="es">Ramadan maana.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210224500 +0100" stop="20261210230000 +0100" channel="Medi1.TV">
+    <title lang="es">Chhiwa whkaya</title>
+    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210230000 +0100" stop="20261210233000 +0100" channel="Medi1.TV">
+    <title lang="es">Nachrato atamina</title>
+    <desc lang="es">Nachrato atamina.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210233000 +0100" stop="20261210234500 +0100" channel="Medi1.TV">
+    <title lang="es">Masae El Akhebar</title>
+    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210234500 +0100" stop="20261211001500 +0100" channel="Medi1.TV">
+    <title lang="es">Nohafid aal sihati</title>
+    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211001500 +0100" stop="20261211003000 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211003000 +0100" stop="20261211010000 +0100" channel="Medi1.TV">
+    <title lang="es">Dayf El Tahrir</title>
+    <desc lang="es">Programme de l'éditeur invité.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211010000 +0100" stop="20261211020000 +0100" channel="Medi1.TV">
+    <title lang="es">Ma Warae El Hadat</title>
+    <desc lang="es">Au-delà de l'événement est un programme en direct qui tente de présenter des sujets de discussion liés à l'actualité, avec des invités spécialisés dans divers domaines.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211020000 +0100" stop="20261211080000 +0100" channel="Medi1.TV">
+    <title lang="es">Masae El Akhebar</title>
+    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211080000 +0100" stop="20261211083000 +0100" channel="Medi1.TV">
+    <title lang="es">Adabo almarid</title>
+    <desc lang="es">Adib Al-Murid.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211083000 +0100" stop="20261211090000 +0100" channel="Medi1.TV">
+    <title lang="es">Patch Work Ramadan</title>
+    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211090000 +0100" stop="20261211104500 +0100" channel="Medi1.TV">
+    <title lang="es">Sabah El Akhbar</title>
+    <desc lang="es">Nouvelles du matin en arabe.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211104500 +0100" stop="20261211110000 +0100" channel="Medi1.TV">
     <title lang="es">tariqo el maali</title>
     <desc lang="es">Un programme qui nous rappelle un ensemble de valeurs et comprend leur signification.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261211153000 +0100" stop="20261211161500 +0100" channel="Medi1.TV">
+  <programme start="20261211110000 +0100" stop="20261211114500 +0100" channel="Medi1.TV">
+    <title lang="es">Malaaib</title>
+    <desc lang="es">Bulletin du matin.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211114500 +0100" stop="20261211121500 +0100" channel="Medi1.TV">
+    <title lang="es">Adabo almarid</title>
+    <desc lang="es">Adib Al-Murid.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211121500 +0100" stop="20261211124500 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211124500 +0100" stop="20261211131500 +0100" channel="Medi1.TV">
+    <title lang="es">Chhiwa whkaya</title>
+    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211131500 +0100" stop="20261211133000 +0100" channel="Medi1.TV">
+    <title lang="es">wlad bladi</title>
+    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211133000 +0100" stop="20261211140000 +0100" channel="Medi1.TV">
+    <title lang="es">Dayf El Tahrir</title>
+    <desc lang="es">Programme de l'éditeur invité.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211140000 +0100" stop="20261211143000 +0100" channel="Medi1.TV">
+    <title lang="es">Madar El Akhebar</title>
+    <desc lang="es">Orbit news en arabe.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211143000 +0100" stop="20261211150000 +0100" channel="Medi1.TV">
+    <title lang="es">Mojtama altahadi</title>
+    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211150000 +0100" stop="20261211160000 +0100" channel="Medi1.TV">
+    <title lang="es">Mawdouaa El Yawm</title>
+    <desc lang="es">Un talk-show quotidien qui traite des questions les plus actuelles de la journée. Le programme accueille des officiels, des experts et des acteurs de divers domaines afin de permettre au spectateur de mieux comprendre les enjeux de la société et du monde qui l'entoure. Il cherche, par des discussions interactives, à simplifier les dossiers d'affaires publiques et autres questions internationales et à répond.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211160000 +0100" stop="20261211161500 +0100" channel="Medi1.TV">
     <title lang="es">Nachrato adahira</title>
     <desc lang="es">Nachrato adahira.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
   <programme start="20261211161500 +0100" stop="20261211163000 +0100" channel="Medi1.TV">
-    <title lang="es">Sport Time</title>
-    <desc lang="es">National and international sports news.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211163000 +0100" stop="20261211164500 +0100" channel="Medi1.TV">
-    <title lang="es">Madar El Akhebar</title>
-    <desc lang="es">Orbit news en arabe.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211164500 +0100" stop="20261211171500 +0100" channel="Medi1.TV">
-    <title lang="es">wlad bladi</title>
-    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211171500 +0100" stop="20261211173000 +0100" channel="Medi1.TV">
-    <title lang="es">Nohafid aal sihati</title>
-    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211173000 +0100" stop="20261211180000 +0100" channel="Medi1.TV">
-    <title lang="es">Mojtama altahadi</title>
-    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211180000 +0100" stop="20261211181500 +0100" channel="Medi1.TV">
-    <title lang="es">Ghorfat El Akhbar</title>
-    <desc lang="es">Salle de presse Une émission d'actualités qui met en lumière les principales actualités nationales et internationales.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211181500 +0100" stop="20261211183000 +0100" channel="Medi1.TV">
-    <title lang="es">Adabo almarid</title>
-    <desc lang="es">Adib Al-Murid.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211183000 +0100" stop="20261211190000 +0100" channel="Medi1.TV">
-    <title lang="es">Patch Work Ramadan</title>
-    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211190000 +0100" stop="20261211194500 +0100" channel="Medi1.TV">
-    <title lang="es">Ramadan maana</title>
-    <desc lang="es">Ramadan maana.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211194500 +0100" stop="20261211210000 +0100" channel="Medi1.TV">
-    <title lang="es">Chhiwa whkaya</title>
-    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211210000 +0100" stop="20261211214500 +0100" channel="Medi1.TV">
-    <title lang="es">Ramadan maana</title>
-    <desc lang="es">Ramadan maana.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211214500 +0100" stop="20261211220000 +0100" channel="Medi1.TV">
-    <title lang="es">Chhiwa whkaya</title>
-    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211220000 +0100" stop="20261211223000 +0100" channel="Medi1.TV">
-    <title lang="es">Nachrato atamina</title>
-    <desc lang="es">Nachrato atamina.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211223000 +0100" stop="20261211224500 +0100" channel="Medi1.TV">
-    <title lang="es">Masae El Akhebar</title>
-    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211224500 +0100" stop="20261211231500 +0100" channel="Medi1.TV">
-    <title lang="es">Nohafid aal sihati</title>
-    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211231500 +0100" stop="20261211233000 +0100" channel="Medi1.TV">
-    <title lang="es">Sport Time</title>
-    <desc lang="es">National and international sports news.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261211233000 +0100" stop="20261212000000 +0100" channel="Medi1.TV">
-    <title lang="es">Dayf El Tahrir</title>
-    <desc lang="es">Programme de l'éditeur invité.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212000000 +0100" stop="20261212010000 +0100" channel="Medi1.TV">
-    <title lang="es">Ma Warae El Hadat</title>
-    <desc lang="es">Au-delà de l'événement est un programme en direct qui tente de présenter des sujets de discussion liés à l'actualité, avec des invités spécialisés dans divers domaines.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212010000 +0100" stop="20261212070000 +0100" channel="Medi1.TV">
-    <title lang="es">Masae El Akhebar</title>
-    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212070000 +0100" stop="20261212073000 +0100" channel="Medi1.TV">
-    <title lang="es">Adabo almarid</title>
-    <desc lang="es">Adib Al-Murid.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212073000 +0100" stop="20261212080000 +0100" channel="Medi1.TV">
-    <title lang="es">Patch Work Ramadan</title>
-    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212080000 +0100" stop="20261212094500 +0100" channel="Medi1.TV">
-    <title lang="es">Sabah El Akhbar</title>
-    <desc lang="es">Nouvelles du matin en arabe.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212094500 +0100" stop="20261212100000 +0100" channel="Medi1.TV">
     <title lang="es">tariqo el maali</title>
     <desc lang="es">Un programme qui nous rappelle un ensemble de valeurs et comprend leur signification.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212100000 +0100" stop="20261212104500 +0100" channel="Medi1.TV">
-    <title lang="es">Malaaib</title>
-    <desc lang="es">Bulletin du matin.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212104500 +0100" stop="20261212111500 +0100" channel="Medi1.TV">
-    <title lang="es">Adabo almarid</title>
-    <desc lang="es">Adib Al-Murid.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212111500 +0100" stop="20261212114500 +0100" channel="Medi1.TV">
-    <title lang="es">Sport Time</title>
-    <desc lang="es">National and international sports news.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212114500 +0100" stop="20261212121500 +0100" channel="Medi1.TV">
-    <title lang="es">Chhiwa whkaya</title>
-    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212121500 +0100" stop="20261212123000 +0100" channel="Medi1.TV">
-    <title lang="es">wlad bladi</title>
-    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212123000 +0100" stop="20261212130000 +0100" channel="Medi1.TV">
-    <title lang="es">Dayf El Tahrir</title>
-    <desc lang="es">Programme de l'éditeur invité.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212130000 +0100" stop="20261212133000 +0100" channel="Medi1.TV">
-    <title lang="es">Madar El Akhebar</title>
-    <desc lang="es">Orbit news en arabe.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212133000 +0100" stop="20261212140000 +0100" channel="Medi1.TV">
-    <title lang="es">Mojtama altahadi</title>
-    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212140000 +0100" stop="20261212150000 +0100" channel="Medi1.TV">
-    <title lang="es">Mawdouaa El Yawm</title>
-    <desc lang="es">Un talk-show quotidien qui traite des questions les plus actuelles de la journée. Le programme accueille des officiels, des experts et des acteurs de divers domaines afin de permettre au spectateur de mieux comprendre les enjeux de la société et du monde qui l'entoure. Il cherche, par des discussions interactives, à simplifier les dossiers d'affaires publiques et autres questions internationales et à répond.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212150000 +0100" stop="20261212151500 +0100" channel="Medi1.TV">
+  <programme start="20261211163000 +0100" stop="20261211171500 +0100" channel="Medi1.TV">
     <title lang="es">Nachrato adahira</title>
     <desc lang="es">Nachrato adahira.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212151500 +0100" stop="20261212153000 +0100" channel="Medi1.TV">
+  <programme start="20261211171500 +0100" stop="20261211173000 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211173000 +0100" stop="20261211174500 +0100" channel="Medi1.TV">
+    <title lang="es">Madar El Akhebar</title>
+    <desc lang="es">Orbit news en arabe.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211174500 +0100" stop="20261211181500 +0100" channel="Medi1.TV">
+    <title lang="es">wlad bladi</title>
+    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211181500 +0100" stop="20261211183000 +0100" channel="Medi1.TV">
+    <title lang="es">Nohafid aal sihati</title>
+    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211183000 +0100" stop="20261211190000 +0100" channel="Medi1.TV">
+    <title lang="es">Mojtama altahadi</title>
+    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211190000 +0100" stop="20261211191500 +0100" channel="Medi1.TV">
+    <title lang="es">Ghorfat El Akhbar</title>
+    <desc lang="es">Salle de presse Une émission d'actualités qui met en lumière les principales actualités nationales et internationales.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211191500 +0100" stop="20261211193000 +0100" channel="Medi1.TV">
+    <title lang="es">Adabo almarid</title>
+    <desc lang="es">Adib Al-Murid.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211193000 +0100" stop="20261211200000 +0100" channel="Medi1.TV">
+    <title lang="es">Patch Work Ramadan</title>
+    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211200000 +0100" stop="20261211204500 +0100" channel="Medi1.TV">
+    <title lang="es">Ramadan maana</title>
+    <desc lang="es">Ramadan maana.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211204500 +0100" stop="20261211220000 +0100" channel="Medi1.TV">
+    <title lang="es">Chhiwa whkaya</title>
+    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211220000 +0100" stop="20261211224500 +0100" channel="Medi1.TV">
+    <title lang="es">Ramadan maana</title>
+    <desc lang="es">Ramadan maana.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211224500 +0100" stop="20261211230000 +0100" channel="Medi1.TV">
+    <title lang="es">Chhiwa whkaya</title>
+    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211230000 +0100" stop="20261211233000 +0100" channel="Medi1.TV">
+    <title lang="es">Nachrato atamina</title>
+    <desc lang="es">Nachrato atamina.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211233000 +0100" stop="20261211234500 +0100" channel="Medi1.TV">
+    <title lang="es">Masae El Akhebar</title>
+    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261211234500 +0100" stop="20261212001500 +0100" channel="Medi1.TV">
+    <title lang="es">Nohafid aal sihati</title>
+    <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212001500 +0100" stop="20261212003000 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212003000 +0100" stop="20261212010000 +0100" channel="Medi1.TV">
+    <title lang="es">Dayf El Tahrir</title>
+    <desc lang="es">Programme de l'éditeur invité.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212010000 +0100" stop="20261212020000 +0100" channel="Medi1.TV">
+    <title lang="es">Ma Warae El Hadat</title>
+    <desc lang="es">Au-delà de l'événement est un programme en direct qui tente de présenter des sujets de discussion liés à l'actualité, avec des invités spécialisés dans divers domaines.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212020000 +0100" stop="20261212080000 +0100" channel="Medi1.TV">
+    <title lang="es">Masae El Akhebar</title>
+    <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212080000 +0100" stop="20261212083000 +0100" channel="Medi1.TV">
+    <title lang="es">Adabo almarid</title>
+    <desc lang="es">Adib Al-Murid.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212083000 +0100" stop="20261212090000 +0100" channel="Medi1.TV">
+    <title lang="es">Patch Work Ramadan</title>
+    <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212090000 +0100" stop="20261212104500 +0100" channel="Medi1.TV">
+    <title lang="es">Sabah El Akhbar</title>
+    <desc lang="es">Nouvelles du matin en arabe.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212104500 +0100" stop="20261212110000 +0100" channel="Medi1.TV">
     <title lang="es">tariqo el maali</title>
     <desc lang="es">Un programme qui nous rappelle un ensemble de valeurs et comprend leur signification.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212153000 +0100" stop="20261212161500 +0100" channel="Medi1.TV">
+  <programme start="20261212110000 +0100" stop="20261212114500 +0100" channel="Medi1.TV">
+    <title lang="es">Malaaib</title>
+    <desc lang="es">Bulletin du matin.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212114500 +0100" stop="20261212121500 +0100" channel="Medi1.TV">
+    <title lang="es">Adabo almarid</title>
+    <desc lang="es">Adib Al-Murid.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212121500 +0100" stop="20261212124500 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212124500 +0100" stop="20261212131500 +0100" channel="Medi1.TV">
+    <title lang="es">Chhiwa whkaya</title>
+    <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212131500 +0100" stop="20261212133000 +0100" channel="Medi1.TV">
+    <title lang="es">wlad bladi</title>
+    <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212133000 +0100" stop="20261212140000 +0100" channel="Medi1.TV">
+    <title lang="es">Dayf El Tahrir</title>
+    <desc lang="es">Programme de l'éditeur invité.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212140000 +0100" stop="20261212143000 +0100" channel="Medi1.TV">
+    <title lang="es">Madar El Akhebar</title>
+    <desc lang="es">Orbit news en arabe.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212143000 +0100" stop="20261212150000 +0100" channel="Medi1.TV">
+    <title lang="es">Mojtama altahadi</title>
+    <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212150000 +0100" stop="20261212160000 +0100" channel="Medi1.TV">
+    <title lang="es">Mawdouaa El Yawm</title>
+    <desc lang="es">Un talk-show quotidien qui traite des questions les plus actuelles de la journée. Le programme accueille des officiels, des experts et des acteurs de divers domaines afin de permettre au spectateur de mieux comprendre les enjeux de la société et du monde qui l'entoure. Il cherche, par des discussions interactives, à simplifier les dossiers d'affaires publiques et autres questions internationales et à répond.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212160000 +0100" stop="20261212161500 +0100" channel="Medi1.TV">
     <title lang="es">Nachrato adahira</title>
     <desc lang="es">Nachrato adahira.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
   <programme start="20261212161500 +0100" stop="20261212163000 +0100" channel="Medi1.TV">
+    <title lang="es">tariqo el maali</title>
+    <desc lang="es">Un programme qui nous rappelle un ensemble de valeurs et comprend leur signification.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212163000 +0100" stop="20261212171500 +0100" channel="Medi1.TV">
+    <title lang="es">Nachrato adahira</title>
+    <desc lang="es">Nachrato adahira.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261212171500 +0100" stop="20261212173000 +0100" channel="Medi1.TV">
     <title lang="es">Sport Time</title>
     <desc lang="es">National and international sports news.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212163000 +0100" stop="20261212164500 +0100" channel="Medi1.TV">
+  <programme start="20261212173000 +0100" stop="20261212174500 +0100" channel="Medi1.TV">
     <title lang="es">Madar El Akhebar</title>
     <desc lang="es">Orbit news en arabe.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212164500 +0100" stop="20261212171500 +0100" channel="Medi1.TV">
+  <programme start="20261212174500 +0100" stop="20261212181500 +0100" channel="Medi1.TV">
     <title lang="es">wlad bladi</title>
     <desc lang="es">Wlad Bladi le rendez-vous qui fait connaître des parcours de vies, des métiers connus, respectés ou parfois peu glorieux. Dans "wlad bladi" Mountassir part en immersion pour saisir le cSur du quotidien de ses intervenants.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212171500 +0100" stop="20261212173000 +0100" channel="Medi1.TV">
+  <programme start="20261212181500 +0100" stop="20261212183000 +0100" channel="Medi1.TV">
     <title lang="es">Nohafid aal sihati</title>
     <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212173000 +0100" stop="20261212180000 +0100" channel="Medi1.TV">
+  <programme start="20261212183000 +0100" stop="20261212190000 +0100" channel="Medi1.TV">
     <title lang="es">Mojtama altahadi</title>
     <desc lang="es">Le programme Challenge Community nous expose aux défis que traverse notre société.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212180000 +0100" stop="20261212181500 +0100" channel="Medi1.TV">
+  <programme start="20261212190000 +0100" stop="20261212191500 +0100" channel="Medi1.TV">
     <title lang="es">Ghorfat El Akhbar</title>
     <desc lang="es">Salle de presse Une émission d'actualités qui met en lumière les principales actualités nationales et internationales.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212181500 +0100" stop="20261212183000 +0100" channel="Medi1.TV">
+  <programme start="20261212191500 +0100" stop="20261212193000 +0100" channel="Medi1.TV">
     <title lang="es">Adabo almarid</title>
     <desc lang="es">Adib Al-Murid.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212183000 +0100" stop="20261212190000 +0100" channel="Medi1.TV">
+  <programme start="20261212193000 +0100" stop="20261212200000 +0100" channel="Medi1.TV">
     <title lang="es">Patch Work Ramadan</title>
     <desc lang="es">Patchwork Ramadan est une émission qui présente l'actualité des artistes marocains, arabes et internationaux et propose des dialogues avec des personnalités du monde de l'art et de la création.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212190000 +0100" stop="20261212194500 +0100" channel="Medi1.TV">
+  <programme start="20261212200000 +0100" stop="20261212204500 +0100" channel="Medi1.TV">
     <title lang="es">Ramadan maana</title>
     <desc lang="es">Ramadan maana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212194500 +0100" stop="20261212210000 +0100" channel="Medi1.TV">
+  <programme start="20261212204500 +0100" stop="20261212220000 +0100" channel="Medi1.TV">
     <title lang="es">Chhiwa whkaya</title>
     <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212210000 +0100" stop="20261212214500 +0100" channel="Medi1.TV">
+  <programme start="20261212220000 +0100" stop="20261212224500 +0100" channel="Medi1.TV">
     <title lang="es">Ramadan maana</title>
     <desc lang="es">Ramadan maana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212214500 +0100" stop="20261212220000 +0100" channel="Medi1.TV">
+  <programme start="20261212224500 +0100" stop="20261212230000 +0100" channel="Medi1.TV">
     <title lang="es">Chhiwa whkaya</title>
     <desc lang="es">Programme 'Shahiwa wa Hikaya ', dans lequel traditions et histoire se réunissent pour célébrer la richesse de la cuisine marocaine.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212220000 +0100" stop="20261212223000 +0100" channel="Medi1.TV">
+  <programme start="20261212230000 +0100" stop="20261212233000 +0100" channel="Medi1.TV">
     <title lang="es">Nachrato atamina</title>
     <desc lang="es">Nachrato atamina.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212223000 +0100" stop="20261212224500 +0100" channel="Medi1.TV">
+  <programme start="20261212233000 +0100" stop="20261212234500 +0100" channel="Medi1.TV">
     <title lang="es">Masae El Akhebar</title>
     <desc lang="es">Voir les nouvelles les plus importantes du monde.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261212224500 +0100" stop="20261212231500 +0100" channel="Medi1.TV">
+  <programme start="20261212234500 +0100" stop="20261213001500 +0100" channel="Medi1.TV">
     <title lang="es">Nohafid aal sihati</title>
     <desc lang="es">Le programme Garde ma santé fournit un ensemble de conseils pour maintenir la santé.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212231500 +0100" stop="20261212233000 +0100" channel="Medi1.TV">
-    <title lang="es">Sport Time</title>
-    <desc lang="es">National and international sports news.</desc>
-    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
-  </programme>
-  <programme start="20261212233000 +0100" stop="20261213000000 +0100" channel="Medi1.TV">
-    <title lang="es">Dayf El Tahrir</title>
-    <desc lang="es">Programme de l'éditeur invité.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
   <programme start="20261213001500 +0100" stop="20261213003000 +0100" channel="Medi1.TV">
@@ -54524,407 +54514,417 @@ Juanjo Martín (colaborador externo).</desc>
     <desc lang="es">Programme de l'éditeur invité.</desc>
     <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
   </programme>
-  <programme start="20261210010000 +0100" stop="20261210023000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261213021500 +0100" stop="20261213023000 +0100" channel="Medi1.TV">
+    <title lang="es">Sport Time</title>
+    <desc lang="es">National and international sports news.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261213023000 +0100" stop="20261213030000 +0100" channel="Medi1.TV">
+    <title lang="es">Dayf El Tahrir</title>
+    <desc lang="es">Programme de l'éditeur invité.</desc>
+    <icon src="https://metadata.agiletv.es/_assets/fc/0f/fc0f15cb47441f5eaf8161fe67cab980a01eb35ad242c71968981eb02ebb1203.jpg" />
+  </programme>
+  <programme start="20261210020000 +0100" stop="20261210033000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El Curubito</title>
     <desc lang="es">Show deportivo en el que el fútbol se debate con garra y sin filtros.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210023000 +0100" stop="20261210030000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210033000 +0100" stop="20261210040000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo madrugada</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210030000 +0100" stop="20261210060000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210040000 +0100" stop="20261210070000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Reposiciones</title>
     <desc lang="es">Reposiciones de la programación diaria de TeleVigo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210060000 +0100" stop="20261210090000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210070000 +0100" stop="20261210100000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo madrugada</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210090000 +0100" stop="20261210093000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210100000 +0100" stop="20261210103000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Programación cadena SER</title>
     <desc lang="es">Repasamos las entrevistas más destacadas de nuestros compañeros de la Cadena SER.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210093000 +0100" stop="20261210103000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210103000 +0100" stop="20261210113000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Aquí hay cantera</title>
     <desc lang="es">Analizaremos los partidos de los más pequeños, descubriremos futuras promesas del fútbol de nuestra comarca y hablaremos sobre los valores y la cultura de este deporte.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210103000 +0100" stop="20261210110000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210113000 +0100" stop="20261210120000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Entre líneas</title>
     <desc lang="es">Entrevistamos a las personas más importantes de Vigo para conocer mejor la realidad de nuestra ciudad.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210110000 +0100" stop="20261210113000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210120000 +0100" stop="20261210123000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Hoy por hoy Vigo</title>
     <desc lang="es">Entrevista a las personas más importantes de la actualidad viguesa para Cadena SER - RadioVigo y TeleVigo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210113000 +0100" stop="20261210120000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210123000 +0100" stop="20261210130000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Ponte las pilas</title>
     <desc lang="es">Ponte las pilas con nuestros coaches deportivos del Olimpico de león, que diariamente pondrán a tu disposición una amplia variedad de ejercicios que podrás realizar desde el salón de tu casa.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210120000 +0100" stop="20261210121000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210130000 +0100" stop="20261210131000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210121000 +0100" stop="20261210123000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210131000 +0100" stop="20261210133000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cocina familiar</title>
     <desc lang="es">Este espacio enseña a preparar los platos de la abuela: los guisos, las verduras de la huerta, los postres deliciosos acompañados de trucos, sugerencias a través de recetas, sencillas y fáciles.</desc>
     <icon src="https://metadata.agiletv.es/_assets/04/b1/04b194631f8a5b0b40e03ffb9880e9ed4e7db9f6b44cbe33c77713c7e1d31951.jpg" />
   </programme>
-  <programme start="20261210123000 +0100" stop="20261210130000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210133000 +0100" stop="20261210140000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210130000 +0100" stop="20261210133000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210140000 +0100" stop="20261210143000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El acomodador</title>
     <desc lang="es">Todos los estrenos cinematográficos de la semana, con la información que te interesa, para que no te pierdas nada sobre las películas que llegan a la cartelera.</desc>
     <icon src="https://metadata.agiletv.es/_assets/7a/53/7a5383ed70fe92b862f676952f69247652b50e294e061c0734415cf6c33d21e2.jpg" />
   </programme>
-  <programme start="20261210133000 +0100" stop="20261210141000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210143000 +0100" stop="20261210151000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Hoy por hoy Vigo</title>
     <desc lang="es">Entrevista a las personas más importantes de la actualidad viguesa para Cadena SER - RadioVigo y TeleVigo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210141000 +0100" stop="20261210143000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210151000 +0100" stop="20261210153000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo mediodía</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210143000 +0100" stop="20261210150000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210153000 +0100" stop="20261210160000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210150000 +0100" stop="20261210160000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210160000 +0100" stop="20261210170000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Repara y recicla</title>
     <desc lang="es">Repara, transforma y crea. Descubre trucos, herramientas y técnicas para dar una segunda vida a objetos, muebles y rincones del hogar.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210160000 +0100" stop="20261210161000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210170000 +0100" stop="20261210171000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210161000 +0100" stop="20261210180000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210171000 +0100" stop="20261210190000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El prisionero de Zenda</title>
     <desc lang="es">Tras el secuestro del rey en la víspera de su coronación, un turista que guarda un gran parecido con el monarca deberá ocupar el trono para que los hombres de confianza del rey puedan ganar tiempo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/60/ad/60adc9ae4a037b82d01adbee2451cf318421b0b237de4d56cd7adadf500ad605.jpg" />
   </programme>
-  <programme start="20261210180000 +0100" stop="20261210181000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210190000 +0100" stop="20261210191000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210181000 +0100" stop="20261210190000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210191000 +0100" stop="20261210200000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Show Business News</title>
     <desc lang="es">Con un enfoque fresco y dinámico, Show Business News combina actualidad, nostalgia y discusión para ofrecer una visión completa y entretenida del mundo del espectáculo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210190000 +0100" stop="20261210193000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210200000 +0100" stop="20261210203000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Área de juego</title>
     <desc lang="es">Toda la actualidad deportiva de Vigo con Jacobo Buceta y sus colaboradores.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210193000 +0100" stop="20261210200000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210203000 +0100" stop="20261210210000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210200000 +0100" stop="20261210201000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210210000 +0100" stop="20261210211000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210201000 +0100" stop="20261210213000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210211000 +0100" stop="20261210223000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Vigo a debate</title>
     <desc lang="es">Los temas de actualidad a debate.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210213000 +0100" stop="20261210220000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210223000 +0100" stop="20261210230000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo noche</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210220000 +0100" stop="20261210230000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261210230000 +0100" stop="20261211000000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Vigo de cerca</title>
     <desc lang="es">El alcalde de Vigo, Abel Caballero, se acerca a la ciudadanía contestando a todas las preguntas de los vigueses.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261210230000 +0100" stop="20261211000000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211000000 +0100" stop="20261211010000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cambio de Rasante</title>
     <desc lang="es">Cambio de Rasante es el programa del motor hecho para ti, que estás interesado en los últimos lanzamientos de las principales marcas y en toda la actualidad del mundo del motor.</desc>
     <icon src="https://metadata.agiletv.es/_assets/45/bf/45bf14aa83770666b2063a73e7d04aa1c950cb2c51c2bf741f9bd86f2147ee5a.jpg" />
   </programme>
-  <programme start="20261211000000 +0100" stop="20261211003000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211010000 +0100" stop="20261211013000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo medianoche</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211003000 +0100" stop="20261211010000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211013000 +0100" stop="20261211020000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El tarot de Rosi Vilas</title>
     <desc lang="es">Rosi Vilas responde en directo a las consultas de los televidentes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/f2/56/f2561a11b72fb9c5e018a3211126afd3b404fa77a6cdd0b7141fe4e495f57166.jpg" />
   </programme>
-  <programme start="20261211010000 +0100" stop="20261211023000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211020000 +0100" stop="20261211033000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El Curubito</title>
     <desc lang="es">Show deportivo en el que el fútbol se debate con garra y sin filtros.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211023000 +0100" stop="20261211030000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211033000 +0100" stop="20261211040000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo madrugada</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211030000 +0100" stop="20261211060000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211040000 +0100" stop="20261211070000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Reposiciones</title>
     <desc lang="es">Reposiciones de la programación diaria de TeleVigo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211060000 +0100" stop="20261211090000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211070000 +0100" stop="20261211100000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo madrugada</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211090000 +0100" stop="20261211093000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211100000 +0100" stop="20261211103000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Terreta gourmet</title>
     <desc lang="es">Visita las mejores localizaciones gastronómicas de la Comunidad Valenciana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211093000 +0100" stop="20261211103000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211103000 +0100" stop="20261211113000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Se buscan locos por la cordura</title>
     <desc lang="es">Entrevistamos a personajes de toda índole del mundo del arte, escritores, pintores, músicos, ilusionistas o empresarios. Buscamos la parte más cuerda de los temas que abordamos, de ahí el nombre del espacio.</desc>
     <icon src="https://metadata.agiletv.es/_assets/4b/ca/4bca605b9570ceb06efcfaf9fb1ef4cef0ec61a94ae79139b1977b65a463df41.jpg" />
   </programme>
-  <programme start="20261211103000 +0100" stop="20261211113000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211113000 +0100" stop="20261211123000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Vigo a debate</title>
     <desc lang="es">Los temas de actualidad a debate.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211113000 +0100" stop="20261211120000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211123000 +0100" stop="20261211130000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Ponte las pilas</title>
     <desc lang="es">Ponte las pilas con nuestros coaches deportivos del Olimpico de león, que diariamente pondrán a tu disposición una amplia variedad de ejercicios que podrás realizar desde el salón de tu casa.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211120000 +0100" stop="20261211121000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211130000 +0100" stop="20261211131000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211121000 +0100" stop="20261211123000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211131000 +0100" stop="20261211133000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cocina familiar</title>
     <desc lang="es">Este espacio enseña a preparar los platos de la abuela: los guisos, las verduras de la huerta, los postres deliciosos acompañados de trucos, sugerencias a través de recetas, sencillas y fáciles.</desc>
     <icon src="https://metadata.agiletv.es/_assets/04/b1/04b194631f8a5b0b40e03ffb9880e9ed4e7db9f6b44cbe33c77713c7e1d31951.jpg" />
   </programme>
-  <programme start="20261211123000 +0100" stop="20261211130000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211133000 +0100" stop="20261211140000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211130000 +0100" stop="20261211141000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211140000 +0100" stop="20261211151000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Vigo de cerca</title>
     <desc lang="es">El alcalde de Vigo, Abel Caballero, se acerca a la ciudadanía contestando a todas las preguntas de los vigueses.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211141000 +0100" stop="20261211143000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211151000 +0100" stop="20261211153000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo mediodía</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211143000 +0100" stop="20261211150000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211153000 +0100" stop="20261211160000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211150000 +0100" stop="20261211160000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211160000 +0100" stop="20261211170000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cambio de Rasante</title>
     <desc lang="es">Cambio de Rasante es el programa del motor hecho para ti, que estás interesado en los últimos lanzamientos de las principales marcas y en toda la actualidad del mundo del motor.</desc>
     <icon src="https://metadata.agiletv.es/_assets/45/bf/45bf14aa83770666b2063a73e7d04aa1c950cb2c51c2bf741f9bd86f2147ee5a.jpg" />
   </programme>
-  <programme start="20261211160000 +0100" stop="20261211161000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211170000 +0100" stop="20261211171000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211161000 +0100" stop="20261211171000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211171000 +0100" stop="20261211181000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Serie: "un hombre en casa"</title>
     <desc lang="es">Chrissy y Jo viven en un apartamento del distrito londinense de Earls Court. Al día siguiente de la fiesta de despedida de la chica que compartía el piso con ellas, no tienen más remedio que empezar a buscar una nueva compañera para poder pagar el alquiler. Pero, de repente, descubren a Robin Tripp, un invitado desconocido que se ha quedado dormido en el baño. Una vez recuperadas del susto y al corriente de sus habilidades culinarias, las chicas.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211171000 +0100" stop="20261211180000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211181000 +0100" stop="20261211190000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Serie: "los roper"</title>
     <desc lang="es">Serie de TV (1976-1979). 5 temporadas. 38 episodios. George y Mildred Roper se acaban de mudar a un barrio de clase media. Con el cambio Mildred pretende subir en la escala social, aunque lo único que consigue es ser una snob; mientras tanto, George sólo sueña con ver la televisión y beber cerveza.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211180000 +0100" stop="20261211181000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211190000 +0100" stop="20261211191000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211181000 +0100" stop="20261211193000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211191000 +0100" stop="20261211203000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Show Business News</title>
     <desc lang="es">Con un enfoque fresco y dinámico, Show Business News combina actualidad, nostalgia y discusión para ofrecer una visión completa y entretenida del mundo del espectáculo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211193000 +0100" stop="20261211200000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211203000 +0100" stop="20261211210000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211200000 +0100" stop="20261211201000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211210000 +0100" stop="20261211211000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Boletín informativo</title>
     <desc lang="es">Resumen con toda la información de Vigo y su área metropolitana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211201000 +0100" stop="20261211203000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211211000 +0100" stop="20261211213000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Academia play</title>
     <desc lang="es">Programa realizado con la técnica de animación 'vídeo scribing' donde se tratan grandes temas históricos o pequeños trucos educativos.</desc>
     <icon src="https://metadata.agiletv.es/_assets/82/ba/82ba457697726c5d66b1854ef5445d3d722affd445c5581afbd6e31b869652f3.jpg" />
   </programme>
-  <programme start="20261211203000 +0100" stop="20261211210000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211213000 +0100" stop="20261211220000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cousas de Comer</title>
     <desc lang="es">Programa semanal dedicado al mundo de la gastronomía y a Galicia, aunque a veces también nos escapamos a Portugal.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211210000 +0100" stop="20261211213000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211220000 +0100" stop="20261211223000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Entre líneas</title>
     <desc lang="es">Entrevistamos a las personas más importantes de Vigo para conocer mejor la realidad de nuestra ciudad.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211213000 +0100" stop="20261211220000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211223000 +0100" stop="20261211230000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo noche</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261211220000 +0100" stop="20261212000000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261211230000 +0100" stop="20261212010000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El extravagante doctor Dolittle</title>
     <desc lang="es">El Doctor Dolittle es un veterinario conocido por su habilidad para hablar con los animales. Un día, parte desde Inglaterra en busca de la gran serpiente rosa de agua. Durante su viaje vivirá un sinfín de aventuras.</desc>
     <icon src="https://metadata.agiletv.es/_assets/d3/ff/d3ff213544407464457470433e18adab66f12fea76c861015aa9a134ed5bfb08.jpg" />
   </programme>
-  <programme start="20261212000000 +0100" stop="20261212003000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212010000 +0100" stop="20261212013000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Informativo madrugada</title>
     <desc lang="es">Toda la información de Vigo y su área metropolitana al detalle.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212003000 +0100" stop="20261212010000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212013000 +0100" stop="20261212020000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El tarot de Rosi Vilas</title>
     <desc lang="es">Rosi Vilas responde en directo a las consultas de los televidentes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/f2/56/f2561a11b72fb9c5e018a3211126afd3b404fa77a6cdd0b7141fe4e495f57166.jpg" />
   </programme>
-  <programme start="20261212010000 +0100" stop="20261212023000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212020000 +0100" stop="20261212033000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El Curubito</title>
     <desc lang="es">Show deportivo en el que el fútbol se debate con garra y sin filtros.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212023000 +0100" stop="20261212060000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212033000 +0100" stop="20261212070000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Reposiciones</title>
     <desc lang="es">Reposiciones de la programación diaria de TeleVigo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212060000 +0100" stop="20261212090000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212070000 +0100" stop="20261212100000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cinco días</title>
     <desc lang="es">Repaso de las noticias más destacadas de la semana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212090000 +0100" stop="20261212100000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212100000 +0100" stop="20261212110000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cambio de Rasante</title>
     <desc lang="es">Cambio de Rasante es el programa del motor hecho para ti, que estás interesado en los últimos lanzamientos de las principales marcas y en toda la actualidad del mundo del motor.</desc>
     <icon src="https://metadata.agiletv.es/_assets/45/bf/45bf14aa83770666b2063a73e7d04aa1c950cb2c51c2bf741f9bd86f2147ee5a.jpg" />
   </programme>
-  <programme start="20261212100000 +0100" stop="20261212103000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212110000 +0100" stop="20261212113000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212103000 +0100" stop="20261212110000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212113000 +0100" stop="20261212120000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Hoy por hoy Vigo</title>
     <desc lang="es">Entrevista a las personas más importantes de la actualidad viguesa para Cadena SER - RadioVigo y TeleVigo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212110000 +0100" stop="20261212113000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212120000 +0100" stop="20261212123000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Entre líneas</title>
     <desc lang="es">Entrevistamos a las personas más importantes de Vigo para conocer mejor la realidad de nuestra ciudad.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212113000 +0100" stop="20261212120000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212123000 +0100" stop="20261212130000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Ponte las pilas</title>
     <desc lang="es">Ponte las pilas con nuestros coaches deportivos del Olimpico de león, que diariamente pondrán a tu disposición una amplia variedad de ejercicios que podrás realizar desde el salón de tu casa.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212120000 +0100" stop="20261212123000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212130000 +0100" stop="20261212133000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cocina familiar</title>
     <desc lang="es">Este espacio enseña a preparar los platos de la abuela: los guisos, las verduras de la huerta, los postres deliciosos acompañados de trucos, sugerencias a través de recetas, sencillas y fáciles.</desc>
     <icon src="https://metadata.agiletv.es/_assets/04/b1/04b194631f8a5b0b40e03ffb9880e9ed4e7db9f6b44cbe33c77713c7e1d31951.jpg" />
   </programme>
-  <programme start="20261212123000 +0100" stop="20261212130000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212133000 +0100" stop="20261212140000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Terreta gourmet</title>
     <desc lang="es">Visita las mejores localizaciones gastronómicas de la Comunidad Valenciana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212130000 +0100" stop="20261212133000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212140000 +0100" stop="20261212143000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cousas de Comer</title>
     <desc lang="es">Programa semanal dedicado al mundo de la gastronomía y a Galicia, aunque a veces también nos escapamos a Portugal.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212133000 +0100" stop="20261212140000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212143000 +0100" stop="20261212150000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Plató abierto</title>
     <desc lang="es">Magazine local donde te contamos lo que te interesa. Cultura, sociedad y la actualidad más cercana, de Vigo y área metropolitana a través de entrevistas y reportajes.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212140000 +0100" stop="20261212150000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212150000 +0100" stop="20261212160000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Cinco días</title>
     <desc lang="es">Repaso de las noticias más destacadas de la semana.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212150000 +0100" stop="20261212160000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212160000 +0100" stop="20261212170000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Vigo a debate</title>
     <desc lang="es">Los temas de actualidad a debate.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212160000 +0100" stop="20261212170000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212170000 +0100" stop="20261212180000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Vigo de cerca</title>
     <desc lang="es">El alcalde de Vigo, Abel Caballero, se acerca a la ciudadanía contestando a todas las preguntas de los vigueses.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212170000 +0100" stop="20261212180000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212180000 +0100" stop="20261212190000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Se buscan locos por la cordura</title>
     <desc lang="es">Entrevistamos a personajes de toda índole del mundo del arte, escritores, pintores, músicos, ilusionistas o empresarios. Buscamos la parte más cuerda de los temas que abordamos, de ahí el nombre del espacio.</desc>
     <icon src="https://metadata.agiletv.es/_assets/4b/ca/4bca605b9570ceb06efcfaf9fb1ef4cef0ec61a94ae79139b1977b65a463df41.jpg" />
   </programme>
-  <programme start="20261212180000 +0100" stop="20261212183000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212190000 +0100" stop="20261212193000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El fogón de los castúos</title>
     <desc lang="es">Lolo, que acaba de cumplir los 50 años, se encuentra en un momento complejo de su existencia. de personalidad emprendedora, aspira a darle un giro de 180º a su vida y está planeando convertirse en ?influencer? gastronómico. pero hay un problema; lolo no sabe cocinar. su proyecto es crear un canal en redes sociales dedicado a la gastronomía extremeña. para llevar a cabo la empresa, lolo intenta engatusar a su hermano mayor paco, un pinche de cocin.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212183000 +0100" stop="20261212200000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212193000 +0100" stop="20261212210000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Show Business News</title>
     <desc lang="es">Con un enfoque fresco y dinámico, Show Business News combina actualidad, nostalgia y discusión para ofrecer una visión completa y entretenida del mundo del espectáculo.</desc>
     <icon src="https://metadata.agiletv.es/_assets/64/60/64602b4038565ed065910c70ef9d3391bf6d1871107ad9a1f86efc5f5746b591.png" />
   </programme>
-  <programme start="20261212200000 +0100" stop="20261212201000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212210000 +0100" stop="20261212211000 +0100" channel="TELEVIGO.TV">
     <title lang="es">El acomodador</title>
     <desc lang="es">Todos los estrenos cinematográficos de la semana, con la información que te interesa, para que no te pierdas nada sobre las películas que llegan a la cartelera.</desc>
     <icon src="https://metadata.agiletv.es/_assets/7a/53/7a5383ed70fe92b862f676952f69247652b50e294e061c0734415cf6c33d21e2.jpg" />
   </programme>
-  <programme start="20261212201000 +0100" stop="20261212220000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212211000 +0100" stop="20261212230000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Obsesión</title>
     <desc lang="es">Bob Merrick, un joven imprudente y engreído, es indirectamente responsable de la muerte de un médico. Su viuda Helen se niega a perdonar a Bob.</desc>
     <icon src="https://metadata.agiletv.es/_assets/d3/8e/d38e8e87f768720b03336f65c0aa21b285838d16c3382b915726488fc926e573.jpg" />
   </programme>
-  <programme start="20261212220000 +0100" stop="20261212234500 +0100" channel="TELEVIGO.TV">
+  <programme start="20261212230000 +0100" stop="20261213004500 +0100" channel="TELEVIGO.TV">
     <title lang="es">En algún lugar del tiempo</title>
     <desc lang="es">Richard Collier, el autor de una obra teatral, recibe un regalo de una anciana después de la actuación. Pasados unos años, Richard cree reconocer en el retrato de una antigua actriz a la enigmática dama.</desc>
     <icon src="https://metadata.agiletv.es/_assets/02/35/023565b461bf76210e84c4abb5f3aa7616e225412cca6daecfe003f210958a29.jpg" />
   </programme>
-  <programme start="20261212234500 +0100" stop="20261213022000 +0100" channel="TELEVIGO.TV">
+  <programme start="20261213004500 +0100" stop="20261213032000 +0100" channel="TELEVIGO.TV">
     <title lang="es">Chitty Chitty Bang Bang</title>
     <desc lang="es">Caractacus Potts es un inventor chiflado, con mucha imaginación y buena mano con los niños. Así que decide irse de día de playa con dos hijos y una amiga, para probar un coche al que le ha incorporado ciertos inventos...</desc>
     <icon src="https://metadata.agiletv.es/_assets/0a/d5/0ad5b01e570151523a70f228a43edd17961e81cf8935f0b63534e719b2b8ca2e.jpg" />
@@ -63539,11 +63539,6 @@ Juanjo Martín (colaborador externo).</desc>
     <desc lang="es">Comentarios y vídeos con las películas de la semana. La cartelera de cine analizada para que el espectador elija a su gusto. Los mejores estrenos, novedades, entrevistas de la semana... Todo ello presentado por Ivan Reigadas.</desc>
     <icon src="https://i.ibb.co/d4R5YSSN/ALMERIA-24-TV.jpg" />
   </programme>
-  <programme start="20261210143509 +0100" stop="20261210145018 +0100" channel="TUYA.TV">
-    <title lang="es">#SINCORTES</title>
-    <desc lang="es">#CHICLANA: Inauguración del busto de Agustín Rivera en el atrio del Ayuntamiento.</desc>
-    <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
-  </programme>
   <programme start="20261210145018 +0100" stop="20261210151448 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
     <desc lang="es">#CHICLANA: Presentan la temporada de invierno del Teatro Moderno</desc>
@@ -63834,12 +63829,12 @@ Juanjo Martín (colaborador externo).</desc>
     <desc lang="es">#BARBATE: El PP de Barbate hace balance de las últimas elecciones.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
   </programme>
-  <programme start="20261211174730 +0100" stop="20261211175243 +0100" channel="TUYA.TV">
+  <programme start="20261211174730 +0100" stop="20261211175244 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
     <desc lang="es">#CHICLANA: El gobierno municipal lamenta el maltrato que la localidad recibe por parte de la Junta de Andalucía y reclama actuacioens como la Ronda Oeste.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
   </programme>
-  <programme start="20261211175243 +0100" stop="20261211180556 +0100" channel="TUYA.TV">
+  <programme start="20261211175244 +0100" stop="20261211180556 +0100" channel="TUYA.TV">
     <title lang="es">#SINCORTES</title>
     <desc lang="es">#CHICLANA: El gobierno local habla de la nueva central de emergencias.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/sincortes.jpg?v=1784716111" />
@@ -63919,308 +63914,151 @@ Juanjo Martín (colaborador externo).</desc>
     <desc lang="es">Hoy, un espectáculo que une Navidad, pintura y música; la campaña de la asociación de comercios de Conil; los regalos de estas fiestas, y todo el programa navideño de Conil.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/masdecerca.jpg?v=1792081316" />
   </programme>
-  <programme start="20261212014150 +0100" stop="20261212014736 +0100" channel="TUYA.TV">
+  <programme start="20261212014150 +0100" stop="20261212014834 +0100" channel="TUYA.TV">
     <title lang="es">LAS AVENTURAS DE SUPERMAR</title>
     <desc lang="es">SERIE ANIMADA DE LA OPP72. Ep. 05. Supermar es un héroe defensor de la mar y la pesca artesanal que ayuda a los más pequeños a conocer mejor el sector pesquero.</desc>
     <icon src="https://tuyatv.com/assets/posters/epg/supermar.jpg?v=1792084792" />
   </programme>
-  <programme start="20261210000000 +0100" stop="20261210010000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
+  <programme start="20261210000000 +0100" stop="20261210010000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261210010000 +0100" stop="20261210020000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El guion de Paso a Paso</title>
-    <desc lang="es">Tertulia cofrade semanal con Selu Montes, que da cuenta de las noticias y agenda cofrade de Úbeda, más allá de Paso a paso.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-guion-de-paso-a-paso-bc4025.png" />
+  <programme start="20261210010000 +0100" stop="20261210020000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">REC10</title>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
   </programme>
-  <programme start="20261210020000 +0100" stop="20261210030000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El afilaor</title>
-    <desc lang="es">Entrevistas con una mirada crítica, mordaz e incluso cómica, pero sin perder nuestro compromiso con la veracidad de lo que acontece en nuestra provincia. Con José Ángel Mañas.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-afilaor-9c6a2e.png" />
-  </programme>
-  <programme start="20261210030000 +0100" stop="20261210090000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261210020000 +0100" stop="20261210090000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Música Diez</title>
     <desc lang="es">Espacio con videoclips musicales de artistas y bandas jiennenses.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/musica-diez-db23d8.png" />
   </programme>
-  <programme start="20261210090000 +0100" stop="20261210094500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
+  <programme start="20261210090000 +0100" stop="20261210094000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261210094500 +0100" stop="20261210100000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El reportaje del día</title>
-    <desc lang="es">El reportaje del día en Diez TV.</desc>
-    <icon src="https://epg.dieztv.es/uploads/img_6a1d6ade675334.05121665.png" />
+  <programme start="20261210094000 +0100" stop="20261210140000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
   </programme>
-  <programme start="20261210100000 +0100" stop="20261210110000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El guion de Paso a Paso</title>
-    <desc lang="es">Tertulia cofrade semanal con Selu Montes, que da cuenta de las noticias y agenda cofrade de Úbeda, más allá de Paso a paso.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-guion-de-paso-a-paso-bc4025.png" />
+  <programme start="20261210140000 +0100" stop="20261210150000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261210110000 +0100" stop="20261210120000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El afilaor</title>
-    <desc lang="es">Entrevistas con una mirada crítica, mordaz e incluso cómica, pero sin perder nuestro compromiso con la veracidad de lo que acontece en nuestra provincia. Con José Ángel Mañas.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-afilaor-9c6a2e.png" />
+  <programme start="20261210150000 +0100" stop="20261210210000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
   </programme>
-  <programme start="20261210120000 +0100" stop="20261210130000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El Pasacalles</title>
-    <desc lang="es">La veterana tertulia radiofónica de Radio Úbeda-Cadena SER, presentada por Manuel Expósito, ahora en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-pasacalles-400c25.jpg" />
+  <programme start="20261210210000 +0100" stop="20261210220000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261210130000 +0100" stop="20261210133000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Finanzas para todos</title>
-    <desc lang="es">Programa sobre economía, presentado por Sebastián Munuera.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/finanzas-para-todos-669b77.png" />
+  <programme start="20261210220000 +0100" stop="20261211000000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">REC10</title>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
   </programme>
-  <programme start="20261210133000 +0100" stop="20261210140000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">De bar en peor</title>
-    <desc lang="es">Este espacio de entrevistas, grabado en el pub Pipas, está creado para constatar el talento cultural de jiennenses irrepetibles y para gritar que la cultura en esta tierra no va de 'Bar en peor'.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/de-bar-en-peor-f3fb80.png" />
+  <programme start="20261211000000 +0100" stop="20261211010000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261210140000 +0100" stop="20261210150000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
+  <programme start="20261211010000 +0100" stop="20261211020000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">REC10</title>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
   </programme>
-  <programme start="20261210150000 +0100" stop="20261210151500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El reportaje del día</title>
-    <desc lang="es">El reportaje del día en Diez TV.</desc>
-    <icon src="https://epg.dieztv.es/uploads/img_6a1d6ade675334.05121665.png" />
-  </programme>
-  <programme start="20261210151500 +0100" stop="20261210161500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El guion de Paso a Paso</title>
-    <desc lang="es">Tertulia cofrade semanal con Selu Montes, que da cuenta de las noticias y agenda cofrade de Úbeda, más allá de Paso a paso.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-guion-de-paso-a-paso-bc4025.png" />
-  </programme>
-  <programme start="20261210161500 +0100" stop="20261210171500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El afilaor</title>
-    <desc lang="es">Entrevistas con una mirada crítica, mordaz e incluso cómica, pero sin perder nuestro compromiso con la veracidad de lo que acontece en nuestra provincia. Con José Ángel Mañas.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-afilaor-9c6a2e.png" />
-  </programme>
-  <programme start="20261210171500 +0100" stop="20261210190000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
-  </programme>
-  <programme start="20261210190000 +0100" stop="20261210200000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El guion de Paso a Paso</title>
-    <desc lang="es">Tertulia cofrade semanal con Selu Montes, que da cuenta de las noticias y agenda cofrade de Úbeda, más allá de Paso a paso.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-guion-de-paso-a-paso-bc4025.png" />
-  </programme>
-  <programme start="20261210200000 +0100" stop="20261210210000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El afilaor</title>
-    <desc lang="es">Entrevistas con una mirada crítica, mordaz e incluso cómica, pero sin perder nuestro compromiso con la veracidad de lo que acontece en nuestra provincia. Con José Ángel Mañas.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-afilaor-9c6a2e.png" />
-  </programme>
-  <programme start="20261210210000 +0100" stop="20261210220000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
-  </programme>
-  <programme start="20261210220000 +0100" stop="20261210220500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">¡Cucha la Misi!</title>
-    <desc lang="es">La monologuista y actriz Lidia Peña se mete en la piel de la Misi, una madre de Torreperogil (Jaén) con un humor inconfundible. A través de escenas cotidianas cargadas de gracia y naturalidad en las que cualquiera vería reflejada a su propia madre, la Misi comparte sus vivencias del día a día, muchas veces acompañada de sus vecinas entre confidencias y cotilleos. Una dosis de humor jiennense en Diez TV.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/cucha-la-misi-548167.jpg" />
-  </programme>
-  <programme start="20261210220500 +0100" stop="20261210223000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Jaén Selección 2026</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/jaen-seleccion-2026-7d29ca.png" />
-  </programme>
-  <programme start="20261210223000 +0100" stop="20261210231500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Plaza abierta</title>
-    <desc lang="es">Plaza abierta.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/plaza-abierta-a64a59.jpg" />
-  </programme>
-  <programme start="20261210231500 +0100" stop="20261211000000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Baeza Ahora</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/baeza-ahora-067aaf.png" />
-  </programme>
-  <programme start="20261211000000 +0100" stop="20261211010000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
-  </programme>
-  <programme start="20261211010000 +0100" stop="20261211011500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El reportaje del día</title>
-    <desc lang="es">El reportaje del día en Diez TV.</desc>
-    <icon src="https://epg.dieztv.es/uploads/img_6a1d6ade675334.05121665.png" />
-  </programme>
-  <programme start="20261211011500 +0100" stop="20261211021500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Plaza abierta</title>
-    <desc lang="es">Plaza abierta.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/plaza-abierta-a64a59.jpg" />
-  </programme>
-  <programme start="20261211021500 +0100" stop="20261211030000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Baeza Ahora</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/baeza-ahora-067aaf.png" />
-  </programme>
-  <programme start="20261211030000 +0100" stop="20261211090000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261211020000 +0100" stop="20261211090000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Música Diez</title>
     <desc lang="es">Espacio con videoclips musicales de artistas y bandas jiennenses.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/musica-diez-db23d8.png" />
   </programme>
-  <programme start="20261211090000 +0100" stop="20261211094500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
+  <programme start="20261211090000 +0100" stop="20261211094000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261211094500 +0100" stop="20261211100000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El reportaje del día</title>
-    <desc lang="es">El reportaje del día en Diez TV.</desc>
-    <icon src="https://epg.dieztv.es/uploads/img_6a1d6ade675334.05121665.png" />
+  <programme start="20261211094000 +0100" stop="20261211140000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
   </programme>
-  <programme start="20261211100000 +0100" stop="20261211140000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">REC10</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
+  <programme start="20261211140000 +0100" stop="20261211150000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261211140000 +0100" stop="20261211150000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
+  <programme start="20261211150000 +0100" stop="20261211210000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
   </programme>
-  <programme start="20261211150000 +0100" stop="20261211200000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">REC10</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
+  <programme start="20261211210000 +0100" stop="20261211220000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261211200000 +0100" stop="20261211210000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Baeza Ahora</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/baeza-ahora-067aaf.png" />
-  </programme>
-  <programme start="20261211210000 +0100" stop="20261211220000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
-  </programme>
-  <programme start="20261211220000 +0100" stop="20261211222000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261211220000 +0100" stop="20261211223000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Al detalle</title>
     <desc lang="es">'Al detalle' es el espacio semanal presentado por Alfonso Fernández, que pretende acercarse a las historias que cada semana marcan la crónica informativa de la provincia de Jaén.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/al-detalle-a6acc2.png" />
   </programme>
-  <programme start="20261211222000 +0100" stop="20261211231000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Jaén Selección 2026</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/jaen-seleccion-2026-7d29ca.png" />
+  <programme start="20261211223000 +0100" stop="20261211233000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Viernes viajero</title>
+    <desc lang="es">Cada viernes, Multimedia Jiennense y Diez TV visitan lugares de interés de la provincia de Jaén.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/viernes-viajero-419f6b.png" />
   </programme>
-  <programme start="20261211231000 +0100" stop="20261211233000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El palomar</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-palomar-9b775a.png" />
-  </programme>
-  <programme start="20261211233000 +0100" stop="20261212000000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261211233000 +0100" stop="20261212000000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Tendido Diez</title>
     <desc lang="es">José Cisneros te acerca la tauromaquia en todas nuestras emisoras de Diez TV. Reportajes, entrevistas, tertulias, crónicas taurinas a pie de plaza y toda la actualidad del mundo de los toros de la provincia de Jaén.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/tendido-diez-b8a9f9.png" />
   </programme>
-  <programme start="20261212000000 +0100" stop="20261212010000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
+  <programme start="20261212000000 +0100" stop="20261212010000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261212010000 +0100" stop="20261212013000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Al detalle</title>
-    <desc lang="es">'Al detalle' es el espacio semanal presentado por Alfonso Fernández, que pretende acercarse a las historias que cada semana marcan la crónica informativa de la provincia de Jaén.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/al-detalle-a6acc2.png" />
+  <programme start="20261212010000 +0100" stop="20261212020000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">REC10</title>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
   </programme>
-  <programme start="20261212013000 +0100" stop="20261212014500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El palomar</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-palomar-9b775a.png" />
-  </programme>
-  <programme start="20261212014500 +0100" stop="20261212023000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Tendido Diez</title>
-    <desc lang="es">José Cisneros te acerca la tauromaquia en todas nuestras emisoras de Diez TV. Reportajes, entrevistas, tertulias, crónicas taurinas a pie de plaza y toda la actualidad del mundo de los toros de la provincia de Jaén.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/tendido-diez-b8a9f9.png" />
-  </programme>
-  <programme start="20261212023000 +0100" stop="20261212090000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261212020000 +0100" stop="20261212090000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Música Diez</title>
     <desc lang="es">Espacio con videoclips musicales de artistas y bandas jiennenses.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/musica-diez-db23d8.png" />
   </programme>
-  <programme start="20261212090000 +0100" stop="20261212094500 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
+  <programme start="20261212090000 +0100" stop="20261212094000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Noticias Diez TV: Las Villas</title>
+    <desc lang="es">La información más cercana de la comarca de Las Villas en Noticias Diez TV Las Villas, de lunes a viernes a las 21:00 en Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-las-villas-f36abb.jpg" />
   </programme>
-  <programme start="20261212094500 +0100" stop="20261212100000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El reportaje del día</title>
-    <desc lang="es">El reportaje del día en Diez TV.</desc>
-    <icon src="https://epg.dieztv.es/uploads/img_6a1d6ade675334.05121665.png" />
+  <programme start="20261212094000 +0100" stop="20261212130000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
   </programme>
-  <programme start="20261212100000 +0100" stop="20261212130000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
-  </programme>
-  <programme start="20261212130000 +0100" stop="20261212132500 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261212130000 +0100" stop="20261212132500 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Aprende con Tino</title>
     <desc lang="es">Programa para educar desde la escuela con Lourdes Jiménez desde el CEIP Padre Manjón de Sorihuela del Guadalimar.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/aprende-con-tino-0ba69c.png" />
   </programme>
-  <programme start="20261212132500 +0100" stop="20261212140000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">REC10</title>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/rec10-daf338.jpg" />
+  <programme start="20261212132500 +0100" stop="20261213020000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
   </programme>
-  <programme start="20261212140000 +0100" stop="20261212150000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Úbeda</title>
-    <desc lang="es">La información más cercana de la comarca de La Loma en Noticias Diez TV Úbeda, de lunes a viernes a las 21:00 en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-ubeda-a3996a.jpg" />
-  </programme>
-  <programme start="20261212150000 +0100" stop="20261212210000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
-  </programme>
-  <programme start="20261212210000 +0100" stop="20261212230000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Semanal</title>
-    <desc lang="es">La información semanal más cercana de la comarca en Noticias Diez TV.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-semanal-cb5df0.jpg" />
-  </programme>
-  <programme start="20261212230000 +0100" stop="20261213030000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
-  </programme>
-  <programme start="20261213030000 +0100" stop="20261213090000 +0100" channel="DiezTV_Ubeda.TV">
+  <programme start="20261213020000 +0100" stop="20261213090000 +0100" channel="DiezTV_LasVillas.TV">
     <title lang="es">Música Diez</title>
     <desc lang="es">Espacio con videoclips musicales de artistas y bandas jiennenses.</desc>
     <icon src="https://static.dieztv.es/img/epg/thumbs/musica-diez-db23d8.png" />
   </programme>
-  <programme start="20261213090000 +0100" stop="20261213110000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Semanal</title>
-    <desc lang="es">La información semanal más cercana de la comarca en Noticias Diez TV.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-semanal-cb5df0.jpg" />
-  </programme>
-  <programme start="20261213110000 +0100" stop="20261213120000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
-  </programme>
-  <programme start="20261213120000 +0100" stop="20261213121000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Divina Presencia</title>
-  </programme>
-  <programme start="20261213121000 +0100" stop="20261213140000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
-  </programme>
-  <programme start="20261213140000 +0100" stop="20261213160000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Noticias Diez TV: Semanal</title>
-    <desc lang="es">La información semanal más cercana de la comarca en Noticias Diez TV.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/noticias-diez-tv-semanal-cb5df0.jpg" />
-  </programme>
-  <programme start="20261213160000 +0100" stop="20261213210000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
-  </programme>
-  <programme start="20261213210000 +0100" stop="20261213220000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">El Pasacalles</title>
-    <desc lang="es">La veterana tertulia radiofónica de Radio Úbeda-Cadena SER, presentada por Manuel Expósito, ahora en Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/img/epg/thumbs/el-pasacalles-400c25.jpg" />
-  </programme>
-  <programme start="20261213220000 +0100" stop="20261214030000 +0100" channel="DiezTV_Ubeda.TV">
-    <title lang="es">Redifusiones Diez TV Úbeda</title>
-    <desc lang="es">Redifusiones de la programación local de Diez TV Úbeda.</desc>
-    <icon src="https://static.dieztv.es/caratulas/6a6e27811662c3.15807714.jpg" />
+  <programme start="20261213090000 +0100" stop="20261214020000 +0100" channel="DiezTV_LasVillas.TV">
+    <title lang="es">Redifusiones Diez TV Las Villas</title>
+    <desc lang="es">Redifusiones de la programación local de Diez TV Las Villas.</desc>
+    <icon src="https://static.dieztv.es/caratulas/6a6e274c9e5c00.94442453.jpg" />
   </programme>
   <programme start="20261210000000 +0100" stop="20261210010000 +0100" channel="DiezTV_Andujar.TV">
     <title lang="es">Noticias Diez TV: Andújar</title>
