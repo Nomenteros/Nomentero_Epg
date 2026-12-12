@@ -243,27 +243,22 @@
   <channel id="AXN Movies">
     <display-name lang="es">AXN Movies</display-name>
     <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/set.png" />
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/axn.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BBC Series">
     <display-name lang="es">BBC Series</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bbdra.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BBC Top Gear">
     <display-name lang="es">BBC Top Gear</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bbgea.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BE MAD">
     <display-name lang="es">BE MAD</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bemad.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="STAR Channel">
     <display-name lang="es">STAR Channel</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/foxge.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="AXN">
@@ -272,658 +267,526 @@
   </channel>
   <channel id="Warner TV">
     <display-name lang="es">Warner TV</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/tnt.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Comedy Central">
     <display-name lang="es">Comedy Central</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/pcm.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Calle 13">
     <display-name lang="es">Calle 13</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cl13.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="COSMO">
     <display-name lang="es">COSMO</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cosmo.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="SciFi">
     <display-name lang="es">SciFi</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/sci-fi.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="TRECE">
     <display-name lang="es">TRECE</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/13tv.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Energy">
     <display-name lang="es">Energy</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/energy.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Factoría de Ficción">
     <display-name lang="es">Factoría de Ficción</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/fdfic.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Neox">
     <display-name lang="es">Neox</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/neox.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Atreseries">
     <display-name lang="es">Atreseries</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/atress.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Vamos 2">
     <display-name lang="es">M+ Vamos 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/vam2sd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Vamos 3">
     <display-name lang="es">M+ Vamos 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mellav.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ LALIGA">
     <display-name lang="es">M+ LALIGA</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mliga.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN LALIGA">
     <display-name lang="es">DAZN LALIGA</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/daznli.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="LALIGA TV HYPERMOTION">
     <display-name lang="es">LALIGA TV HYPERMOTION</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mligs.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ LALIGA 2">
     <display-name lang="es">M+ LALIGA 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mlig1.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN LALIGA 2">
     <display-name lang="es">DAZN LALIGA 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/daznl2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="LALIGA TV HYPERMOTION 2">
     <display-name lang="es">LALIGA TV HYPERMOTION 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mligs2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones">
     <display-name lang="es">M+ Liga de Campeones</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chapio.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 2">
     <display-name lang="es">M+ Liga de Campeones 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap1.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones  3">
     <display-name lang="es">M+ Liga de Campeones  3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Deportes">
     <display-name lang="es">M+ Deportes</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cpdep.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Deportes 2">
     <display-name lang="es">M+ Deportes 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/arthur.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Deportes 3">
     <display-name lang="es">M+ Deportes 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/usop2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Baloncesto">
     <display-name lang="es">M+ Baloncesto</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mbalct.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Baloncesto 2">
     <display-name lang="es">M+ Baloncesto 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mbalc2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Golf">
     <display-name lang="es">M+ Golf</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/golf%2B.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Golf 2">
     <display-name lang="es">M+ Golf 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/golf2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN F1">
     <display-name lang="es">DAZN F1</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mvf1.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN MotoGP">
     <display-name lang="es">DAZN MotoGP</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dazmot.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN 1">
     <display-name lang="es">DAZN 1</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/m1sd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN 2">
     <display-name lang="es">DAZN 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/m2sd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN Baloncesto">
     <display-name lang="es">DAZN Baloncesto</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dazba.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN Baloncesto 2">
     <display-name lang="es">DAZN Baloncesto 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dazb2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN Baloncesto 3">
     <display-name lang="es">DAZN Baloncesto 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dazb3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Eurosport 1">
     <display-name lang="es">Eurosport 1</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/esp.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Eurosport 2">
     <display-name lang="es">Eurosport 2</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/esp2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Replay">
     <display-name lang="es">Replay</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/gol.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Teledeporte">
     <display-name lang="es">Teledeporte</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/tdep.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Real Madrid TV">
     <display-name lang="es">Real Madrid TV</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/realm.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Caza y Pesca">
     <display-name lang="es">Caza y Pesca</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cazpes.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Iberalia TV">
     <display-name lang="es">Iberalia TV</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/iberal.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="National Geographic">
     <display-name lang="es">National Geographic</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/natgeo.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Nat Geo Wild">
     <display-name lang="es">Nat Geo Wild</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/natgw.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BBC History">
     <display-name lang="es">BBC History</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bbhis.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Discovery">
     <display-name lang="es">Discovery</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dcr.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BBC Earth">
     <display-name lang="es">BBC Earth</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bbcear.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DMAX">
     <display-name lang="es">DMAX</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dcrmax.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BBC Food">
     <display-name lang="es">BBC Food</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bbfoo.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BBC Lifestyle">
     <display-name lang="es">BBC Lifestyle</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bbclif.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DKISS">
     <display-name lang="es">DKISS</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dkiss.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Divinity">
     <display-name lang="es">Divinity</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/divini.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Nova">
     <display-name lang="es">Nova</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/nova.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Mega">
     <display-name lang="es">Mega</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mega.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Ten">
     <display-name lang="es">Ten</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/ten.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Baby TV">
     <display-name lang="es">Baby TV</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/baby.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Disney Channel">
     <display-name lang="es">Disney Channel</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/playdc.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="NICK JR">
     <display-name lang="es">NICK JR</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/nickjr.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Nickelodeon">
     <display-name lang="es">Nickelodeon</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/nick.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Dreamworks">
     <display-name lang="es">Dreamworks</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dwsp.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Boing">
     <display-name lang="es">Boing</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/boing.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Clan TVE">
     <display-name lang="es">Clan TVE</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/clantv.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="SX3">
     <display-name lang="es">SX3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/c33.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="MTV">
     <display-name lang="es">MTV</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mtv.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Mezzo">
     <display-name lang="es">Mezzo</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mezzo.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Mezzo Live">
     <display-name lang="es">Mezzo Live</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mezzli.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Classica">
     <display-name lang="es">Classica</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/classd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Cero">
     <display-name lang="es">M+ Cero</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/freeli.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="24 Horas">
     <display-name lang="es">24 Horas</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/24h.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="BBC News">
     <display-name lang="es">BBC News</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bbc.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="CNN Int">
     <display-name lang="es">CNN Int</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cnn.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Euronews">
     <display-name lang="es">Euronews</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/enw.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Al Jazeera English">
     <display-name lang="es">Al Jazeera English</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/aljaze.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="FRANCE24 (FR)">
     <display-name lang="es">FRANCE24 (FR)</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/france.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="3CatInfo">
     <display-name lang="es">3CatInfo</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/3_24.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="1+1 Internacional">
     <display-name lang="es">1+1 Internacional</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/inteua.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="CNBC">
     <display-name lang="es">CNBC</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/nbc.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="TV5MONDE">
     <display-name lang="es">TV5MONDE</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/tv5.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Bloomberg">
     <display-name lang="es">Bloomberg</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/bl.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Sky News">
     <display-name lang="es">Sky News</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/skynw.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="El Toro TV">
     <display-name lang="es">El Toro TV</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/inteco.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Negocios TV">
     <display-name lang="es">Negocios TV</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/negotv.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="CGTN Español">
     <display-name lang="es">CGTN Español</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cctv-e.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="CGTN Documentary HD">
     <display-name lang="es">CGTN Documentary HD</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cgtndo.png" />
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cgtnd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="UCL">
     <display-name lang="es">UCL</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/ucl.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="CGTN English HD">
     <display-name lang="es">CGTN English HD</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cgtnen.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="CGTN Français HD">
     <display-name lang="es">CGTN Français HD</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cgtnfr.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Canal de las Estrellas">
     <display-name lang="es">Canal de las Estrellas</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/galav.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Arirang TV HD">
     <display-name lang="es">Arirang TV HD</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/arirhd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="TV Chile">
     <display-name lang="es">TV Chile</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chile.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="TV Colombia">
     <display-name lang="es">TV Colombia</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/colomb.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Cubavisión">
     <display-name lang="es">Cubavisión</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/cubav.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Telesur">
     <display-name lang="es">Telesur</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/tlesur.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="EWTN">
     <display-name lang="es">EWTN</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/ewtn.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Daystar Español HD">
     <display-name lang="es">Daystar Español HD</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dayst.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Canal Sur Andalucía">
     <display-name lang="es">Canal Sur Andalucía</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/antv.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="TVG Europa">
     <display-name lang="es">TVG Europa</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/tvg.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Canal Extremadura Sat">
     <display-name lang="es">Canal Extremadura Sat</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/extrem.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="TV3 Cat">
     <display-name lang="es">TV3 Cat</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/tvc.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Aragón TV Int">
     <display-name lang="es">Aragón TV Int</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/aragon.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Telemadrid Int.">
     <display-name lang="es">Telemadrid Int.</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/telmin.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="etb1ON">
     <display-name lang="es">etb1ON</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/etb3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="etb2ON">
     <display-name lang="es">etb2ON</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/etb.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Esport 3">
     <display-name lang="es">Esport 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/esp3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Betevé">
     <display-name lang="es">Betevé</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/btv.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ LALIGA 3">
     <display-name lang="es">M+ LALIGA 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mlig2.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ LALIGA 4">
     <display-name lang="es">M+ LALIGA 4</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mlig3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="LALIGA TV HYPERMOTION 3">
     <display-name lang="es">LALIGA TV HYPERMOTION 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mligs3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 5">
     <display-name lang="es">M+ Liga de Campeones 5</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap4.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 6">
     <display-name lang="es">M+ Liga de Campeones 6</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap5.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 7">
     <display-name lang="es">M+ Liga de Campeones 7</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap6.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 8">
     <display-name lang="es">M+ Liga de Campeones 8</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap7.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 9">
     <display-name lang="es">M+ Liga de Campeones 9</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap8.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 10">
     <display-name lang="es">M+ Liga de Campeones 10</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap9.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 11">
     <display-name lang="es">M+ Liga de Campeones 11</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap10.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 12">
     <display-name lang="es">M+ Liga de Campeones 12</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap11.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones 13">
     <display-name lang="es">M+ Liga de Campeones 13</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap12.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Deportes 4">
     <display-name lang="es">M+ Deportes 4</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/usop3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Deportes 5">
     <display-name lang="es">M+ Deportes 5</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/usop11.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Deportes 6">
     <display-name lang="es">M+ Deportes 6</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/multi8.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN 3">
     <display-name lang="es">DAZN 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dazn3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="DAZN 4">
     <display-name lang="es">DAZN 4</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/dazn4.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ LALIGA HDR">
     <display-name lang="es">M+ LALIGA HDR</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mliguh.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ LALIGA 2 HDR">
     <display-name lang="es">M+ LALIGA 2 HDR</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mliuhd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Wimbledon UHD">
     <display-name lang="es">M+ Wimbledon UHD</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/popuhd.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Liga de Campeones  4">
     <display-name lang="es">M+ Liga de Campeones  4</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/chap3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Baloncesto 5">
     <display-name lang="es">M+ Baloncesto 5</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mbalc5.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Baloncesto 3">
     <display-name lang="es">M+ Baloncesto 3</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mbalc3.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="M+ Baloncesto 4">
     <display-name lang="es">M+ Baloncesto 4</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mbalc4.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Primera Federación">
     <display-name lang="es">Primera Federación</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/mcopa.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Squirrel">
     <display-name lang="es">Squirrel</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/squi.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="CGTN Documentary">
@@ -932,212 +795,170 @@
   </channel>
   <channel id="Veo7">
     <display-name lang="es">Veo7</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/veo7.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Canal RED">
     <display-name lang="es">Canal RED</display-name>
-    <icon src="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/red.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Betis.TV">
     <display-name lang="es">Betis.TV</display-name>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Sol_Musica">
     <display-name lang="es">Sol_Musica</display-name>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Cines Verdi TV">
     <display-name lang="es">Cines Verdi TV</display-name>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Cine Feel Good">
     <display-name lang="es">Cine Feel Good</display-name>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="PT-Sporting TV">
     <display-name lang="pt">PT-Sporting TV</display-name>
-    <icon src="http://proxycache.app.iptv.telecom.pt:8080/MeoHandler/ImageProxy.ashx?width%3D75%26url%3D2%2Flogos%2Fneg%2Fchn_SCP.png" />
     <url>http://www.meo.pt.mob</url>
   </channel>
   <channel id="PT-Benfica TV">
     <display-name lang="pt">PT-Benfica TV</display-name>
-    <icon src="http://proxycache.app.iptv.telecom.pt:8080/MeoHandler/ImageProxy.ashx?width%3D75%26url%3D2%2Flogos%2Fneg%2Fchn_SLB.png" />
     <url>http://www.meo.pt.mob</url>
   </channel>
   <channel id="PT-Sport TV1 HD">
     <display-name lang="pt">PT-Sport TV1 HD</display-name>
-    <icon src="http://proxycache.app.iptv.telecom.pt:8080/MeoHandler/ImageProxy.ashx?width%3D75%26url%3D2%2Flogos%2Fneg%2Fchn_SPT1HD.png" />
     <url>http://www.meo.pt.mob</url>
   </channel>
   <channel id="PT-Sport TV2 HD">
     <display-name lang="pt">PT-Sport TV2 HD</display-name>
-    <icon src="http://proxycache.app.iptv.telecom.pt:8080/MeoHandler/ImageProxy.ashx?width%3D75%26url%3D2%2Flogos%2Fneg%2Fchn_SPT2HD.png" />
     <url>http://www.meo.pt.mob</url>
   </channel>
   <channel id="PT-Sport TV3 HD">
     <display-name lang="pt">PT-Sport TV3 HD</display-name>
-    <icon src="http://proxycache.app.iptv.telecom.pt:8080/MeoHandler/ImageProxy.ashx?width%3D75%26url%3D2%2Flogos%2Fneg%2Fchn_SPT3HD.png" />
     <url>http://www.meo.pt.mob</url>
   </channel>
   <channel id="PT-Sport TV4 HD">
     <display-name lang="pt">PT-Sport TV4 HD</display-name>
-    <icon src="http://proxycache.app.iptv.telecom.pt:8080/MeoHandler/ImageProxy.ashx?width%3D75%26url%3D2%2Flogos%2Fneg%2Fchn_SPT4HD.png" />
     <url>http://www.meo.pt.mob</url>
   </channel>
   <channel id="PT-Sport TV5 HD">
     <display-name lang="pt">PT-Sport TV5 HD</display-name>
-    <icon src="http://proxycache.app.iptv.telecom.pt:8080/MeoHandler/ImageProxy.ashx?width%3D75%26url%3D2%2Flogos%2Fneg%2Fchn_SPT5HD.png" />
     <url>http://www.meo.pt.mob</url>
   </channel>
   <channel id="Onetoro TV">
     <display-name lang="es">Onetoro TV</display-name>
-    <icon src="https://onetoro.tv/assets/icon/Logotipo.svg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="AR - ESPN">
     <display-name lang="es">AR - ESPN</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_espn_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="AR - ESPN 2">
     <display-name lang="es">AR - ESPN 2</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_espn-2_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="AR - ESPN 3">
     <display-name lang="es">AR - ESPN 3</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_espn-3_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="AR - ESPN Extra">
     <display-name lang="es">AR - ESPN Extra</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_espn-1_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="AR - FOX Sports HD">
     <display-name lang="es">AR - FOX Sports HD</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_fox-sports-hd_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="AR - FOX Sports 2">
     <display-name lang="es">AR - FOX Sports 2</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_fox-sports-2_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="AR - FOX Sports 3">
     <display-name lang="es">AR - FOX Sports 3</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_fox-sports-3_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="AR - TyC Sports">
     <display-name lang="es">AR - TyC Sports</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/ar_tyc-sports_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="CL - FOX Sports">
     <display-name lang="es">CL - FOX Sports</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/cl_fox-sports_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="CL - CDO Premium">
     <display-name lang="es">CL - CDO Premium</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/cl_cdo-premium_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="CO - Win Sports">
     <display-name lang="es">CO - Win Sports</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/co_win-sports_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - ESPN 2">
     <display-name lang="es">MX - ESPN 2</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_espn-2_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - ESPN 3">
     <display-name lang="es">MX - ESPN 3</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_espn-3_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - ESPN HD">
     <display-name lang="es">MX - ESPN HD</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_espn-hd_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - ESPN+ HD">
     <display-name lang="es">MX - ESPN+ HD</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_espn-plus-hd_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - TDN">
     <display-name lang="es">MX - TDN</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_tdn_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - TDN HD">
     <display-name lang="es">MX - TDN HD</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_tdn-hd_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - FOX Sports">
     <display-name lang="es">MX - FOX Sports</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_fox-sports_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - FOX Sports 2">
     <display-name lang="es">MX - FOX Sports 2</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_fox-sports-2_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="MX - FOX Sports 3">
     <display-name lang="es">MX - FOX Sports 3</display-name>
-    <icon src="https://cdn.mitvstatic.com/channels/mx_fox-sports-3_l.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="NFL Network">
     <display-name lang="es">NFL Network</display-name>
-    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/nfl_network-mediano.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="TUDN (México)">
     <display-name lang="es">TUDN (México)</display-name>
-    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/tudn-mediano.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="TUDN (Estados Unidos)">
     <display-name lang="es">TUDN (Estados Unidos)</display-name>
-    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/tudn-mediano.png" />
     <url>http://www.Nomentero_EPG.es</url>
   </channel>
   <channel id="RTP_Azores">
     <display-name lang="pt">RTP_Azores</display-name>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FRTPACO.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="RTP_Madeira">
     <display-name lang="pt">RTP_Madeira</display-name>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FRTPMAD.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="RTP_1">
     <display-name lang="pt">RTP_1</display-name>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FRTPHD.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="RTP_2">
     <display-name lang="pt">RTP_2</display-name>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FRTP2HD.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="RTP_Noticias">
     <display-name lang="pt">RTP_Noticias</display-name>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FRTP3HD.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Promesa.TV">
@@ -1222,32 +1043,26 @@
   </channel>
   <channel id="Distrito.TV">
     <display-name lang="es">Distrito.TV</display-name>
-    <icon src="https://cdn.sincroguia.tv/storage/channels/9425-square.jpg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="EsTuTele.TV">
     <display-name lang="es">EsTuTele.TV</display-name>
-    <icon src="https://cdn.sincroguia.tv/storage/channels/9422-square.jpg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="Canal4_Tenerife.TV">
     <display-name lang="es">Canal4_Tenerife.TV</display-name>
-    <icon src="https://cdn.sincroguia.tv/storage/channels/9424-square.jpg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="7TV_Andalucía.TV">
     <display-name lang="es">7TV_Andalucía.TV</display-name>
-    <icon src="https://cdn.sincroguia.tv/storage/channels/1125-square.jpg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="InterAlmeria.TV">
     <display-name lang="eu">InterAlmeria.TV</display-name>
-    <icon src="https://www.interalmeria.tv/wp-content/uploads/2019/01/iatv-mosca.png" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="La 8">
     <display-name lang="es">La 8</display-name>
-    <icon src="https://programacion-tv.elpais.com/imagenes/canales/643.jpg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
   <programme start="20261212001000 +0100" stop="20261212011000 +0100" channel="LA 1">
