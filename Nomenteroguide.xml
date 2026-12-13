@@ -1327,13 +1327,13 @@
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4328690" />
   </programme>
-  <programme start="20261213174500 +0100" stop="20261213193500 +0100" channel="LA 1">
+  <programme start="20261213174500 +0100" stop="20261213193800 +0100" channel="LA 1">
     <title lang="es">Indiana Jones y el templo maldito</title>
     <desc lang="es">Tras salir vivo de milagro de una peligrosa aventura en Shanghai, Indiana Jones llega a un remoto poblado en la India, acompañado de dos involuntarios compañeros de viaje: Willie, una cantante de cabaret, y un chaval de 12 años llamado Tapón. Sin tiempo para el descanso, los tres se verán envueltos en una nueva misión, en la que el arqueólogo debe recuperar una piedra sagrada para los habitantes del poblado, así como a todos los niños del lugar, que han sido secuestrados por los sacerdotes de una malvada diosa.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4286316" />
   </programme>
-  <programme start="20261213193500 +0100" stop="20261213203500 +0100" channel="LA 1">
+  <programme start="20261213193800 +0100" stop="20261213203500 +0100" channel="LA 1">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Formato presentado por Ana Hinestrosa y Aitor Albizua que quiere convertirse en una cita imprescindible para los espectadores en la que encontrarán actualidad y entretenimiento de calidad. Un punto de encuentro para compartir, descubrir y entender lo que ocurre a nuestro alrededor.</desc>
     <category lang="es">Entretenimiento</category>
@@ -1699,13 +1699,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4476817" />
     <episode-num system="onscreen">T3</episode-num>
   </programme>
-  <programme start="20261213191100 +0100" stop="20261213194000 +0100" channel="LA 2">
+  <programme start="20261213191100 +0100" stop="20261213193900 +0100" channel="LA 2">
     <title lang="es">Arqueomanía: Los elegidos de Atón. Parte I</title>
     <desc lang="es">En estos dos programas Arqueomanía se desplaza a Egipto para tratar de averiguar las últimas informaciones sobre la crisis religiosa provocada por Ajenatón. Manuel Pimentel recorre Luxor y Amarna en busca de nuevas evidencias y testimonios. AUDIODESC. LSHBB.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4476819" />
   </programme>
-  <programme start="20261213194000 +0100" stop="20261213203500 +0100" channel="LA 2">
+  <programme start="20261213193900 +0100" stop="20261213203500 +0100" channel="LA 2">
     <title lang="es">Los seis continentes al descubierto: Norteamerica</title>
     <desc lang="es">Norteamérica es un continente con muchos rostros. Desde la naturaleza casi invencible de Canadá, los peligrosos volcanes de México o las fértiles llanuras de Estados Unidos.</desc>
     <category lang="es">Documentales</category>
@@ -2108,13 +2108,13 @@
     <category lang="es">Cine para televisión</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4023696" />
   </programme>
-  <programme start="20261213175700 +0100" stop="20261213193000 +0100" channel="Antena 3">
+  <programme start="20261213175700 +0100" stop="20261213193300 +0100" channel="Antena 3">
     <title lang="es">Sentimientos equivocados</title>
     <desc lang="es">Lauren, profesora de secundaria, ve como su seguridad, su trabajo e incluso la custodia adoptiva de su hija corren peligro cuando un estudiante afirma falsamente haber tenido una aventura con ella.</desc>
     <category lang="es">Cine para televisión</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4054216" />
   </programme>
-  <programme start="20261213193000 +0100" stop="20261213210000 +0100" channel="Antena 3">
+  <programme start="20261213193300 +0100" stop="20261213210000 +0100" channel="Antena 3">
     <title lang="es">Oscuro deseo</title>
     <desc lang="es">Shane, un joven universitario, deja caer por un precipicio a su compañero de habitación. La familia del fallecido confía completamente en la inocencia de Shane y despierta en la madre un oscuro deseo.</desc>
     <category lang="es">Cine</category>
@@ -2413,13 +2413,13 @@
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MPCMP1459163" />
   </programme>
-  <programme start="20261213181400 +0100" stop="20261213200000 +0100" channel="Cuatro">
+  <programme start="20261213181400 +0100" stop="20261213195400 +0100" channel="Cuatro">
     <title lang="es">Los sustitutos</title>
     <desc lang="es">En el futuro, los humanos viven aislados y sólo interactúan entre sí mediante robots que son réplicas de ellos mismos. Dos agentes del FBI deberán investigar ciertos crímenes, pero utilizando a sus "replicantes" para resolverlos.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4059045" />
   </programme>
-  <programme start="20261213200000 +0100" stop="20261213205000 +0100" channel="Cuatro">
+  <programme start="20261213195400 +0100" stop="20261213205000 +0100" channel="Cuatro">
     <title lang="es">Noticias Cuatro fin de semana</title>
     <desc lang="es">Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.</desc>
     <category lang="es">Información</category>
@@ -22480,47 +22480,47 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4503389" />
     <episode-num system="onscreen">T26/27 Ep.12</episode-num>
   </programme>
-  <programme start="20261213172000 +0100" stop="20261213193000 +0100" channel="M+ Vamos 3">
+  <programme start="20261213172000 +0100" stop="20261213193400 +0100" channel="M+ Vamos 3">
     <title lang="es">Liga F: Costa Adeje Tenerife - Eibar</title>
     <desc lang="es">El crecimiento del fútbol femenino se ve reflejado semana a semana en la Liga F, la máxima competición de clubes de España. El Barcelona, dominador de la competición durante las siete últimas temporadas, es el rival a batir. Los otros 15 equipos pretenden plantar cara.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4523703" />
   </programme>
-  <programme start="20261213193000 +0100" stop="20261213202500 +0100" channel="M+ Vamos 3">
+  <programme start="20261213193400 +0100" stop="20261213202800 +0100" channel="M+ Vamos 3">
     <title lang="es">Informe Plus+. Manuela Vos. Derribando límites</title>
     <desc lang="es">La vida de Manuela Vos empezó de nuevo el 5 de julio de 2021. Un accidente escalando en los Picos de Europa le provocó graves lesiones. La holandesa, que corría maratones y ironmans, que encontraba paz y refugio en la montaña, quedó tetrapléjica. En Toledo, mientras se recuperaba, descubrió la handbike y en ella, además de un nuevo reto, encontró otra manera de volver a sentirse libre.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4484048" />
   </programme>
-  <programme start="20261213202500 +0100" stop="20261213223500 +0100" channel="M+ Vamos 3">
-    <title lang="es">Premier Padel Finals. Barcelona: Final Femenina</title>
+  <programme start="20261213202800 +0100" stop="20261213223400 +0100" channel="M+ Vamos 3">
+    <title lang="es">Premier Padel Finals. Barcelona: Josemaría/González - Calvo/Fernández</title>
     <desc lang="es">Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4521143" />
   </programme>
-  <programme start="20261213223500 +0100" stop="20261213231000 +0100" channel="M+ Vamos 3">
+  <programme start="20261213223400 +0100" stop="20261213230900 +0100" channel="M+ Vamos 3">
     <title lang="es">Eurofighters</title>
     <desc lang="es">Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que sucede en todas las canchas de Europa.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4503389" />
     <episode-num system="onscreen">T26/27 Ep.12</episode-num>
   </programme>
-  <programme start="20261213231000 +0100" stop="20261214010500 +0100" channel="M+ Vamos 3">
+  <programme start="20261213230900 +0100" stop="20261214004200 +0100" channel="M+ Vamos 3">
     <title lang="es">LF Endesa: Euskotren - Hozono Global Jairis</title>
     <desc lang="es">Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4523940" />
   </programme>
-  <programme start="20261214010500 +0100" stop="20261214080500 +0100" channel="M+ Vamos 3">
+  <programme start="20261214004200 +0100" stop="20261214074200 +0100" channel="M+ Vamos 3">
     <title lang="es">M+ Vamos 3</title>
     <desc lang="es">Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2497185V4246862" />
   </programme>
-  <programme start="20261214080500 +0100" stop="20261214200500 +0100" channel="M+ Vamos 3">
+  <programme start="20261214074200 +0100" stop="20261214194200 +0100" channel="M+ Vamos 3">
     <title lang="es">M+ Vamos 3</title>
   </programme>
-  <programme start="20261214200500 +0100" stop="20261215000000 +0100" channel="M+ Vamos 3">
+  <programme start="20261214194200 +0100" stop="20261215000000 +0100" channel="M+ Vamos 3">
     <title lang="es">M+ Vamos 3</title>
   </programme>
   <programme start="20261213001000 +0100" stop="20261213020000 +0100" channel="M+ LALIGA">
@@ -24501,13 +24501,13 @@
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4328690" />
   </programme>
-  <programme start="20261213174500 +0100" stop="20261213193500 +0100" channel="DAZN MotoGP">
+  <programme start="20261213174500 +0100" stop="20261213193800 +0100" channel="DAZN MotoGP">
     <title lang="es">Indiana Jones y el templo maldito</title>
     <desc lang="es">Tras salir vivo de milagro de una peligrosa aventura en Shanghai, Indiana Jones llega a un remoto poblado en la India, acompañado de dos involuntarios compañeros de viaje: Willie, una cantante de cabaret, y un chaval de 12 años llamado Tapón. Sin tiempo para el descanso, los tres se verán envueltos en una nueva misión, en la que el arqueólogo debe recuperar una piedra sagrada para los habitantes del poblado, así como a todos los niños del lugar, que han sido secuestrados por los sacerdotes de una malvada diosa.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4286316" />
   </programme>
-  <programme start="20261213193500 +0100" stop="20261213203500 +0100" channel="DAZN MotoGP">
+  <programme start="20261213193800 +0100" stop="20261213203500 +0100" channel="DAZN MotoGP">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Formato presentado por Ana Hinestrosa y Aitor Albizua que quiere convertirse en una cita imprescindible para los espectadores en la que encontrarán actualidad y entretenimiento de calidad. Un punto de encuentro para compartir, descubrir y entender lo que ocurre a nuestro alrededor.</desc>
     <category lang="es">Entretenimiento</category>
@@ -24628,13 +24628,13 @@
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4328690" />
   </programme>
-  <programme start="20261214174500 +0100" stop="20261214193500 +0100" channel="DAZN MotoGP">
+  <programme start="20261214174500 +0100" stop="20261214193800 +0100" channel="DAZN MotoGP">
     <title lang="es">Indiana Jones y el templo maldito</title>
     <desc lang="es">Tras salir vivo de milagro de una peligrosa aventura en Shanghai, Indiana Jones llega a un remoto poblado en la India, acompañado de dos involuntarios compañeros de viaje: Willie, una cantante de cabaret, y un chaval de 12 años llamado Tapón. Sin tiempo para el descanso, los tres se verán envueltos en una nueva misión, en la que el arqueólogo debe recuperar una piedra sagrada para los habitantes del poblado, así como a todos los niños del lugar, que han sido secuestrados por los sacerdotes de una malvada diosa.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4286316" />
   </programme>
-  <programme start="20261214193500 +0100" stop="20261214203500 +0100" channel="DAZN MotoGP">
+  <programme start="20261214193800 +0100" stop="20261214203500 +0100" channel="DAZN MotoGP">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Formato presentado por Ana Hinestrosa y Aitor Albizua que quiere convertirse en una cita imprescindible para los espectadores en la que encontrarán actualidad y entretenimiento de calidad. Un punto de encuentro para compartir, descubrir y entender lo que ocurre a nuestro alrededor.</desc>
     <category lang="es">Entretenimiento</category>
@@ -84624,18 +84624,6 @@
   </programme>
   <programme start="20261214120000 +0100" stop="20261214190000 +0100" channel="Sport 3">
     <title lang="es">** Sense nom ** - Ple del Parlament</title>
-  </programme>
-  <programme start="20261214190000 +0100" stop="20261214190000 +0100" channel="Sport 3">
-    <title lang="es">Tot Costa</title>
-    <sub-title lang="es">Anàlisi rigorós, però també desenfadat, de tota l'actualitat esportiva</sub-title>
-    <desc lang="es">Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.</desc>
-    <icon src="http://img.3cat.cat/multimedia/png/5/1/1773910250715.png" />
-  </programme>
-  <programme start="20261214190000 +0100" stop="20261214190000 +0100" channel="Sport 3">
-    <title lang="es">Tot Costa</title>
-    <sub-title lang="es">Anàlisi rigorós, però també desenfadat, de tota l'actualitat esportiva</sub-title>
-    <desc lang="es">Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.</desc>
-    <icon src="http://img.3cat.cat/multimedia/png/5/1/1773910250715.png" />
   </programme>
   <programme start="20261213000232 +0100" stop="20261213005644 +0100" channel="BonDia.TV">
     <title lang="es">El Foraster - Pinós</title>
