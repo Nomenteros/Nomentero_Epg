@@ -1341,65 +1341,68 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486198" />
     <episode-num system="onscreen">T4 Ep.299</episode-num>
   </programme>
-  <programme start="20261219145400 +0100" stop="20261219154500 +0100" channel="LA 1">
+  <programme start="20261219145400 +0100" stop="20261219154200 +0100" channel="LA 1">
     <title lang="es">Telediario 1 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114179" />
   </programme>
-  <programme start="20261219154500 +0100" stop="20261219155000 +0100" channel="LA 1">
+  <programme start="20261219154200 +0100" stop="20261219154900 +0100" channel="LA 1">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261219155000 +0100" stop="20261219155500 +0100" channel="LA 1">
+  <programme start="20261219154900 +0100" stop="20261219155400 +0100" channel="LA 1">
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP518464" />
   </programme>
-  <programme start="20261219155500 +0100" stop="20261219173000 +0100" channel="LA 1">
+  <programme start="20261219155400 +0100" stop="20261219173000 +0100" channel="LA 1">
     <title lang="es">La madre del novio</title>
     <desc lang="es">Charlotte y Kevin son el uno para el otro y planean pasar el resto de sus vidas juntos. Pero antes de la boda, Charlotte tiene que conocer a la madre de Kevin, Viola, una egocéntrica estrella de la televisión a quien la cadena acaba de 'retirar' para dar paso a nuevos rostros.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP549968" />
   </programme>
-  <programme start="20261219173000 +0100" stop="20261219191500 +0100" channel="LA 1">
+  <programme start="20261219173000 +0100" stop="20261219191700 +0100" channel="LA 1">
     <title lang="es">El Príncipe y yo</title>
     <desc lang="es">Esta entretenida comedia romántica, basada en hechos reales, fue dirigida por Martha Coolidge. En una universidad de Wisconsin, Paige Morgan (Julia Stiles), la hija de un granjero, se siente intrigada por un extraño estudiante danés de intercambio, Eddie (Luke Mably), del cual se enamora y que resultará ser un príncipe danés.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP765145" />
   </programme>
-  <programme start="20261219191500 +0100" stop="20261219205500 +0100" channel="LA 1">
+  <programme start="20261219191700 +0100" stop="20261219205800 +0100" channel="LA 1">
     <title lang="es">Cosas nuestras</title>
-    <desc lang="es">Formato presentado por Ana Hinestrosa y Aitor Albizua que quiere convertirse en una cita imprescindible para los espectadores en la que encontrarán actualidad y entretenimiento de calidad. Un punto de encuentro para compartir, descubrir y entender lo que ocurre a nuestro alrededor.</desc>
+    <desc lang="es">Programa de entretenimiento para los fines de semana.</desc>
     <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4416421" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486200" />
+    <episode-num system="onscreen">T1 Ep.23</episode-num>
   </programme>
-  <programme start="20261219205500 +0100" stop="20261219212500 +0100" channel="LA 1">
+  <programme start="20261219205800 +0100" stop="20261219212600 +0100" channel="LA 1">
     <title lang="es">Telediario 2 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana. Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114180" />
   </programme>
-  <programme start="20261219212500 +0100" stop="20261219213000 +0100" channel="LA 1">
+  <programme start="20261219212600 +0100" stop="20261219213000 +0100" channel="LA 1">
     <title lang="es">Deportes 2</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921386" />
   </programme>
-  <programme start="20261219213000 +0100" stop="20261219220000 +0100" channel="LA 1">
+  <programme start="20261219213000 +0100" stop="20261219220500 +0100" channel="LA 1">
     <title lang="es">Informe Semanal</title>
-    <desc lang="es">El programa más veterano de la televisión nacional, y el más antiguo de su género en Europa, ofrece la emisión de reportajes de la actualidad internacional, nacional, social o cultural. A veces, los reportajes pueden llegar a tener hasta media hora de duración.</desc>
+    <desc lang="es">Informe Semanal, programa que emite reportajes de actualidad informativa, tanto nacional como internacional.</desc>
     <category lang="es">Información</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP4116717" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486196" />
+    <episode-num system="onscreen">T53 Ep.44</episode-num>
   </programme>
-  <programme start="20261219220000 +0100" stop="20261220022000 +0100" channel="LA 1">
+  <programme start="20261219220500 +0100" stop="20261220022000 +0100" channel="LA 1">
     <title lang="es">Malas lenguas Noche</title>
-    <desc lang="es">Jesús Cintora presenta este magacín de actualidad en su versión nocturna y de fin de semana, donde, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <desc lang="es">Magacine en directo de actualidad social y política. Echamos un vistazo a la semana.</desc>
     <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4296035" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4486202" />
+    <episode-num system="onscreen">T1 Ep.36</episode-num>
   </programme>
   <programme start="20261220022000 +0100" stop="20261220023500 +0100" channel="LA 1">
     <title lang="es">Making of Desposados</title>
@@ -1642,57 +1645,60 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4249800" />
     <episode-num system="onscreen">T15 Ep.48</episode-num>
   </programme>
-  <programme start="20261219153600 +0100" stop="20261219162500 +0100" channel="LA 2">
+  <programme start="20261219153600 +0100" stop="20261219162700 +0100" channel="LA 2">
     <title lang="es">Saber y ganar fin de semana</title>
     <desc lang="es">Programa concurso en el que seis participantes demuestran sus conocimientos y su agilidad mental. Concursantes: XAVIER MASSÓ, BELINDA NAVARRO, SANTIAGO JIMÉNEZ, JAIRO FERNÁNDEZ, MAITE VERGARA, BIEL COPONS.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4486518" />
     <episode-num system="onscreen">T16 Ep.577</episode-num>
   </programme>
-  <programme start="20261219162500 +0100" stop="20261219172000 +0100" channel="LA 2">
+  <programme start="20261219162700 +0100" stop="20261219172000 +0100" channel="LA 2">
     <title lang="es">Bandidos enmascarados</title>
     <desc lang="es">Los bandidos enmascarados tienen fama de causar problemas y travesuras, pero a pesar de su aspecto sospechoso son animales inteligentes, sociales y muy adaptables.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4287253" />
   </programme>
-  <programme start="20261219172000 +0100" stop="20261219175000 +0100" channel="LA 2">
-    <title lang="es">La carrera por la vida</title>
-    <desc lang="es">En la naturaleza abundan los ejemplos que ilustran la evolución. Documental que explora aquellos animales que se adaptan mediante pequeñas mutaciones aleatorias para competir por el alimento, el agua y el territorio. Por ejemplo, los cocodrilos o los tiburones.</desc>
+  <programme start="20261219172000 +0100" stop="20261219174900 +0100" channel="LA 2">
+    <title lang="es">La carrera por la vida: La carrera a ras de suelo: La mantis</title>
+    <desc lang="es">En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire. Los hay de todas las formas y tamaños, y son muchas las razones que explican por qué tienen tanto éxito como supervivientes.</desc>
     <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1276141" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1283752" />
   </programme>
-  <programme start="20261219175000 +0100" stop="20261219180000 +0100" channel="LA 2">
+  <programme start="20261219174900 +0100" stop="20261219180200 +0100" channel="LA 2">
     <title lang="es">Cine de barrio</title>
     <desc lang="es">El espacio invita a redescubrir grandes películas de la mano de un invitado diferente en cada sesión. Los colaboradores aportan su mirada conectando el cine con las nuevas tendencias culturales y estéticas.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4445716" />
   </programme>
-  <programme start="20261219180000 +0100" stop="20261219193000 +0100" channel="LA 2">
+  <programme start="20261219180200 +0100" stop="20261219193000 +0100" channel="LA 2">
     <title lang="es">Jenaro, el de los 14</title>
     <desc lang="es">Un clásico de Mariano Ozores protagonizado por muchos de los grandes de la comedia española de la década de 1970: Alfredo Landa, María Luisa San José, Juanjo Menéndez, Florinda Chico, Laly Soldevila, Manuel Alexandre, Alfonso del Real...</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3955687" />
   </programme>
-  <programme start="20261219193000 +0100" stop="20261219203000 +0100" channel="LA 2">
+  <programme start="20261219193000 +0100" stop="20261219202900 +0100" channel="LA 2">
     <title lang="es">Días de cine</title>
     <desc lang="es">Espacio que recoge la actualidad cinematográfica española e internacional desgranando los estrenos de la cartelera. El programa se hace eco, también, de lo que acontece en los festivales y repasa la trayectoria de actores y directores clave del séptimo arte.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4486530" />
     <episode-num system="onscreen">T37 Ep.487</episode-num>
   </programme>
-  <programme start="20261219203000 +0100" stop="20261219205500 +0100" channel="LA 2">
+  <programme start="20261219202900 +0100" stop="20261219205700 +0100" channel="LA 2">
     <title lang="es">¡Atención Obras!</title>
-    <desc lang="es">Magacín de actualidad cuyo objetivo es mostrar al espectador las líneas fundamentales de lo que está pasando en el ámbito cultural. Con una vocación divulgativa clara, el espacio presta especial atención a las artes escénicas, la música y las artes plásticas.</desc>
-    <category lang="es">Ocio y Aficiones</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP4399884" />
+    <sub-title lang="es">Carlos Hipólito</sub-title>
+    <desc lang="es">Entrevista con Carlos Hipólito por su papel en 'Largo viaje hacia la noche', en el Teatro La Abadía hasta el 3 de enero.</desc>
+    <category lang="es">Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4486540" />
+    <episode-num system="onscreen">T15</episode-num>
   </programme>
-  <programme start="20261219205500 +0100" stop="20261219213000 +0100" channel="LA 2">
+  <programme start="20261219205700 +0100" stop="20261219213200 +0100" channel="LA 2">
     <title lang="es">Cifras y letras</title>
     <desc lang="es">Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.</desc>
     <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4397167" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4295052" />
+    <episode-num system="onscreen">T3 Ep.162</episode-num>
   </programme>
-  <programme start="20261219213000 +0100" stop="20261219220500 +0100" channel="LA 2">
+  <programme start="20261219213200 +0100" stop="20261219220500 +0100" channel="LA 2">
     <title lang="es">Malas lenguas Noche</title>
     <desc lang="es">Magacine en directo de actualidad social y política. Echamos un vistazo a la semana.</desc>
     <category lang="es">Entretenimiento</category>
@@ -2059,7 +2065,7 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P971818" />
   </programme>
-  <programme start="20261219095800 +0100" stop="20261219125400 +0100" channel="Antena 3">
+  <programme start="20261219095800 +0100" stop="20261219125300 +0100" channel="Antena 3">
     <title lang="es">La Voz</title>
     <sub-title lang="es">Semifinal</sub-title>
     <desc lang="es">Diez talents se suben al escenario, pero solo cinco de ellos pasarán a la Gran Final del programa. Álex Ubago y Álvaro de Luna son los invitados especiales de esta última semifinal.</desc>
@@ -2067,7 +2073,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4467835" />
     <episode-num system="onscreen">T8</episode-num>
   </programme>
-  <programme start="20261219125400 +0100" stop="20261219132300 +0100" channel="Antena 3">
+  <programme start="20261219125300 +0100" stop="20261219132300 +0100" channel="Antena 3">
     <title lang="es">Cocina abierta de Karlos Arguiñano</title>
     <desc lang="es">A través de las redes sociales también estará en contacto con sus seguidores para conocer, de primera mano, lo que les gusta comer y cocinar. Otra novedad para esta temporada la protagoniza Ainhoa Sánchez, que además de dar la información nutricional, se encargará de preparar la ''ensalada del día'', complementando de forma equilibrada el plato que cocinará Karlos. Un día a la semana, Eva Arguiñano enseñará como preparar sus ricos postres. Quien también seguirá aportando su maestría en los fogones es Martin Berasategui, que nos acercará la alta gastronomía con elaboraciones exquisitas y novedosas. Joseba Arguiñano, hijo de Karlos, acudirá al programa para preparar platos fáciles, para los que les gusta comer bien y tienen poco tiempo para cocinar.</desc>
     <category lang="es">Ocio y Aficiones</category>
@@ -2086,13 +2092,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4474155" />
     <episode-num system="onscreen">T2026 Ep.4603</episode-num>
   </programme>
-  <programme start="20261219145900 +0100" stop="20261219154500 +0100" channel="Antena 3">
+  <programme start="20261219145900 +0100" stop="20261219153400 +0100" channel="Antena 3">
     <title lang="es">Antena 3 Noticias mediodía</title>
     <desc lang="es">Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P758477" />
   </programme>
-  <programme start="20261219154500 +0100" stop="20261219155000 +0100" channel="Antena 3">
+  <programme start="20261219153400 +0100" stop="20261219155000 +0100" channel="Antena 3">
     <title lang="es">Deportes fin de semana</title>
     <desc lang="es">Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.</desc>
     <category lang="es">Información</category>
@@ -2105,31 +2111,31 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4474133" />
     <episode-num system="onscreen">T1 Ep.360</episode-num>
   </programme>
-  <programme start="20261219155500 +0100" stop="20261219160000 +0100" channel="Antena 3">
+  <programme start="20261219155500 +0100" stop="20261219155900 +0100" channel="Antena 3">
     <title lang="es">Tu tiempo fin de semana</title>
     <desc lang="es">Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1105325" />
   </programme>
-  <programme start="20261219160000 +0100" stop="20261219174500 +0100" channel="Antena 3">
+  <programme start="20261219155900 +0100" stop="20261219174900 +0100" channel="Antena 3">
     <title lang="es">La verdad sobre mi padre</title>
     <desc lang="es">Martin Macneill es un reputado médico y padre de familia numerosa. Cuando su mujer intuye que le está siendo infiel, decide hacerse un operación de cirugía estética para volver a seducirle.</desc>
     <category lang="es">Cine para televisión</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P2037924" />
   </programme>
-  <programme start="20261219174500 +0100" stop="20261219192000 +0100" channel="Antena 3">
+  <programme start="20261219174900 +0100" stop="20261219192800 +0100" channel="Antena 3">
     <title lang="es">Cuando sea mayor, yo te mataré</title>
     <desc lang="es">24 años después del asesinato de su madre, Jeanne reconoce al hombre que la mató.  Se trata de un reputado doctor con un historial intachable que niega tajantemente tal acusación.</desc>
     <category lang="es">Cine para televisión</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1759282" />
   </programme>
-  <programme start="20261219192000 +0100" stop="20261219210000 +0100" channel="Antena 3">
+  <programme start="20261219192800 +0100" stop="20261219205900 +0100" channel="Antena 3">
     <title lang="es">Amor y Sunshine</title>
     <desc lang="es">Ally ha estado cuidando a Sunshine, un perro militar retirado, mientras se recupera de una ruptura. Pero las chispas vuelven a volar cuando el militar, Jake Terry, regresa para reclamar el perro.</desc>
     <category lang="es">Cine para televisión</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1750165" />
   </programme>
-  <programme start="20261219210000 +0100" stop="20261219214500 +0100" channel="Antena 3">
+  <programme start="20261219205900 +0100" stop="20261219214500 +0100" channel="Antena 3">
     <title lang="es">Antena 3 Noticias noche</title>
     <desc lang="es">Edición vespertina del fin de semana de Antena 3 que sigue la estructura de los informativos diarios de la cadena. Matías Prats y Mónica Carrillo se encargan de presentar las diversas ediciones del fin de semana.</desc>
     <category lang="es">Información</category>
@@ -2472,38 +2478,38 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261219154000 +0100" stop="20261219180500 +0100" channel="Cuatro">
+  <programme start="20261219154000 +0100" stop="20261219181000 +0100" channel="Cuatro">
     <title lang="es">Cine</title>
   </programme>
-  <programme start="20261219180500 +0100" stop="20261219200000 +0100" channel="Cuatro">
+  <programme start="20261219181000 +0100" stop="20261219195900 +0100" channel="Cuatro">
     <title lang="es">Cine</title>
   </programme>
-  <programme start="20261219200000 +0100" stop="20261219205000 +0100" channel="Cuatro">
+  <programme start="20261219195900 +0100" stop="20261219205300 +0100" channel="Cuatro">
     <title lang="es">Noticias Cuatro fin de semana</title>
     <desc lang="es">Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3890353" />
   </programme>
-  <programme start="20261219205000 +0100" stop="20261219210500 +0100" channel="Cuatro">
+  <programme start="20261219205300 +0100" stop="20261219210600 +0100" channel="Cuatro">
     <title lang="es">ElDesmarque de Cuatro noche fin de semana</title>
     <desc lang="es">Espacio conducido por Matías Prats Jr. que analiza los temas más relevantes de la actualidad futbolística y de otros deportes en una mesa de especialistas en información deportiva. Además, ''El Desmarque de Cuatro'' ofrece imágenes curiosas del universo deportivo.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4375040" />
   </programme>
-  <programme start="20261219210500 +0100" stop="20261219211500 +0100" channel="Cuatro">
+  <programme start="20261219210600 +0100" stop="20261219211600 +0100" channel="Cuatro">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261219211500 +0100" stop="20261219220000 +0100" channel="Cuatro">
+  <programme start="20261219211600 +0100" stop="20261219220800 +0100" channel="Cuatro">
     <title lang="es">Lo sabe, no lo sabe</title>
     <desc lang="es">Xuso Jones recorre la geografía española para hacer participar a la ciudadanía en un concurso de preguntas, en el que pueden ganar hasta 50.000 euros.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4484275" />
     <episode-num system="onscreen">T8 Ep.16</episode-num>
   </programme>
-  <programme start="20261219220000 +0100" stop="20261219235500 +0100" channel="Cuatro">
+  <programme start="20261219220800 +0100" stop="20261219235500 +0100" channel="Cuatro">
     <title lang="es">65</title>
     <desc lang="es">Adam Driver tiene que sobrevivir a un viaje en el tiempo y a un territorio hostil plagado de peligrosas criaturas prehistóricas, en esta épica lucha en la que se mezcla el suspense con la ciencia ficción.</desc>
     <category lang="es">Cine</category>
@@ -2731,32 +2737,32 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261219155900 +0100" stop="20261219210000 +0100" channel="Telecinco">
+  <programme start="20261219155900 +0100" stop="20261219205900 +0100" channel="Telecinco">
     <title lang="es">Fiesta</title>
     <desc lang="es">Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4484424" />
     <episode-num system="onscreen">T7 Ep.43</episode-num>
   </programme>
-  <programme start="20261219210000 +0100" stop="20261219213000 +0100" channel="Telecinco">
+  <programme start="20261219205900 +0100" stop="20261219213300 +0100" channel="Telecinco">
     <title lang="es">Informativos Telecinco Fin de Semana</title>
     <desc lang="es">Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P756592" />
   </programme>
-  <programme start="20261219213000 +0100" stop="20261219214500 +0100" channel="Telecinco">
+  <programme start="20261219213300 +0100" stop="20261219214500 +0100" channel="Telecinco">
     <title lang="es">ElDesmarque Telecinco Fin de Semana Noche</title>
     <desc lang="es">El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4208553" />
   </programme>
-  <programme start="20261219214500 +0100" stop="20261219220000 +0100" channel="Telecinco">
+  <programme start="20261219214500 +0100" stop="20261219220300 +0100" channel="Telecinco">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261219220000 +0100" stop="20261220000500 +0100" channel="Telecinco">
+  <programme start="20261219220300 +0100" stop="20261220000500 +0100" channel="Telecinco">
     <title lang="es">Cualquiera menos tú</title>
     <desc lang="es">A Sydney Sweeney ("Euphoria") y a Glen Powell ("Top Gun: Maverick") les toca fingir ser la pareja perfecta en esta divertidísima comedia romántica digna heredera de los grandes títulos de este género de la década de 1990. Dirigida por el especialista en 'romcom' Will Gluck ("Rumores y mentiras", "Con derecho a roce") "Cualquiera menos tú" es la gran sorpresa de taquilla de 2024.</desc>
     <category lang="es">Cine</category>
@@ -3017,25 +3023,25 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4473070" />
     <episode-num system="onscreen">T6 Ep.265</episode-num>
   </programme>
-  <programme start="20261219200000 +0100" stop="20261219210000 +0100" channel="La Sexta">
+  <programme start="20261219200000 +0100" stop="20261219205900 +0100" channel="La Sexta">
     <title lang="es">laSexta Noticias Fin de Semana</title>
     <desc lang="es">Informativo que resume lo más destacado del día de la mano de Ana Cuesta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP1105279" />
   </programme>
-  <programme start="20261219210000 +0100" stop="20261219211000 +0100" channel="La Sexta">
+  <programme start="20261219205900 +0100" stop="20261219211400 +0100" channel="La Sexta">
     <title lang="es">laSexta Deportes Fin de Semana</title>
     <desc lang="es">Un espacio que recoge toda la actualidad deportiva de cada jornada. El programa, presentado porÓscar Rincón, ofrece la más completa información del fútbol, el mejor baloncesto nacional e internacional y la Fórmula 1.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP1105293" />
   </programme>
-  <programme start="20261219211000 +0100" stop="20261219213500 +0100" channel="La Sexta">
+  <programme start="20261219211400 +0100" stop="20261219211700 +0100" channel="La Sexta">
     <title lang="es">laSexta Meteo</title>
     <desc lang="es">Tras el informativo, ''laSexta Meteo'' ofrecerá al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente de nuestro planeta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP985259" />
   </programme>
-  <programme start="20261219213500 +0100" stop="20261220022000 +0100" channel="La Sexta">
+  <programme start="20261219211700 +0100" stop="20261220022000 +0100" channel="La Sexta">
     <title lang="es">laSexta Xplica</title>
     <desc lang="es">laSexta Xplica.</desc>
     <category lang="es">Información</category>
@@ -3458,13 +3464,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4488156" />
     <episode-num system="onscreen">T26/27</episode-num>
   </programme>
-  <programme start="20261219182000 +0100" stop="20261219203000 +0100" channel="Movistar Plus">
+  <programme start="20261219182000 +0100" stop="20261219202900 +0100" channel="Movistar Plus">
     <title lang="es">Premier League: Liverpool - Tottenham</title>
     <desc lang="es">Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar partidos pero cada vez muestra más solidez.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4500124" />
   </programme>
-  <programme start="20261219203000 +0100" stop="20261219205900 +0100" channel="Movistar Plus">
+  <programme start="20261219202900 +0100" stop="20261219205900 +0100" channel="Movistar Plus">
     <title lang="es">DeportePlus Sábado</title>
     <sub-title lang="es">12/12/2026 Tramo 2</sub-title>
     <desc lang="es">De la mano de Iñaki Aguirregabiria, el programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.</desc>
@@ -12221,25 +12227,25 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4336163" />
   </programme>
-  <programme start="20261219192100 +0100" stop="20261219212900 +0100" channel="M+ Vamos">
+  <programme start="20261219192100 +0100" stop="20261219212700 +0100" channel="M+ Vamos">
     <title lang="es">Liga Endesa: Unicaja - Joventut</title>
     <desc lang="es">La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas. Los ocho mejores equipos pelean por el título en unos exigentes playoffs. El Valencia Basket defiende corona.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520974" />
   </programme>
-  <programme start="20261219212900 +0100" stop="20261219232000 +0100" channel="M+ Vamos">
+  <programme start="20261219212700 +0100" stop="20261219232000 +0100" channel="M+ Vamos">
     <title lang="es">Lomu</title>
     <desc lang="es">Jonah Lomu fue la primera superestrella global del rugby. Este retrato íntimo del legendario jugador neozelandés recorre su infancia en Tonga, su meteórico ascenso a la fama y las complejas dificultades personales y de salud que enfrentó en la cima del deporte mundial.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4501845" />
   </programme>
-  <programme start="20261219232000 +0100" stop="20261220014500 +0100" channel="M+ Vamos">
+  <programme start="20261219232000 +0100" stop="20261220014400 +0100" channel="M+ Vamos">
     <title lang="es">Liga Argentina. Torneo Clausura: River Plate - Belgrano</title>
     <desc lang="es">El Trofeo de Campeones es el cierre oficial de la temporada del fútbol argentino. Los vencedores del Apertura y del Clausura se enfrentan a partido único para poner el broche de oro a sus respectivas temporadas. En esta ocasión, Belgrano se mide con River Plate.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4525990" />
   </programme>
-  <programme start="20261220014500 +0100" stop="20261220031500 +0100" channel="M+ Vamos">
+  <programme start="20261220014400 +0100" stop="20261220031500 +0100" channel="M+ Vamos">
     <title lang="es">DeportePlus</title>
     <sub-title lang="es">19/12/2026</sub-title>
     <desc lang="es">El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.</desc>
@@ -22330,36 +22336,36 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2731391V4421648" />
   </programme>
-  <programme start="20261219185500 +0100" stop="20261219211300 +0100" channel="M+ Vamos 2">
+  <programme start="20261219185500 +0100" stop="20261219210400 +0100" channel="M+ Vamos 2">
     <title lang="es">LF Endesa: Impulso 360 Estepona - Mirai Euskotren</title>
     <desc lang="es">Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4524541" />
   </programme>
-  <programme start="20261219211300 +0100" stop="20261219230200 +0100" channel="M+ Vamos 2">
+  <programme start="20261219210400 +0100" stop="20261219225900 +0100" channel="M+ Vamos 2">
     <title lang="es">Premier League: Liverpool - Tottenham</title>
     <desc lang="es">Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar partidos pero cada vez muestra más solidez.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4500124" />
   </programme>
-  <programme start="20261219230200 +0100" stop="20261220000200 +0100" channel="M+ Vamos 2">
+  <programme start="20261219225900 +0100" stop="20261219235900 +0100" channel="M+ Vamos 2">
     <title lang="es">Rexach. Correr es de cobardes</title>
     <desc lang="es">Carles Rexach, exjugador y entrenador del FC Barcelona, es una de las figuras más influyentes del club, pero su historia ha permanecido en las sombras… hasta ahora.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4502181" />
   </programme>
-  <programme start="20261220000200 +0100" stop="20261220011200 +0100" channel="M+ Vamos 2">
+  <programme start="20261219235900 +0100" stop="20261220010900 +0100" channel="M+ Vamos 2">
     <title lang="es">¡Qué suerte hemos tenido!</title>
     <desc lang="es">Un reportaje especial que, de la mano de las personas que más cerca han estado de Rafa Nadal, echa la vista atrás para recordar la carrera inolvidable de un deportista irrepetible. Los mejores golpes y las victorias más épicas del mejor deportista español de todos los tiempos. El dueño de un legado que trasciende al deporte y que en el momento de su retirada nos hace pensar que ¡qué suerte hemos tenido! de haberlo disfrutado.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4319836" />
   </programme>
-  <programme start="20261220011200 +0100" stop="20261220090500 +0100" channel="M+ Vamos 2">
+  <programme start="20261220010900 +0100" stop="20261220090600 +0100" channel="M+ Vamos 2">
     <title lang="es">M+ Vamos 2</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2422799V4170763" />
   </programme>
-  <programme start="20261220090500 +0100" stop="20261220105500 +0100" channel="M+ Vamos 2">
+  <programme start="20261220090600 +0100" stop="20261220105500 +0100" channel="M+ Vamos 2">
     <title lang="es">Liga Saudí: Al Hilal - Abha</title>
     <desc lang="es">La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.</desc>
     <category lang="es">Deportes</category>
@@ -22685,7 +22691,7 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491131" />
   </programme>
-  <programme start="20261219154500 +0100" stop="20261219160900 +0100" channel="M+ LALIGA">
+  <programme start="20261219154500 +0100" stop="20261219160500 +0100" channel="M+ LALIGA">
     <title lang="es">La Casa del Fútbol Previa</title>
     <sub-title lang="es">Valencia CF - RCD Espanyol de Barcelona</sub-title>
     <desc lang="es">Previa Liga Española. 1ª División.</desc>
@@ -22693,13 +22699,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4495671" />
     <episode-num system="onscreen">T26/27</episode-num>
   </programme>
-  <programme start="20261219160900 +0100" stop="20261219181400 +0100" channel="M+ LALIGA">
+  <programme start="20261219160500 +0100" stop="20261219182100 +0100" channel="M+ LALIGA">
     <title lang="es">LALIGA EA SPORTS: Valencia CF - RCD Espanyol de Barcelona</title>
     <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491161" />
   </programme>
-  <programme start="20261219181400 +0100" stop="20261219185100 +0100" channel="M+ LALIGA">
+  <programme start="20261219182100 +0100" stop="20261219184600 +0100" channel="M+ LALIGA">
     <title lang="es">La Casa del Fútbol Post</title>
     <sub-title lang="es">Valencia CF - RCD Espanyol de Barcelona</sub-title>
     <desc lang="es">Postpartido Liga.</desc>
@@ -22707,7 +22713,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4502856" />
     <episode-num system="onscreen">T26/27</episode-num>
   </programme>
-  <programme start="20261219185100 +0100" stop="20261219194900 +0100" channel="M+ LALIGA">
+  <programme start="20261219184600 +0100" stop="20261219194200 +0100" channel="M+ LALIGA">
     <title lang="es">Universo Valdano</title>
     <sub-title lang="es">Mikel Merino</sub-title>
     <desc lang="es">Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.</desc>
@@ -22715,7 +22721,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4523354" />
     <episode-num system="onscreen">T10</episode-num>
   </programme>
-  <programme start="20261219194900 +0100" stop="20261219200000 +0100" channel="M+ LALIGA">
+  <programme start="20261219194200 +0100" stop="20261219195100 +0100" channel="M+ LALIGA">
     <title lang="es">42 Legados</title>
     <sub-title lang="es">Nuestro Norte: Racing</sub-title>
     <desc lang="es">42 Legados.</desc>
@@ -22723,7 +22729,15 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2542154V4227099" />
     <episode-num system="onscreen">T1</episode-num>
   </programme>
-  <programme start="20261219200000 +0100" stop="20261219205000 +0100" channel="M+ LALIGA">
+  <programme start="20261219195100 +0100" stop="20261219200000 +0100" channel="M+ LALIGA">
+    <title lang="es">42 Legados</title>
+    <sub-title lang="es">La Llamada: Betis</sub-title>
+    <desc lang="es">42 Legados.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2542158V4227098" />
+    <episode-num system="onscreen">T1</episode-num>
+  </programme>
+  <programme start="20261219200000 +0100" stop="20261219204900 +0100" channel="M+ LALIGA">
     <title lang="es">La Casa del Fútbol Previa</title>
     <sub-title lang="es">FC Barcelona - Real Sociedad</sub-title>
     <desc lang="es">Previa Liga Española. 1ª División.</desc>
@@ -22731,13 +22745,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4495671" />
     <episode-num system="onscreen">T26/27</episode-num>
   </programme>
-  <programme start="20261219205000 +0100" stop="20261219230000 +0100" channel="M+ LALIGA">
+  <programme start="20261219204900 +0100" stop="20261219225900 +0100" channel="M+ LALIGA">
     <title lang="es">LALIGA EA SPORTS: FC Barcelona - Real Sociedad</title>
     <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491113" />
   </programme>
-  <programme start="20261219230000 +0100" stop="20261220001500 +0100" channel="M+ LALIGA">
+  <programme start="20261219225900 +0100" stop="20261220001400 +0100" channel="M+ LALIGA">
     <title lang="es">DeportePlus</title>
     <sub-title lang="es">19/12/2026</sub-title>
     <desc lang="es">El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.</desc>
@@ -22745,7 +22759,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4488245" />
     <episode-num system="onscreen">T26/27</episode-num>
   </programme>
-  <programme start="20261220001500 +0100" stop="20261220013000 +0100" channel="M+ LALIGA">
+  <programme start="20261220001400 +0100" stop="20261220012900 +0100" channel="M+ LALIGA">
     <title lang="es">El fútbol según Raúl</title>
     <sub-title lang="es">Ese Cádiz, oé</sub-title>
     <desc lang="es">Capta la esencia de la Tacita de Plata y de su gente tratando el fútbol (y lo que no es el fútbol: carnaval, guasa, arte) a través de bloques generacionales (el Cádiz de los ascensos de los 70 de Baena, el de los 80 de Mágico y Mejías, el de los 90 de Kiko, Mami y Arteaga que siempre se salvaba en la última jornada, y así hasta el Cádiz de Cervera del último ascenso) y personajes (Rovira, Macarty, Manolo Santander). Es un recorrido por sus hitos futbolísticos y sus gentes para descubrir por qué el Cádiz y Cádiz son tan especiales.</desc>
@@ -22753,7 +22767,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3928103" />
     <episode-num system="onscreen">T2</episode-num>
   </programme>
-  <programme start="20261220013000 +0100" stop="20261220022000 +0100" channel="M+ LALIGA">
+  <programme start="20261220012900 +0100" stop="20261220022000 +0100" channel="M+ LALIGA">
     <title lang="es">Universo Valdano</title>
     <sub-title lang="es">Benzema</sub-title>
     <desc lang="es">Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.</desc>
@@ -22767,13 +22781,13 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491161" />
   </programme>
-  <programme start="20261220042000 +0100" stop="20261220052500 +0100" channel="M+ LALIGA">
+  <programme start="20261220042000 +0100" stop="20261220052400 +0100" channel="M+ LALIGA">
     <title lang="es">Informe Plus+. Pepe Reina: La última parada</title>
     <desc lang="es">José Manuel Reina es una leyenda inabarcable del fútbol español. Con más de mil partidos jugados y a los 42 años, Pepe ha decidido dejarlo. Se pueden recordar sus cualidades y su personalidad, su continuidad en la selección, su carisma en las celebraciones, la forma en que le reverencian en Villarreal, Nápoles o Liverpool. Pero lo que sobresale al mirar atrás es su liderazgo, su capacidad de hacer grupo y la devoción con la que hablan de él los que fueron sus compañeros. Lo que queda es Pepe Reina, la persona.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4386075" />
   </programme>
-  <programme start="20261220052500 +0100" stop="20261220072500 +0100" channel="M+ LALIGA">
+  <programme start="20261220052400 +0100" stop="20261220072500 +0100" channel="M+ LALIGA">
     <title lang="es">LALIGA EA SPORTS: FC Barcelona - Real Sociedad</title>
     <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
     <category lang="es">Deportes</category>
@@ -23966,112 +23980,109 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4503389" />
     <episode-num system="onscreen">T26/27 Ep.13</episode-num>
   </programme>
-  <programme start="20261219170200 +0100" stop="20261219180000 +0100" channel="M+ Deportes">
+  <programme start="20261219170200 +0100" stop="20261219180400 +0100" channel="M+ Deportes">
     <title lang="es">OXER Hípica</title>
     <sub-title lang="es">Highlights Liga RFHE. Resumen de temporada Liga Nacional</sub-title>
     <desc lang="es">La Liga Nacional de Saltos de la RFHE afronta en 2026 su cuarta temporada consolidada como el gran circuito del salto de obstáculos en España. Integrada por concursos nacionales de máxima categoría (CSN5*), la Liga reúne a los mejores binomios del panorama nacional en un calendario común que reparte premios propios en cada sede y culmina con una clasificación final que reconoce la regularidad y la excelencia deportiva.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4107606" />
   </programme>
-  <programme start="20261219180000 +0100" stop="20261219195900 +0100" channel="M+ Deportes">
+  <programme start="20261219180400 +0100" stop="20261219214800 +0100" channel="M+ Deportes">
     <title lang="es">NCAA Football Bowl Games: Iowa - Tennessee</title>
     <desc lang="es">Los mejores partidos de fútbol americano universitario incluidas las Bowls más destacadas y las semifinales por el Campeonato Nacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526509" />
   </programme>
-  <programme start="20261219195900 +0100" stop="20261219203000 +0100" channel="M+ Deportes">
+  <programme start="20261219214800 +0100" stop="20261219221900 +0100" channel="M+ Deportes">
     <title lang="es">World of free sports</title>
     <desc lang="es">El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4022933" />
     <episode-num system="onscreen">T49</episode-num>
   </programme>
-  <programme start="20261219203000 +0100" stop="20261219212900 +0100" channel="M+ Deportes">
+  <programme start="20261219221900 +0100" stop="20261219231800 +0100" channel="M+ Deportes">
     <title lang="es">Highlights ATP</title>
     <sub-title lang="es">ATP Season Review</sub-title>
     <desc lang="es">Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2735990V4229001" />
   </programme>
-  <programme start="20261219212900 +0100" stop="20261219214400 +0100" channel="M+ Deportes">
+  <programme start="20261219231800 +0100" stop="20261219233400 +0100" channel="M+ Deportes">
     <title lang="es">VKS</title>
     <desc lang="es">Las mejores imágenes de los eventos deportivos nacionales e internacionales, entrevistas y seguimientos a los atletas del momento. Actualidad, dinamismo, fuerza y sobre todo, deportividad.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3359249" />
     <episode-num system="onscreen">T270</episode-num>
   </programme>
-  <programme start="20261219214400 +0100" stop="20261219222000 +0100" channel="M+ Deportes">
+  <programme start="20261219233400 +0100" stop="20261220000900 +0100" channel="M+ Deportes">
     <title lang="es">Eurofighters</title>
     <desc lang="es">Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que sucede en todas las canchas de Europa.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4503389" />
     <episode-num system="onscreen">T26/27 Ep.13</episode-num>
   </programme>
-  <programme start="20261219222000 +0100" stop="20261219223900 +0100" channel="M+ Deportes">
+  <programme start="20261220000900 +0100" stop="20261220002900 +0100" channel="M+ Deportes">
     <title lang="es">En estado puro</title>
     <desc lang="es">Únete a nosotros en un emocionante viaje a través de los deportes de acción y el turismo de aventura. En nuestro programa, los amantes de los deportes extremos y la naturaleza explorarán nuevos destinos de la mano de los mejores expertos en cada disciplina. Te mantendremos informado sobre las mejores competiciones nacionales e internacionales, descubrirás las últimas novedades en equipamiento deportivo, recibirás consejos de entrenamiento y te inspirarás con historias de profesionales del sector.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2730553V4216907" />
     <episode-num system="onscreen">T32</episode-num>
   </programme>
-  <programme start="20261219223900 +0100" stop="20261219230500 +0100" channel="M+ Deportes">
-    <title lang="es">Vela Panorama</title>
-    <sub-title lang="es">Palamós Christmas Race 50 Aniversario</sub-title>
-    <desc lang="es">Las mejores competiciones vinculadas a la vela y el mar.</desc>
+  <programme start="20261220002900 +0100" stop="20261220005400 +0100" channel="M+ Deportes">
+    <title lang="es">Mallorca 312</title>
+    <desc lang="es">Mallorca 312.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2724424V4314745" />
   </programme>
-  <programme start="20261219230500 +0100" stop="20261220010000 +0100" channel="M+ Deportes">
+  <programme start="20261220005400 +0100" stop="20261220024200 +0100" channel="M+ Deportes">
     <title lang="es">LF Endesa: Impulso 360 Estepona - Mirai Euskotren</title>
     <desc lang="es">Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4524541" />
   </programme>
-  <programme start="20261220010000 +0100" stop="20261220030500 +0100" channel="M+ Deportes">
-    <title lang="es">NCAA Football Bowl Games: Iowa - Tennessee</title>
-    <desc lang="es">Los mejores partidos de fútbol americano universitario incluidas las Bowls más destacadas y las semifinales por el Campeonato Nacional.</desc>
+  <programme start="20261220024200 +0100" stop="20261220030100 +0100" channel="M+ Deportes">
+    <title lang="es">Ibiza Trail Maratón</title>
+    <desc lang="es">Ibiza Trai Maratón.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526509" />
   </programme>
-  <programme start="20261220030500 +0100" stop="20261220045000 +0100" channel="M+ Deportes">
+  <programme start="20261220030100 +0100" stop="20261220032300 +0100" channel="M+ Deportes">
+    <title lang="es">En estado puro</title>
+    <desc lang="es">Únete a nosotros en un emocionante viaje a través de los deportes de acción y el turismo de aventura. En nuestro programa, los amantes de los deportes extremos y la naturaleza explorarán nuevos destinos de la mano de los mejores expertos en cada disciplina. Te mantendremos informado sobre las mejores competiciones nacionales e internacionales, descubrirás las últimas novedades en equipamiento deportivo, recibirás consejos de entrenamiento y te inspirarás con historias de profesionales del sector.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2730553V4216907" />
+    <episode-num system="onscreen">T32</episode-num>
+  </programme>
+  <programme start="20261220032300 +0100" stop="20261220051600 +0100" channel="M+ Deportes">
     <title lang="es">The Gallagher PREM Rugby: Leicester Tigers - Sale Sharks</title>
     <desc lang="es">Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4522944" />
   </programme>
-  <programme start="20261220045000 +0100" stop="20261220052000 +0100" channel="M+ Deportes">
+  <programme start="20261220051600 +0100" stop="20261220054600 +0100" channel="M+ Deportes">
     <title lang="es">World of free sports</title>
     <desc lang="es">El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4022933" />
     <episode-num system="onscreen">T49</episode-num>
   </programme>
-  <programme start="20261220052000 +0100" stop="20261220061500 +0100" channel="M+ Deportes">
+  <programme start="20261220054600 +0100" stop="20261220064100 +0100" channel="M+ Deportes">
     <title lang="es">Informe Plus+. Andrea Fuentes, locura artística</title>
     <desc lang="es">Andrea Fuentes ha sido uno de los nombres del deporte español en 2025. Pero su historia va mucho más allá, desde sus años de nadadora a las órdenes de Anna Tarrés a su medalla de plata con Estados Unidos, digna de un guion de Hollywood. Con una personalidad y un método únicos, la actual seleccionadora de natación artística plantea una visión del deporte de élite rompedora y llena de carisma, mientras en lo personal rebosa humanidad y emoción.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4448172" />
   </programme>
-  <programme start="20261220061500 +0100" stop="20261220071500 +0100" channel="M+ Deportes">
+  <programme start="20261220064100 +0100" stop="20261220074100 +0100" channel="M+ Deportes">
     <title lang="es">Highlights ATP</title>
     <sub-title lang="es">ATP Season Review</sub-title>
     <desc lang="es">Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2735990V4229001" />
   </programme>
-  <programme start="20261220071500 +0100" stop="20261220073200 +0100" channel="M+ Deportes">
+  <programme start="20261220074100 +0100" stop="20261220080000 +0100" channel="M+ Deportes">
     <title lang="es">En estado puro</title>
     <desc lang="es">Únete a nosotros en un emocionante viaje a través de los deportes de acción y el turismo de aventura. En nuestro programa, los amantes de los deportes extremos y la naturaleza explorarán nuevos destinos de la mano de los mejores expertos en cada disciplina. Te mantendremos informado sobre las mejores competiciones nacionales e internacionales, descubrirás las últimas novedades en equipamiento deportivo, recibirás consejos de entrenamiento y te inspirarás con historias de profesionales del sector.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2730553V4216907" />
     <episode-num system="onscreen">T32</episode-num>
-  </programme>
-  <programme start="20261220073200 +0100" stop="20261220080000 +0100" channel="M+ Deportes">
-    <title lang="es">Vela Panorama</title>
-    <sub-title lang="es">Palamós Christmas Race 50 Aniversario</sub-title>
-    <desc lang="es">Las mejores competiciones vinculadas a la vela y el mar.</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2724424V4314745" />
   </programme>
   <programme start="20261220080000 +0100" stop="20261220083000 +0100" channel="M+ Deportes">
     <title lang="es">Eurofighters</title>
@@ -24240,26 +24251,26 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1853457V1621457" />
   </programme>
-  <programme start="20261219170000 +0100" stop="20261219220000 +0100" channel="M+ Deportes 3">
+  <programme start="20261219170000 +0100" stop="20261219230000 +0100" channel="M+ Deportes 3">
     <title lang="es">Professional Fighters League: Velada completa Lyon</title>
     <desc lang="es">Las World Series of Fighting son una promotora de artes marciales mixtas auspiciada por la NBC. La velada 35 se celebra en el Turning Stone Resort Casino de Verona, en Nueva York. Destacan los combates entre Ivanov y Jordan; Palmer vs Harrison; o Magomedov vs Frelow.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4525985" />
   </programme>
-  <programme start="20261219220000 +0100" stop="20261220060000 +0100" channel="M+ Deportes 3">
+  <programme start="20261219230000 +0100" stop="20261220070000 +0100" channel="M+ Deportes 3">
     <title lang="es">M+ Deportes 3</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1853457V1621457" />
   </programme>
-  <programme start="20261220060000 +0100" stop="20261220080000 +0100" channel="M+ Deportes 3">
+  <programme start="20261220070000 +0100" stop="20261220090000 +0100" channel="M+ Deportes 3">
     <title lang="es">M+ Deportes 3</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1853457V1621457" />
   </programme>
-  <programme start="20261220080000 +0100" stop="20261220200000 +0100" channel="M+ Deportes 3">
+  <programme start="20261220090000 +0100" stop="20261220210000 +0100" channel="M+ Deportes 3">
     <title lang="es">M+ Deportes 3</title>
   </programme>
-  <programme start="20261220200000 +0100" stop="20261221000000 +0100" channel="M+ Deportes 3">
+  <programme start="20261220210000 +0100" stop="20261221000000 +0100" channel="M+ Deportes 3">
     <title lang="es">M+ Deportes 3</title>
   </programme>
   <programme start="20261219061900 +0100" stop="20261219080000 +0100" channel="M+ Baloncesto">
@@ -25026,63 +25037,63 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486198" />
     <episode-num system="onscreen">T4 Ep.299</episode-num>
   </programme>
-  <programme start="20261219145400 +0100" stop="20261219154500 +0100" channel="DAZN MotoGP">
+  <programme start="20261219145400 +0100" stop="20261219154200 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114179" />
   </programme>
-  <programme start="20261219154500 +0100" stop="20261219155000 +0100" channel="DAZN MotoGP">
+  <programme start="20261219154200 +0100" stop="20261219154900 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261219155000 +0100" stop="20261219155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261219154900 +0100" stop="20261219155400 +0100" channel="DAZN MotoGP">
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP518464" />
   </programme>
-  <programme start="20261219155500 +0100" stop="20261219173000 +0100" channel="DAZN MotoGP">
+  <programme start="20261219155400 +0100" stop="20261219173000 +0100" channel="DAZN MotoGP">
     <title lang="es">La madre del novio</title>
     <desc lang="es">Charlotte y Kevin son el uno para el otro y planean pasar el resto de sus vidas juntos. Pero antes de la boda, Charlotte tiene que conocer a la madre de Kevin, Viola, una egocéntrica estrella de la televisión a quien la cadena acaba de 'retirar' para dar paso a nuevos rostros.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP549968" />
   </programme>
-  <programme start="20261219173000 +0100" stop="20261219191500 +0100" channel="DAZN MotoGP">
+  <programme start="20261219173000 +0100" stop="20261219191700 +0100" channel="DAZN MotoGP">
     <title lang="es">El Príncipe y yo</title>
     <desc lang="es">Esta entretenida comedia romántica, basada en hechos reales, fue dirigida por Martha Coolidge. En una universidad de Wisconsin, Paige Morgan (Julia Stiles), la hija de un granjero, se siente intrigada por un extraño estudiante danés de intercambio, Eddie (Luke Mably), del cual se enamora y que resultará ser un príncipe danés.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP765145" />
   </programme>
-  <programme start="20261219191500 +0100" stop="20261219205500 +0100" channel="DAZN MotoGP">
+  <programme start="20261219191700 +0100" stop="20261219205800 +0100" channel="DAZN MotoGP">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Programa de entretenimiento para los fines de semana.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486200" />
     <episode-num system="onscreen">T1 Ep.23</episode-num>
   </programme>
-  <programme start="20261219205500 +0100" stop="20261219212500 +0100" channel="DAZN MotoGP">
+  <programme start="20261219205800 +0100" stop="20261219212600 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 2 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana. Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114180" />
   </programme>
-  <programme start="20261219212500 +0100" stop="20261219213000 +0100" channel="DAZN MotoGP">
+  <programme start="20261219212600 +0100" stop="20261219213000 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 2</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921386" />
   </programme>
-  <programme start="20261219213000 +0100" stop="20261219220000 +0100" channel="DAZN MotoGP">
+  <programme start="20261219213000 +0100" stop="20261219220500 +0100" channel="DAZN MotoGP">
     <title lang="es">Informe Semanal</title>
     <desc lang="es">Informe Semanal, programa que emite reportajes de actualidad informativa, tanto nacional como internacional.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486196" />
     <episode-num system="onscreen">T53 Ep.44</episode-num>
   </programme>
-  <programme start="20261219220000 +0100" stop="20261220022000 +0100" channel="DAZN MotoGP">
+  <programme start="20261219220500 +0100" stop="20261220022000 +0100" channel="DAZN MotoGP">
     <title lang="es">Malas lenguas Noche</title>
     <desc lang="es">Magacine en directo de actualidad social y política. Echamos un vistazo a la semana.</desc>
     <category lang="es">Entretenimiento</category>
@@ -25148,63 +25159,63 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486198" />
     <episode-num system="onscreen">T4 Ep.299</episode-num>
   </programme>
-  <programme start="20261220145400 +0100" stop="20261220154500 +0100" channel="DAZN MotoGP">
+  <programme start="20261220145400 +0100" stop="20261220154200 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114179" />
   </programme>
-  <programme start="20261220154500 +0100" stop="20261220155000 +0100" channel="DAZN MotoGP">
+  <programme start="20261220154200 +0100" stop="20261220154900 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261220155000 +0100" stop="20261220155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261220154900 +0100" stop="20261220155400 +0100" channel="DAZN MotoGP">
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP518464" />
   </programme>
-  <programme start="20261220155500 +0100" stop="20261220173000 +0100" channel="DAZN MotoGP">
+  <programme start="20261220155400 +0100" stop="20261220173000 +0100" channel="DAZN MotoGP">
     <title lang="es">La madre del novio</title>
     <desc lang="es">Charlotte y Kevin son el uno para el otro y planean pasar el resto de sus vidas juntos. Pero antes de la boda, Charlotte tiene que conocer a la madre de Kevin, Viola, una egocéntrica estrella de la televisión a quien la cadena acaba de 'retirar' para dar paso a nuevos rostros.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP549968" />
   </programme>
-  <programme start="20261220173000 +0100" stop="20261220191500 +0100" channel="DAZN MotoGP">
+  <programme start="20261220173000 +0100" stop="20261220191700 +0100" channel="DAZN MotoGP">
     <title lang="es">El Príncipe y yo</title>
     <desc lang="es">Esta entretenida comedia romántica, basada en hechos reales, fue dirigida por Martha Coolidge. En una universidad de Wisconsin, Paige Morgan (Julia Stiles), la hija de un granjero, se siente intrigada por un extraño estudiante danés de intercambio, Eddie (Luke Mably), del cual se enamora y que resultará ser un príncipe danés.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP765145" />
   </programme>
-  <programme start="20261220191500 +0100" stop="20261220205500 +0100" channel="DAZN MotoGP">
+  <programme start="20261220191700 +0100" stop="20261220205800 +0100" channel="DAZN MotoGP">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Programa de entretenimiento para los fines de semana.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486200" />
     <episode-num system="onscreen">T1 Ep.23</episode-num>
   </programme>
-  <programme start="20261220205500 +0100" stop="20261220212500 +0100" channel="DAZN MotoGP">
+  <programme start="20261220205800 +0100" stop="20261220212600 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 2 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana. Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114180" />
   </programme>
-  <programme start="20261220212500 +0100" stop="20261220213000 +0100" channel="DAZN MotoGP">
+  <programme start="20261220212600 +0100" stop="20261220213000 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 2</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921386" />
   </programme>
-  <programme start="20261220213000 +0100" stop="20261220220000 +0100" channel="DAZN MotoGP">
+  <programme start="20261220213000 +0100" stop="20261220220500 +0100" channel="DAZN MotoGP">
     <title lang="es">Informe Semanal</title>
     <desc lang="es">Informe Semanal, programa que emite reportajes de actualidad informativa, tanto nacional como internacional.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4486196" />
     <episode-num system="onscreen">T53 Ep.44</episode-num>
   </programme>
-  <programme start="20261220220000 +0100" stop="20261221022000 +0100" channel="DAZN MotoGP">
+  <programme start="20261220220500 +0100" stop="20261221022000 +0100" channel="DAZN MotoGP">
     <title lang="es">Malas lenguas Noche</title>
     <desc lang="es">Magacine en directo de actualidad social y política. Echamos un vistazo a la semana.</desc>
     <category lang="es">Entretenimiento</category>
@@ -59907,18 +59918,12 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1864901V3152674" />
   </programme>
-  <programme start="20261219205400 +0100" stop="20261219230000 +0100" channel="M+ LALIGA 3">
-    <title lang="es">LALIGA EA SPORTS: FC Barcelona - Real Sociedad</title>
-    <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491113" />
-  </programme>
-  <programme start="20261219230000 +0100" stop="20261220060000 +0100" channel="M+ LALIGA 3">
+  <programme start="20261219205400 +0100" stop="20261220035400 +0100" channel="M+ LALIGA 3">
     <title lang="es">M+ LALIGA 3</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1864901V3152674" />
   </programme>
-  <programme start="20261220060000 +0100" stop="20261220080000 +0100" channel="M+ LALIGA 3">
+  <programme start="20261220035400 +0100" stop="20261220080000 +0100" channel="M+ LALIGA 3">
     <title lang="es">M+ LALIGA 3</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1864901V3152674" />
@@ -59928,24 +59933,12 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1864901V3152674" />
   </programme>
-  <programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LALIGA 3">
-    <title lang="es">LALIGA EA SPORTS: RC Celta - Atlético de Madrid</title>
-    <desc lang="es">Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como gran problema a resolver. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos antes del parón navideño.</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491117" />
-  </programme>
-  <programme start="20261220181500 +0100" stop="20261220182400 +0100" channel="M+ LALIGA 3">
+  <programme start="20261220160900 +0100" stop="20261220230900 +0100" channel="M+ LALIGA 3">
     <title lang="es">M+ LALIGA 3</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1864901V3152674" />
   </programme>
-  <programme start="20261220182400 +0100" stop="20261220203000 +0100" channel="M+ LALIGA 3">
-    <title lang="es">LALIGA EA SPORTS: Deportivo Alavés - Elche CF</title>
-    <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491121" />
-  </programme>
-  <programme start="20261220203000 +0100" stop="20261221033000 +0100" channel="M+ LALIGA 3">
+  <programme start="20261220230900 +0100" stop="20261221033900 +0100" channel="M+ LALIGA 3">
     <title lang="es">M+ LALIGA 3</title>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M1864901V3152674" />
@@ -81797,45 +81790,45 @@
     <sub-title lang="es">Emissió del</sub-title>
     <icon src="http://img.3cat.cat/multimedia/jpg/6/3/1758133739436.jpg" />
   </programme>
-  <programme start="20261219154235 +0100" stop="20261219181636 +0100" channel="TV3_CAT">
+  <programme start="20261219154235 +0100" stop="20261219181637 +0100" channel="TV3_CAT">
     <title lang="es">Tarda de cine - Respect</title>
     <desc lang="es">RESPECT "Respect"Direcció: Liesl TommyGuió: Tracey Scott Wilson, Callie KhouriProducció: Metro-Goldwyn-Mayer (MGM), Bron Studios, Creative Wealth Media Finance, Cinesite, United Artists ReleasingAny: 2021Durada: 144País: Estats UnitsMúsica: Kris BowersFotografia: Kramer MorgenthauIntèrprets: Jennifer Hudson, Leroy McClain, Forest Whitaker, Tate Donovan, Marlon Wayans, Marc Maron, Tituss Burgess, Audra McDonald, Mary J. Blige, Kimberly Scott, Joshua Mikel, Lodric D. Collins, Saycon Sengbloh, Heather Headley, Gilbert Glenn Brown, Brandon Gilpin, Skye Dakota Turner, Maurice Johnson, Audrey Williams, Damani Sease, Hailey Kilgore, Brenda Nicole Moorer, Peyton Jackson, Aba Arthur, Henry Riggs, William J. Simmons, David Simpson, Chase Burgess, Alec Barnes, Shiquita JamesLa pel·lícula segueix la carrera de la cantant Aretha Franklin des que era una nena prodigi que cantava gòspel al cor de l'església on el seu pare feia de pastor, fins que va trobar una veu pròpia i va acabar sent una estrella mundial. És la història d'un triomf, però d'un triomf que amagava tot de lluites, conflictes i desenganys: el fet d'haver-se criat sense la mare, el fet d'haver sigut mare molt jove, les diferències amb la família, els problemes de parella i les dificultats de ser dona i negra en la indústria musical en concret i la societat en general.</desc>
   </programme>
-  <programme start="20261219181636 +0100" stop="20261219195706 +0100" channel="TV3_CAT">
+  <programme start="20261219181637 +0100" stop="20261219195710 +0100" channel="TV3_CAT">
     <title lang="es">Tarda de cine - Pau amb xocolata</title>
     <desc lang="es">PAU AMB XOCOLATA "Peace by Chocolate"Direcció: Jonathan KeijserGuió: Jonathan Keijser, Abdul MalikProducció: Magnetic North Pictures, United Talent AgencyAny: 2021Durada: 96País: CanadàMúsica: David BertokFotografia: Benoit BeaulieuIntèrprets: Hatem Alí, Ayham Abou Ammar, Yara Sabri, Mark Camacho, Najlaa Al Khamri, Kathryn Kirkpatrick, Mark Hachem, Alika Autran, Laurent Pitre, Cary Lawrence, Eric Davis, Clauter Alexandre, Sean Kovacs, Michel Perron, Aalia Adam, Paul Van Dyck, Lois Deller, Arthur Holden, Sid Michailidis, Sarah Levesque, Dawn Ford, Emily Lê, Harper Salis, Domenic Di Rosa, Ibrahim Dali, Justin TrudeauPel·lícula basada en fets reals. En Tareq Hadhad, un jove refugiat sirià, arriba a Antigonish, un poble del Canadà, després que durant la guerra bombardegessin la fàbrica de xocolata del seu pare i la família es quedés sense res. El seu somni és acabar els estudis de medicina que va haver d'interrompre a causa de la guerra. Al cap de poc es reuneix amb ell la resta de la família. L'Issam, el pare, que no sap estar sense fer res, comença a elaborar xocolata a la cuina de casa. L'èxit de la xocolata de l'Issam farà que en Tareq es trobi dividit entre intentar fer realitat el seu somni de ser metge o ajudar a continuar el llegat de la seva família.</desc>
   </programme>
-  <programme start="20261219195706 +0100" stop="20261219202254 +0100" channel="TV3_CAT">
+  <programme start="20261219195710 +0100" stop="20261219202258 +0100" channel="TV3_CAT">
     <title lang="es">Atrapa'm si pots. Els millors moments.</title>
     <desc lang="es">"Atrapa'm si pots" és un "quiz show" clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. "Atrapa'm si pots" és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/1/1700643547814.jpg" />
   </programme>
-  <programme start="20261219202254 +0100" stop="20261219210000 +0100" channel="TV3_CAT">
+  <programme start="20261219202258 +0100" stop="20261219210000 +0100" channel="TV3_CAT">
     <title lang="es">Al cotxe -   Enric Calpena: "Queda molta història per explicar"</title>
     <sub-title lang="es">Al cotxe</sub-title>
     <desc lang="es">Enric Calpena celebra aquesta temporada el 25è aniversari del programa de divulgació històrica "En guàrdia.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/0/1789717739107.jpg" />
   </programme>
-  <programme start="20261219210000 +0100" stop="20261219221002 +0100" channel="TV3_CAT">
+  <programme start="20261219210000 +0100" stop="20261219221122 +0100" channel="TV3_CAT">
     <title lang="es">Telenotícies vespre</title>
     <sub-title lang="es">Emissió del</sub-title>
     <icon src="http://img.3cat.cat/multimedia/jpg/6/3/1758133739436.jpg" />
   </programme>
-  <programme start="20261219221002 +0100" stop="20261220003609 +0100" channel="TV3_CAT">
+  <programme start="20261219221122 +0100" stop="20261220003730 +0100" channel="TV3_CAT">
     <title lang="es">Col·lapse</title>
     <desc lang="es">Amb la Pilar Eyre repassem com passaran les festes de Nadal les diferents monarquies europees.El xef Jordi Cruz visita el programa just abans de festes per parlar d'àpats nadalencs, de les seves 3 renovades estrelles Michelin, de conciliació familiar, de cuina i televisió i de gastronomia catalana. Una conversa familiar i divertida a plató amb sorpreses incloses.  Juguem a l'amic invisible amb Àngel  Llàcer i Carlos Latre. Regals imprevisibles i esbojarrats.  Nova dosi de la secció "El retrovisor" amb Darío Porras. Aquest cop repassem els llibres amb Sergi Pàmies, fem periodisme nadalenc amb Albert Montagut i encarem un repte, també nadalenc, de l'Anna Callís.I per tancar un programa tan divertit com solemne, ens visita la coral Messies Participatiu en directe amb el seu director, Marc Díaz, i 93 cantaires per interpretar "El Messies" de Händel. Col·lapse, dissabte a la nit a les 22:10, amb Jordi González.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/2/4/1790086863942.jpg" />
   </programme>
-  <programme start="20261220003609 +0100" stop="20261220005737 +0100" channel="TV3_CAT">
+  <programme start="20261220003730 +0100" stop="20261220005857 +0100" channel="TV3_CAT">
     <title lang="es">Marcians - Nadal en vers</title>
     <desc lang="es">Per Nadal no cal parlar sempre de pastorets amb samarra ni cal enfilar-se a la cadira. O potser sí? Els poemes de Nadal es renoven constantment en la vivència particular de les persones, i enguany, a Marcians, convidem a recitar poemes nadalencs sis persones, cadascuna amb el seu estil i la seva vivència de les festes. Són el poeta recentment guardonat amb el Premi Nacional de Poesia 2026 per "Sala Augusta seguit de Llengua Materna.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/1/7/1704993056271.jpg" />
   </programme>
-  <programme start="20261220005737 +0100" stop="20261220022650 +0100" channel="TV3_CAT">
+  <programme start="20261220005857 +0100" stop="20261220023000 +0100" channel="TV3_CAT">
     <title lang="es">Pel·lícula - La travessia</title>
     <desc lang="es">LA TRAVESSIA "Flukten over grensen"Direcció: Johanne HelgelandGuió: Maja Lunde, Espen TorkildsenProducció: Maipo Film, Menemsha FilmsAny: 2020Durada: 96País: NoruegaMúsica: Stein Berge SvendsenFotografia: John-Erling H. FredriksenIntèrprets: Anna Sofie Skarholt, Bo Lindquist-Ellingsen, Samson Steine, Bianca Ghilardi-Hellsten, Henrik Siger Woldene, Luke Neite, Julius Robin Weigel, Kari Simonsen, Morten Svartveit, Thea Borring Lande, Silje Breivik, Frode Winther, Svein Roger Karlsen, Trond HøvikA l'hivern de 1942, quatre nens intenten arribar a Suècia fugint dels Alemanys. És un viatge molt dur i llarg a través de boscos gèlids i nevats amb els alemanys ben a prop. Intentaran trobar ajuda pel camí, d'això dependrà la seva supervivència.</desc>
   </programme>
-  <programme start="20261220022650 +0100" stop="20261220040000 +0100" channel="TV3_CAT">
+  <programme start="20261220023000 +0100" stop="20261220040000 +0100" channel="TV3_CAT">
     <title lang="es">Notícies 3CatInfo</title>
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
@@ -82224,106 +82217,114 @@
     <desc lang="es">A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261219203336 +0100" stop="20261219210207 +0100" channel="33_CAT">
+  <programme start="20261219203336 +0100" stop="20261219210218 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - L'illa de Pantel·leria. La perla negra del Mediterrani</title>
     <desc lang="es">A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, "la perla negra del Mediterrani.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261219210207 +0100" stop="20261219213445 +0100" channel="33_CAT">
+  <programme start="20261219210218 +0100" stop="20261219213456 +0100" channel="33_CAT">
     <title lang="es">Quèquicom - Flix, la fi d'una amenaça?</title>
     <desc lang="es">Sabó, lleixiu, PVC, insecticides i pinsos es fan amb el clor, la sosa i productes químics fets a Flix. Tones de tòxics han anat a l'Ebre i s'ha contaminat molt terreny. A més, s'hi processa fosforita, un mineral lleugerament radioactiu.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/3/4/1693840319243.jpg" />
   </programme>
-  <programme start="20261219213445 +0100" stop="20261219220625 +0100" channel="33_CAT">
+  <programme start="20261219213456 +0100" stop="20261219220636 +0100" channel="33_CAT">
     <title lang="es">Quèquicom - La genialitat del cub de Rubik</title>
     <desc lang="es">El cub de Rubik és una icona d'intel·ligència. Té més de 43 trilions de posicions possibles. Veurem joves que el fan a cegues, amb una sola mà, o en menys de 10 segons. És també una eina per aprendre matemàtiques, combinatòria i geometria.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/3/4/1693840319243.jpg" />
   </programme>
-  <programme start="20261219220625 +0100" stop="20261219222501 +0100" channel="33_CAT">
+  <programme start="20261219220636 +0100" stop="20261219222512 +0100" channel="33_CAT">
     <title lang="es">Marcians - Nadal en vers</title>
     <desc lang="es">Per Nadal no cal parlar sempre de pastorets amb samarra ni cal enfilar-se a la cadira. O potser sí? Els poemes de Nadal es renoven constantment en la vivència particular de les persones, i enguany, a Marcians, convidem a recitar poemes nadalencs sis persones, cadascuna amb el seu estil i la seva vivència de les festes. Són el poeta recentment guardonat amb el Premi Nacional de Poesia 2026 per "Sala Augusta seguit de Llengua Materna.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/1/7/1704993056271.jpg" />
   </programme>
-  <programme start="20261219222501 +0100" stop="20261219231203 +0100" channel="33_CAT">
+  <programme start="20261219222512 +0100" stop="20261219231215 +0100" channel="33_CAT">
     <title lang="es">El documental - Hospital de campanya. Una ciutat al cor de Barcelona</title>
     <desc lang="es">Vuit milions de turistes d'arreu del món passen cada any pel centre històric de Barcelona.  Al seu costat hi ha una ciutat oculta. A Barcelona, cada nit dormen al carrer un miler de persones. En un antic monestir gòtic, a tocar de la Rambla, desenes de persones sense llar han creat una comunitat molt especial. Amb les seves normes, alegries i misèries. És l'hospital de campanya de la parròquia de Santa Anna.A través de testimonis íntims, moments de fragilitat i actes de solidaritat radical, la pel·lícula revela tant la duresa de la pobresa urbana com el poder transformador d'una comunitat que decideix tenir cura de les persones quan les institucions no hi arriben. Un retrat humà, urgent i esperançador de dignitat, fe i supervivència.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/9/1790835635697.jpg" />
   </programme>
-  <programme start="20261219231203 +0100" stop="20261220000318 +0100" channel="33_CAT">
+  <programme start="20261219231215 +0100" stop="20261220000331 +0100" channel="33_CAT">
     <title lang="es">60 minuts - L'última ambaixadora</title>
     <desc lang="es">L'ambaixadora afganesa a Viena, Manizha Bakhtari, es troba en una situació insòlita des que els talibans han pres el poder: representa un país amb un nou govern talibà que no ha estat reconegut internacionalment. Malgrat l'aïllament financer i logístic, Manizha Bakhtari desafia els talibans i continua, com a ambaixadora, la seva lluita pels drets de les dones afganeses. Mitjançant el programa "Filles.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/5/8/1651581109685.jpg" />
   </programme>
-  <programme start="20261220000318 +0100" stop="20261220002826 +0100" channel="33_CAT">
+  <programme start="20261220000331 +0100" stop="20261220002839 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - Les Açores. L'energia dels volcans</title>
     <desc lang="es">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220002826 +0100" stop="20261220005337 +0100" channel="33_CAT">
+  <programme start="20261220002839 +0100" stop="20261220005350 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - Santorini. Un cataclisme llegendari</title>
     <desc lang="es">A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220005337 +0100" stop="20261220011840 +0100" channel="33_CAT">
+  <programme start="20261220005350 +0100" stop="20261220011853 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - L'illa de Pantel·leria. La perla negra del Mediterrani</title>
     <desc lang="es">A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, "la perla negra del Mediterrani.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220011840 +0100" stop="20261220014352 +0100" channel="33_CAT">
+  <programme start="20261220011853 +0100" stop="20261220014405 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - El Perú. La ciutat blanca amenaçada</title>
     <desc lang="es">La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220014352 +0100" stop="20261220020856 +0100" channel="33_CAT">
+  <programme start="20261220014405 +0100" stop="20261220020909 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - Islàndia. La màgia de la lava de Reykjanes</title>
     <desc lang="es">Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura.Página 1 de 1.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220020856 +0100" stop="20261220023405 +0100" channel="33_CAT">
+  <programme start="20261220020909 +0100" stop="20261220023418 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - Les Açores. L'energia dels volcans</title>
     <desc lang="es">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220023405 +0100" stop="20261220025915 +0100" channel="33_CAT">
+  <programme start="20261220023418 +0100" stop="20261220025928 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - Santorini. Un cataclisme llegendari</title>
     <desc lang="es">A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220025915 +0100" stop="20261220032429 +0100" channel="33_CAT">
+  <programme start="20261220025928 +0100" stop="20261220032443 +0100" channel="33_CAT">
     <title lang="es">Volcans i homes - L'illa de Pantel·leria. La perla negra del Mediterrani</title>
     <desc lang="es">A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, "la perla negra del Mediterrani.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/5/1777880526950.jpg" />
   </programme>
-  <programme start="20261220032429 +0100" stop="20261220041034 +0100" channel="33_CAT">
+  <programme start="20261220032443 +0100" stop="20261220041048 +0100" channel="33_CAT">
     <title lang="es">La Renaixença - Millors moments - setmana 15</title>
     <desc lang="es">Aquí us deixem un resum dels últims quatre capítols. Hem parlat de la medalla, del ratolí d'ordinador, del diccionari i del globus aerostàtic. I ens han visitat l'Anna Barrachina, actriu; la Violant Bonet, restauradora i conservadora d'art; l'Alidé Sans, cantautora aranesa; i en Toni Arbonés, escalador. Si us agrada el resum, aprofiteu per mirar els capítols sencers, que sempre hi ha més moments que mereixen ser vistos.</desc>
   </programme>
-  <programme start="20261220041034 +0100" stop="20261220045706 +0100" channel="33_CAT">
+  <programme start="20261220041048 +0100" stop="20261220045721 +0100" channel="33_CAT">
     <title lang="es">La Renaixença - El paper de vàter</title>
     <desc lang="es">Dediquem el segon capítol de "La Renaixença" al paper de vàter, un dels pocs objectes que segurament ens posen a tots al mateix nivell. Ens visita la "sàvia per conèixer.</desc>
   </programme>
-  <programme start="20261220045706 +0100" stop="20261220051644 +0100" channel="33_CAT">
+  <programme start="20261220045721 +0100" stop="20261220051659 +0100" channel="33_CAT">
     <title lang="es">Les Feres - Gossos</title>
     <desc lang="es">En directe des de Manresa.</desc>
   </programme>
-  <programme start="20261220051644 +0100" stop="20261220053711 +0100" channel="33_CAT">
+  <programme start="20261220051659 +0100" stop="20261220053727 +0100" channel="33_CAT">
     <title lang="es">Les Feres - Dame Area</title>
     <desc lang="es">Aquest duet barceloní de música electrònica industrial ha aconseguit cridar l'atenció a nivell internacional amb discos com, per exemple, "Toda la verdad sobre Dame Area": l'estació de ràdio de Seattle KEXP els va convidar a tocar en els seus prestigiosos directes i mitjans amb el relleu de Pitchfork, The Guardian o la mateixa BBC han parlat de la seva música.  Nascuts del ja desaparegut club barceloní de culte Màgia Roja, els Dame Area mantenen una activitat intensa dins d'un circuit que ha connectat amb la seva incendiària posada en escena. Per aquesta raó, Les Feres ha capturat el grup en una actuació a la sala Vol, de Barcelona.    "Rompi il cristallo"   "Striscia"  "Devoción" "Scopri le tue passioni" "Si no es hoy cuando es"     Silvia Kostance -veu, sintetitzador i percussió Viktor Lux Crux -sintetitzador i percussió    Localització: enregistrat a la sala VOL, a Barcelona     Dia: 19 de gener del 2025.</desc>
   </programme>
-  <programme start="20261220053711 +0100" stop="20261220054230 +0100" channel="33_CAT">
+  <programme start="20261220053727 +0100" stop="20261220054247 +0100" channel="33_CAT">
     <title lang="es">Talent creatiu - Glòria Comas, orfebre</title>
     <desc lang="es">Va estudiar audiovisuals, disseny i màrqueting però lluita per sortir endavant dissenyant joies, la seva passió.A la sèrie ens explica com crea les joies, en què s'inspira i com totes les experiències que ha viscut l'ajuden a tirar endavant.</desc>
     <icon src="http://img.3cat.cat/multimedia/png/3/8/1756214729583.png" />
   </programme>
-  <programme start="20261220054230 +0100" stop="20261220054802 +0100" channel="33_CAT">
+  <programme start="20261220054247 +0100" stop="20261220054819 +0100" channel="33_CAT">
     <title lang="es">Xarxa Natura</title>
     <desc lang="es">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/2/7/1721308982272.jpg" />
   </programme>
-  <programme start="20261220054802 +0100" stop="20261220060000 +0100" channel="33_CAT">
+  <programme start="20261220054819 +0100" stop="20261220055345 +0100" channel="33_CAT">
     <title lang="es">Xarxa Natura</title>
     <desc lang="es">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/2/7/1721308982272.jpg" />
+  </programme>
+  <programme start="20261220055345 +0100" stop="20261220055646 +0100" channel="33_CAT">
+    <title lang="es">Videoclips - Robert Poch - La porta de sortida</title>
+    <icon src="http://img.3cat.cat/multimedia/jpg/3/7/1576752758973.jpg" />
+  </programme>
+  <programme start="20261220055646 +0100" stop="20261220060000 +0100" channel="33_CAT">
+    <title lang="es">Videoclips - Pèl de Gall - Junts</title>
+    <icon src="http://img.3cat.cat/multimedia/jpg/3/7/1576752758973.jpg" />
   </programme>
   <programme start="20261220060000 +0100" stop="20261220060331 +0100" channel="33_CAT">
     <title lang="es">Videoclips - Jordi Batiste - Com el mar</title>
@@ -82530,109 +82531,109 @@
     <desc lang="es">Míriam Riau condueix la tertúlia amb Carles Fité, Edgar Fornós, Laia Tudel i Juli Garcia. Analitzem l'enfrontament de Copa entre l'Europa i el Madrid amb el capità escapulat, Àlex Cano i el nostre analista i excapità de l'equip, Àlex Delmàs. També fem la prèvia del Barça-Reial Societat i acabem amb el "Que n'aprenguin" de Xavi Cazorla.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/3/3/1689083848233.jpg" />
   </programme>
-  <programme start="20261219075705 +0100" stop="20261219081257 +0100" channel="Esport3_CAT">
+  <programme start="20261219075705 +0100" stop="20261219081255 +0100" channel="Esport3_CAT">
     <title lang="es">3CatInfo Esports</title>
     <desc lang="es">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/9/1758883520494.jpg" />
   </programme>
-  <programme start="20261219081257 +0100" stop="20261219083912 +0100" channel="Esport3_CAT">
+  <programme start="20261219081255 +0100" stop="20261219083910 +0100" channel="Esport3_CAT">
     <title lang="es">E3 - Matchday Champions Women J6</title>
     <sub-title lang="es">Documentals, reportatges, resums... Tot allò que t¿imagines del món de l¿esport, ho trobes aquí, a Esport3!</sub-title>
     <desc lang="es">El desenllaç de la fase lliga a la Champions femenina de futbol.</desc>
   </programme>
-  <programme start="20261219083912 +0100" stop="20261219090446 +0100" channel="Esport3_CAT">
+  <programme start="20261219083910 +0100" stop="20261219090444 +0100" channel="Esport3_CAT">
     <title lang="es">Espòiler - El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</title>
     <desc lang="es">En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/9/0/1726480517009.jpg" />
   </programme>
-  <programme start="20261219090446 +0100" stop="20261219091706 +0100" channel="Esport3_CAT">
+  <programme start="20261219090444 +0100" stop="20261219091704 +0100" channel="Esport3_CAT">
     <title lang="es">Pitch&amp;Cat - El pitch&amp;putt davant del repte del canvi climàtic</title>
     <desc lang="es">Els forts aiguats de principis d'octubre van posar a prova els camps de Pitch &amp; Putt de Sant Cebrià i Vallromanes amb importants destrosses a les instal·lacions. A través dels testimonis dels seus responsables, descobrim com van afrontar els treballs de recuperació i els reptes que planteja el canvi climàtic per garantir el futur i la sostenibilitat d'aquestes instal·lacions esportives.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/5/2/1728479478725.jpg" />
   </programme>
-  <programme start="20261219091706 +0100" stop="20261219100930 +0100" channel="Esport3_CAT">
+  <programme start="20261219091704 +0100" stop="20261219100928 +0100" channel="Esport3_CAT">
     <title lang="es">Billar a 3 bandes - Dani Sánchez - Min-jun Han / PBA Tour</title>
     <desc lang="es">El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).</desc>
   </programme>
-  <programme start="20261219100930 +0100" stop="20261219120546 +0100" channel="Esport3_CAT">
+  <programme start="20261219100928 +0100" stop="20261219120544 +0100" channel="Esport3_CAT">
     <title lang="es">Futbol - FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final</title>
     <sub-title lang="es">Les eliminatòries de la Copa de la Reina de futbol, amb especial atenció als equips catalans que hi participen</sub-title>
     <desc lang="es">Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).</desc>
   </programme>
-  <programme start="20261219120546 +0100" stop="20261219122317 +0100" channel="Esport3_CAT">
+  <programme start="20261219120544 +0100" stop="20261219122315 +0100" channel="Esport3_CAT">
     <title lang="es">Sala de Premsa - Hansi Flick / Prèvia Barça-R. Societat / J17</title>
     <sub-title lang="es">Les rodes de premsa de tècnics, dirigents i jugadors més destacades del món de l'esport</sub-title>
     <desc lang="es">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
   </programme>
-  <programme start="20261219122317 +0100" stop="20261219135841 +0100" channel="Esport3_CAT">
+  <programme start="20261219122315 +0100" stop="20261219135839 +0100" channel="Esport3_CAT">
     <title lang="es">Onze - Europa-Madrid, regal de reis; Barça-Reial Societat, partit trampa; Fàbregas, Delmàs i Cazorla</title>
     <sub-title lang="es">Tota la informació, les millors opinions i l'entreteniment necessari per acabar el dia un somriure, al voltant de l'actualitat esportiva</sub-title>
     <desc lang="es">Míriam Riau condueix la tertúlia amb Carles Fité, Edgar Fornós, Laia Tudel i Juli Garcia. Analitzem l'enfrontament de Copa entre l'Europa i el Madrid amb el capità escapulat, Àlex Cano i el nostre analista i excapità de l'equip, Àlex Delmàs. També fem la prèvia del Barça-Reial Societat i acabem amb el "Que n'aprenguin" de Xavi Cazorla.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/3/3/1689083848233.jpg" />
   </programme>
-  <programme start="20261219135841 +0100" stop="20261219142543 +0100" channel="Esport3_CAT">
+  <programme start="20261219135839 +0100" stop="20261219142541 +0100" channel="Esport3_CAT">
     <title lang="es">E3 - Matchday Champions Women J6</title>
     <sub-title lang="es">Documentals, reportatges, resums... Tot allò que t¿imagines del món de l¿esport, ho trobes aquí, a Esport3!</sub-title>
     <desc lang="es">El desenllaç de la fase lliga a la Champions femenina de futbol.</desc>
   </programme>
-  <programme start="20261219142543 +0100" stop="20261219145222 +0100" channel="Esport3_CAT">
+  <programme start="20261219142541 +0100" stop="20261219145220 +0100" channel="Esport3_CAT">
     <title lang="es">Espòiler - El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</title>
     <desc lang="es">En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/9/0/1726480517009.jpg" />
   </programme>
-  <programme start="20261219145222 +0100" stop="20261219152621 +0100" channel="Esport3_CAT">
+  <programme start="20261219145220 +0100" stop="20261219152621 +0100" channel="Esport3_CAT">
     <title lang="es">Zona zàping - El Barça goleja a la Lliga i a la Copa</title>
     <desc lang="es">El "Zona zàping" és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/5/1769029952157.jpg" />
   </programme>
-  <programme start="20261219152621 +0100" stop="20261219162000 +0100" channel="Esport3_CAT">
+  <programme start="20261219152621 +0100" stop="20261219162002 +0100" channel="Esport3_CAT">
     <title lang="es">Billar a 3 bandes - Dani Sánchez - Min-jun Han / PBA Tour</title>
     <desc lang="es">El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).</desc>
   </programme>
-  <programme start="20261219162000 +0100" stop="20261219171037 +0100" channel="Esport3_CAT">
+  <programme start="20261219162002 +0100" stop="20261219171316 +0100" channel="Esport3_CAT">
     <title lang="es">Hoquei patins - Igualada HC-CP Calafell / OK Lliga / J9</title>
     <desc lang="es">Setè classificat contra sisè. L'Igualada Rigat HC té 11 punts, i el CP Calafell La Menorquina en té 14.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/9/4/1682429525549.jpg" />
   </programme>
-  <programme start="20261219171037 +0100" stop="20261219171848 +0100" channel="Esport3_CAT">
+  <programme start="20261219171316 +0100" stop="20261219172242 +0100" channel="Esport3_CAT">
     <title lang="es">Esport Club Cap de Setmana</title>
     <sub-title lang="es">Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport</sub-title>
     <desc lang="es">Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
     <icon src="http://img.3cat.cat/multimedia/png/5/9/1630912926495.png" />
   </programme>
-  <programme start="20261219171848 +0100" stop="20261219181100 +0100" channel="Esport3_CAT">
+  <programme start="20261219172242 +0100" stop="20261219181555 +0100" channel="Esport3_CAT">
     <title lang="es">Hoquei patins - Igualada HC-CP Calafell / OK Lliga / J9</title>
     <desc lang="es">Setè classificat contra sisè. L'Igualada Rigat HC té 11 punts, i el CP Calafell La Menorquina en té 14.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/9/4/1682429525549.jpg" />
   </programme>
-  <programme start="20261219181100 +0100" stop="20261219185427 +0100" channel="Esport3_CAT">
+  <programme start="20261219181555 +0100" stop="20261219185512 +0100" channel="Esport3_CAT">
     <title lang="es">Handbol - Barça-Ademar / Lliga Asobal / J14</title>
     <sub-title lang="es">Els partits de la Lliga Asobal, la màxima categoria estatal d¿handbol, amb especial atenció als equips catalans, el Fraikin BM Granollers i el Barça</sub-title>
     <desc lang="es">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
     <icon src="http://img.3cat.cat/multimedia/png/9/4/1647958061549.png" />
   </programme>
-  <programme start="20261219185427 +0100" stop="20261219190243 +0100" channel="Esport3_CAT">
+  <programme start="20261219185512 +0100" stop="20261219190520 +0100" channel="Esport3_CAT">
     <title lang="es">Esport Club Cap de Setmana</title>
     <sub-title lang="es">Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport</sub-title>
     <desc lang="es">Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
     <icon src="http://img.3cat.cat/multimedia/png/5/9/1630912926495.png" />
   </programme>
-  <programme start="20261219190243 +0100" stop="20261219194403 +0100" channel="Esport3_CAT">
+  <programme start="20261219190520 +0100" stop="20261219194226 +0100" channel="Esport3_CAT">
     <title lang="es">Handbol - Barça-Ademar / Lliga Asobal / J14</title>
     <sub-title lang="es">Els partits de la Lliga Asobal, la màxima categoria estatal d¿handbol, amb especial atenció als equips catalans, el Fraikin BM Granollers i el Barça</sub-title>
     <desc lang="es">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
     <icon src="http://img.3cat.cat/multimedia/png/9/4/1647958061549.png" />
   </programme>
-  <programme start="20261219194403 +0100" stop="20261219200000 +0100" channel="Esport3_CAT">
+  <programme start="20261219194226 +0100" stop="20261219195944 +0100" channel="Esport3_CAT">
     <title lang="es">Sala de Premsa - Hansi Flick / Prèvia Barça-R. Societat / J17</title>
     <sub-title lang="es">Les rodes de premsa de tècnics, dirigents i jugadors més destacades del món de l'esport</sub-title>
     <desc lang="es">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
   </programme>
-  <programme start="20261219200000 +0100" stop="20261219205140 +0100" channel="Esport3_CAT">
+  <programme start="20261219195944 +0100" stop="20261219205704 +0100" channel="Esport3_CAT">
     <title lang="es">Gol a gol - Prèvia Barça-R. Societat / J17</title>
     <desc lang="es">"Gol a gol" us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
   </programme>
-  <programme start="20261219205140 +0100" stop="20261219225500 +0100" channel="Esport3_CAT">
+  <programme start="20261219205704 +0100" stop="20261219225500 +0100" channel="Esport3_CAT">
     <title lang="es">Un dia de partit - Barça-R. Societat</title>
     <sub-title lang="es">A</sub-title>
     <desc lang="es">A "Un dia de partit" arreglem el Barça. O no. A cada partit, sis culers hi diuen la seva. Famosos i anònims. Cadascun a casa seva. Davant del televisor. Tot a base de videotrucades, en format Twitch i en rigorós directe. Ah! I a la mitja part no aturem màquines. Amb els jugadors als vestidors, nosaltres seguim fent bullir l'olla! Només sis culers? Negatiu. Durant el partit van apareixent els Jimmy Jump: els espontanis que demanen saltar a "Un dia de partit" via WhatsApp.</desc>
@@ -82656,57 +82657,57 @@
     <desc lang="es">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/9/1758883520494.jpg" />
   </programme>
-  <programme start="20261220024328 +0100" stop="20261220040505 +0100" channel="Esport3_CAT">
+  <programme start="20261220024328 +0100" stop="20261220035951 +0100" channel="Esport3_CAT">
     <title lang="es">Handbol - Barça-Ademar / Lliga Asobal / J14</title>
     <sub-title lang="es">Els partits de la Lliga Asobal, la màxima categoria estatal d¿handbol, amb especial atenció als equips catalans, el Fraikin BM Granollers i el Barça</sub-title>
     <desc lang="es">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
     <icon src="http://img.3cat.cat/multimedia/png/9/4/1647958061549.png" />
   </programme>
-  <programme start="20261220040505 +0100" stop="20261220042413 +0100" channel="Esport3_CAT">
+  <programme start="20261220035951 +0100" stop="20261220041859 +0100" channel="Esport3_CAT">
     <title lang="es">3CatInfo Esports</title>
     <desc lang="es">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/9/1758883520494.jpg" />
   </programme>
-  <programme start="20261220042413 +0100" stop="20261220054920 +0100" channel="Esport3_CAT">
+  <programme start="20261220041859 +0100" stop="20261220054920 +0100" channel="Esport3_CAT">
     <title lang="es">Hoquei patins - Igualada HC-CP Calafell / OK Lliga / J9</title>
     <desc lang="es">Setè classificat contra sisè. L'Igualada Rigat HC té 11 punts, i el CP Calafell La Menorquina en té 14.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/9/4/1682429525549.jpg" />
   </programme>
-  <programme start="20261220054920 +0100" stop="20261220060428 +0100" channel="Esport3_CAT">
+  <programme start="20261220054920 +0100" stop="20261220060943 +0100" channel="Esport3_CAT">
     <title lang="es">Sala de Premsa - Hansi Flick / Prèvia Barça-R. Societat / J17</title>
     <sub-title lang="es">Les rodes de premsa de tècnics, dirigents i jugadors més destacades del món de l'esport</sub-title>
     <desc lang="es">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
   </programme>
-  <programme start="20261220060428 +0100" stop="20261220061708 +0100" channel="Esport3_CAT">
+  <programme start="20261220060943 +0100" stop="20261220062222 +0100" channel="Esport3_CAT">
     <title lang="es">Pitch&amp;Cat - El pitch&amp;putt davant del repte del canvi climàtic</title>
     <desc lang="es">Els forts aiguats de principis d'octubre van posar a prova els camps de Pitch &amp; Putt de Sant Cebrià i Vallromanes amb importants destrosses a les instal·lacions. A través dels testimonis dels seus responsables, descobrim com van afrontar els treballs de recuperació i els reptes que planteja el canvi climàtic per garantir el futur i la sostenibilitat d'aquestes instal·lacions esportives.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/5/2/1728479478725.jpg" />
   </programme>
-  <programme start="20261220061708 +0100" stop="20261220063351 +0100" channel="Esport3_CAT">
+  <programme start="20261220062222 +0100" stop="20261220063906 +0100" channel="Esport3_CAT">
     <title lang="es">3CatInfo Esports</title>
     <desc lang="es">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/9/1758883520494.jpg" />
   </programme>
-  <programme start="20261220063351 +0100" stop="20261220080949 +0100" channel="Esport3_CAT">
+  <programme start="20261220063906 +0100" stop="20261220081503 +0100" channel="Esport3_CAT">
     <title lang="es">Gol a gol - Post Barça-R. Societat / J17</title>
     <desc lang="es">"Gol a gol" us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
   </programme>
-  <programme start="20261220080949 +0100" stop="20261220082633 +0100" channel="Esport3_CAT">
+  <programme start="20261220081503 +0100" stop="20261220083147 +0100" channel="Esport3_CAT">
     <title lang="es">3CatInfo Esports</title>
     <desc lang="es">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/9/1758883520494.jpg" />
   </programme>
-  <programme start="20261220082633 +0100" stop="20261220085334 +0100" channel="Esport3_CAT">
+  <programme start="20261220083147 +0100" stop="20261220085848 +0100" channel="Esport3_CAT">
     <title lang="es">E3 - Matchday Champions Women J6</title>
     <sub-title lang="es">Documentals, reportatges, resums... Tot allò que t¿imagines del món de l¿esport, ho trobes aquí, a Esport3!</sub-title>
     <desc lang="es">El desenllaç de la fase lliga a la Champions femenina de futbol.</desc>
   </programme>
-  <programme start="20261220085334 +0100" stop="20261220092632 +0100" channel="Esport3_CAT">
+  <programme start="20261220085848 +0100" stop="20261220093146 +0100" channel="Esport3_CAT">
     <title lang="es">Zona zàping - El Barça goleja a la Lliga i a la Copa</title>
     <desc lang="es">El "Zona zàping" és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/5/1769029952157.jpg" />
   </programme>
-  <programme start="20261220092632 +0100" stop="20261220104849 +0100" channel="Esport3_CAT">
+  <programme start="20261220093146 +0100" stop="20261220104849 +0100" channel="Esport3_CAT">
     <title lang="es">Handbol - Barça-Ademar / Lliga Asobal / J14</title>
     <sub-title lang="es">Els partits de la Lliga Asobal, la màxima categoria estatal d¿handbol, amb especial atenció als equips catalans, el Fraikin BM Granollers i el Barça</sub-title>
     <desc lang="es">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
@@ -82815,70 +82816,45 @@
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
   </programme>
-  <programme start="20261219100000 +0100" stop="20261219115210 +0100" channel="TV3Cat_CAT">
+  <programme start="20261219100000 +0100" stop="20261219115151 +0100" channel="TV3Cat_CAT">
     <title lang="es">Notícies 3CatInfo</title>
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
   </programme>
-  <programme start="20261219115210 +0100" stop="20261219125717 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Notícies 3CatInfo</title>
-    <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
+  <programme start="20261219115151 +0100" stop="20261219130909 +0100" channel="TV3Cat_CAT">
+    <title lang="es">Joc de cartes - El millor restaurant d'especialitat de Lleida</title>
+    <desc lang="es">Aquesta setmana, "Joc de cartes" fa parada a Lleida per descobrir quin restaurant defensa millor la seva especialitat. Quatre establiments amb propostes molt diferents competiran per convèncer els seus rivals i el nostre presentador i xef   Marc Ribas, que també puntuarà els participants i que, amb el mig punt del Plat Estrella, podria capgirar el resultat final. El primer destí és l'Amoca, on el gerent, Joan Gómez, lidera un restaurant amb història, obert des del 1961, que combina sabors autèntics amb un estil modern i una carta que evoluciona sense perdre les arrels. La segona parada és el Limo Restaurant, on Margot Rayme, propietària, vol consolidar el local com un referent de la cuina peruana a Lleida, amb una proposta que uneix producte fresc, tradició i tècnica. La tercera visita ens porta a l'Eat the World, on Alfonso Medina, copropietari, ofereix un viatge gastronòmic amb sabors d'arreu del món reunits en un sol lloc. Plats elaborats amb dedicació i servits en un espai que desprèn caràcter i personalitat. Finalment, el recorregut acaba al Tremola, on Iván Ruiz, copropietari, aposta per hamburgueses i milaneses casolanes, amb la voluntat de fer créixer el concepte i portar-lo més enllà de Lleida.  Quatre restaurants, quatre estils i un únic repte: demostrar que la seva especialitat és insuperable. En joc hi ha el reconeixement, l'honor davant la competència i els 5.000 euros del premi. Qui aconseguirà convèncer rivals i jurat per alçar el títol de millor restaurant d'especialitat de Lleida? La resposta, en aquest nou episodi de "Joc de cartes".</desc>
+    <icon src="http://img.3cat.cat/multimedia/jpg/2/7/1795692537872.jpg" />
   </programme>
-  <programme start="20261219125717 +0100" stop="20261219132443 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Viure als Pirineus - Una empresària dels Pirineus (Primavera - Estiu)</title>
-    <desc lang="es">Vanesa Freixa viu amb l'obsessió de promoure persones que,fent de pagesos, siguin feliços amb aquesta feina.Aposta per la agroecologia, un concepte cada vegada més estès, però que en el fons es tracta de tornar a la pagesia de tota la vida.</desc>
-  </programme>
-  <programme start="20261219132443 +0100" stop="20261219134840 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Marcians - Mirar per deixar constància</title>
-    <desc lang="es">El fotoperiodisme, un ofici compromès, representat per dos joves professionals: Bruna Cases i Miquel Muñoz.</desc>
-    <icon src="http://img.3cat.cat/multimedia/jpg/1/7/1704993056271.jpg" />
+  <programme start="20261219130909 +0100" stop="20261219134840 +0100" channel="TV3Cat_CAT">
+    <title lang="es">Zona zàping - El Barça goleja a la Lliga i a la Copa</title>
+    <desc lang="es">El "Zona zàping" és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
+    <icon src="http://img.3cat.cat/multimedia/jpg/7/5/1769029952157.jpg" />
   </programme>
   <programme start="20261219134840 +0100" stop="20261219143000 +0100" channel="TV3Cat_CAT">
     <title lang="es">Gent de Primera - El valor de fer-ho diferent</title>
     <desc lang="es">La diversitat és un dels èxits de la nostra pagesia. La Marta i en Martin demostren que un altre model de cria de porcs és possible; en Josep Maria cultiva verdures minis; en Joaquim germina la llavor del futur; en Marc i l'Oriol treballen el camp des de les altures, i l'Eva sembra estima pels aliments a les aules.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/5/0/1788948270405.jpg" />
   </programme>
-  <programme start="20261219143000 +0100" stop="20261219153618 +0100" channel="TV3Cat_CAT">
+  <programme start="20261219143000 +0100" stop="20261219154235 +0100" channel="TV3Cat_CAT">
     <title lang="es">Telenotícies migdia</title>
     <sub-title lang="es">Emissió del</sub-title>
     <icon src="http://img.3cat.cat/multimedia/jpg/6/3/1758133739436.jpg" />
   </programme>
-  <programme start="20261219153618 +0100" stop="20261219170228 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Pel·lícula - La dona del segle</title>
-    <desc lang="es">LA DONA DEL SEGLEProductores: Televisió de Catalunya, Distinto Films, RTVE, en coproducció amb Voramar Films i À Punt Mèdia, amb el suport del Departament de Cultura de la Generalitat de Catalunya. 2018Directora: Sílvia QuerProductora : Miriam PortéProductors executius : Gerard Marginedas, Pedro PastorProductors executius TVC: Oriol Sala-Patau i Cruz RodríguezProductotora Executiva RTVE: Maite PisoneroProductora Executiva À Punt Media: Ana AlemanyGuió: Margarita MelgarBasat en la novel·la " la mujer del siglo" de Margarita MelgarDirector de fotografia : David ValldepérezComposició musical : Òscar SenénIntèrprets : Elena Martín  ( Consuelo Deulofeu i Consuelo Musa), Nora Navas (Clara Morgadas ), Bruna Cusí  (Teresa Pou ),  Àlex Monner (Lluís Martí) ) Julio Manrique  (Isidre Nonell) , Maria Morato (Antònia Pairó), Javier Beltrán (Juli Vallmitjana), Pablo Derqui  (Faustino Morgadas)Als magatzems El Siglo, el paradís del luxe de la Barcelona del 1919, s'inaugura l'exposició d'Isidre Nonell, el pintor dels marginats, una aposta atrevida i polèmica de Clara Morgadas, la directora de l'establiment. Per error, confonen Consuelo Deulofeu amb una de les dependentes. La jove se'n surt tan bé d'aquest malentès que li acaben oferint feina. Però hi ha un problema: les " sigleres " són noies de casa bona, i ella és una òrfena a qui van abandonar a la Casa de la Caritat. La Consuelo no vol rendir-se sense intentar-ho i demana la seva documentació a la monja de l'orfenat. És llavors quan descobreix que és gitana i, per tant, mai podrà treballar a El Siglo. Acudeix al Sindicat de l'Agulla i demana a la seva companya d'orfenat Teresa Pou que li deixi la seva documentació a canvi d'una part del sou que rebrà a El Siglo. La Teresa accepta: és el moment de la vaga de la Canadenca i tothom passa necessitat. La Consuelo entra a treballar a El Siglo.</desc>
+  <programme start="20261219154235 +0100" stop="20261219181637 +0100" channel="TV3Cat_CAT">
+    <title lang="es">Tarda de cine - Respect</title>
+    <desc lang="es">RESPECT "Respect"Direcció: Liesl TommyGuió: Tracey Scott Wilson, Callie KhouriProducció: Metro-Goldwyn-Mayer (MGM), Bron Studios, Creative Wealth Media Finance, Cinesite, United Artists ReleasingAny: 2021Durada: 144País: Estats UnitsMúsica: Kris BowersFotografia: Kramer MorgenthauIntèrprets: Jennifer Hudson, Leroy McClain, Forest Whitaker, Tate Donovan, Marlon Wayans, Marc Maron, Tituss Burgess, Audra McDonald, Mary J. Blige, Kimberly Scott, Joshua Mikel, Lodric D. Collins, Saycon Sengbloh, Heather Headley, Gilbert Glenn Brown, Brandon Gilpin, Skye Dakota Turner, Maurice Johnson, Audrey Williams, Damani Sease, Hailey Kilgore, Brenda Nicole Moorer, Peyton Jackson, Aba Arthur, Henry Riggs, William J. Simmons, David Simpson, Chase Burgess, Alec Barnes, Shiquita JamesLa pel·lícula segueix la carrera de la cantant Aretha Franklin des que era una nena prodigi que cantava gòspel al cor de l'església on el seu pare feia de pastor, fins que va trobar una veu pròpia i va acabar sent una estrella mundial. És la història d'un triomf, però d'un triomf que amagava tot de lluites, conflictes i desenganys: el fet d'haver-se criat sense la mare, el fet d'haver sigut mare molt jove, les diferències amb la família, els problemes de parella i les dificultats de ser dona i negra en la indústria musical en concret i la societat en general.</desc>
   </programme>
-  <programme start="20261219170228 +0100" stop="20261219175659 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Infidels</title>
-    <desc lang="es">La Dani s'ofereix per treballar al bar de la Paula, que, en veure que la noia té tanta mala sort a la vida com ella, decideix contractar-la. La Joana ha d'afrontar el retorn del Peter, que arriba acompanyat per la seva nova dona (una argentina que va conèixer als Estats Units), i les ganes que l'Oriol i la Marina tenen de veure'l, fet que provocarà que els dos nens maquinin contra la nouvinguda. La Cruz discuteix amb el Jesús quan aquest vol acostar-se a la seva filla. La Lídia prova de guanyar-se el Manu i li compra roba nova, sense adonar-se que amb això està trencant els símbols del passat del noi. L'Arlet segueix trobant-se amb la Francina d'amagat de la Dani. La Paula, beguda, descuida la Clàudia, que ingereix unes pastilles i ha de ser hospitalitzada. A l'hospital es troben tots, fins i tot el Jesús.</desc>
-    <icon src="http://img.3cat.cat/multimedia/png/0/9/1584956524790.png" />
+  <programme start="20261219181637 +0100" stop="20261219195710 +0100" channel="TV3Cat_CAT">
+    <title lang="es">Tarda de cine - Pau amb xocolata</title>
+    <desc lang="es">PAU AMB XOCOLATA "Peace by Chocolate"Direcció: Jonathan KeijserGuió: Jonathan Keijser, Abdul MalikProducció: Magnetic North Pictures, United Talent AgencyAny: 2021Durada: 96País: CanadàMúsica: David BertokFotografia: Benoit BeaulieuIntèrprets: Hatem Alí, Ayham Abou Ammar, Yara Sabri, Mark Camacho, Najlaa Al Khamri, Kathryn Kirkpatrick, Mark Hachem, Alika Autran, Laurent Pitre, Cary Lawrence, Eric Davis, Clauter Alexandre, Sean Kovacs, Michel Perron, Aalia Adam, Paul Van Dyck, Lois Deller, Arthur Holden, Sid Michailidis, Sarah Levesque, Dawn Ford, Emily Lê, Harper Salis, Domenic Di Rosa, Ibrahim Dali, Justin TrudeauPel·lícula basada en fets reals. En Tareq Hadhad, un jove refugiat sirià, arriba a Antigonish, un poble del Canadà, després que durant la guerra bombardegessin la fàbrica de xocolata del seu pare i la família es quedés sense res. El seu somni és acabar els estudis de medicina que va haver d'interrompre a causa de la guerra. Al cap de poc es reuneix amb ell la resta de la família. L'Issam, el pare, que no sap estar sense fer res, comença a elaborar xocolata a la cuina de casa. L'èxit de la xocolata de l'Issam farà que en Tareq es trobi dividit entre intentar fer realitat el seu somni de ser metge o ajudar a continuar el llegat de la seva família.</desc>
   </programme>
-  <programme start="20261219175659 +0100" stop="20261219182441 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Jet lag - 1 X 2</title>
-    <desc lang="es">La Sílvia, la Diana i l'Andreu decideixen fer-se mil.lionaris, i la manera més fàcil des del seu punt de vista és fent una quiniela. La Mariona té el colesterol pels núvols i ha de fer règim. I la Carla té un nòvio que, encara que ella no ho accepti, la fa anar per on vol.</desc>
-    <icon src="http://img.3cat.cat/multimedia/jpg/5/2/1703088551525.jpg" />
-  </programme>
-  <programme start="20261219182441 +0100" stop="20261219185257 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Jet lag - Tibidabo</title>
-    <desc lang="es">La Carla surt amb un home separat que té un fill i comença a descobrir que els nens li agraden més del que ella es pensava. Per la seva banda la Mariona vol convèncer a la Sílvia de posar-se les dues un piercing.</desc>
-    <icon src="http://img.3cat.cat/multimedia/jpg/5/2/1703088551525.jpg" />
-  </programme>
-  <programme start="20261219185257 +0100" stop="20261219194530 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Sota terra - Drassanes de Barcelona: Una joia gòtica?</title>
-    <desc lang="es">De quina època són, realment, les Drassanes? En diferents gravats històrics, les Drassanes gòtiques de Barcelona apareixen representades de manera diferent a l'actual. Fins i tot en una situació diferent de l'actual. L'equip de "Sota terra" treballa per tal de saber si les actuals Drassanes són les que va construir Pere el Gran -com sempre s'ha dit- o si han patit alguna modificació important al llarg dels anys.</desc>
-    <icon src="http://img.3cat.cat/multimedia/jpg/5/9/1679409253295.jpg" />
-  </programme>
-  <programme start="20261219194530 +0100" stop="20261219195704 +0100" channel="TV3Cat_CAT">
-    <title lang="es">Talent creatiu - Héctor Moreno, il·lustrador gràfic</title>
-    <desc lang="es">L'Héctor compagina la feina de creatiu amb la seva incipient però talentosa carrera com a artista gràfic. Pinta, dissenya i adora els skates. Signa les seves obres com a H.E.K.O.R.</desc>
-    <icon src="http://img.3cat.cat/multimedia/png/3/8/1756214729583.png" />
-  </programme>
-  <programme start="20261219195704 +0100" stop="20261219202252 +0100" channel="TV3Cat_CAT">
+  <programme start="20261219195710 +0100" stop="20261219202258 +0100" channel="TV3Cat_CAT">
     <title lang="es">Atrapa'm si pots. Els millors moments.</title>
     <desc lang="es">"Atrapa'm si pots" és un "quiz show" clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. "Atrapa'm si pots" és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/1/1700643547814.jpg" />
   </programme>
-  <programme start="20261219202252 +0100" stop="20261219210000 +0100" channel="TV3Cat_CAT">
+  <programme start="20261219202258 +0100" stop="20261219210000 +0100" channel="TV3Cat_CAT">
     <title lang="es">Al cotxe -   Enric Calpena: "Queda molta història per explicar"</title>
     <sub-title lang="es">Al cotxe</sub-title>
     <desc lang="es">Enric Calpena celebra aquesta temporada el 25è aniversari del programa de divulgació històrica "En guàrdia.</desc>
