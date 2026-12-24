@@ -1301,53 +1301,55 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4383283" />
   </programme>
-  <programme start="20261224145500 +0100" stop="20261224153500 +0100" channel="LA 1">
+  <programme start="20261224145500 +0100" stop="20261224153000 +0100" channel="LA 1">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP518438" />
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="LA 1">
+  <programme start="20261224153000 +0100" stop="20261224153600 +0100" channel="LA 1">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261224154000 +0100" stop="20261224154500 +0100" channel="LA 1">
+  <programme start="20261224153600 +0100" stop="20261224153900 +0100" channel="LA 1">
     <title lang="es">El tiempo</title>
     <desc lang="es">La mejor manera de enterarse de la previsión meteorológica para los próximos días. La información del tiempo de TVE es un clásico de la historia audiovisual española. Avalada por el Instituto Nacional de Meteorología, goza de un alto nivel de acierto.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP332735" />
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224155500 +0100" channel="LA 1">
+  <programme start="20261224153900 +0100" stop="20261224155000 +0100" channel="LA 1">
     <title lang="es">Informativo territorial 2</title>
     <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP2189999" />
   </programme>
-  <programme start="20261224155500 +0100" stop="20261224175500 +0100" channel="LA 1">
+  <programme start="20261224155000 +0100" stop="20261224175600 +0100" channel="LA 1">
     <title lang="es">Tú a Boston y yo a California</title>
     <desc lang="es">Dos chicas se conocen en un campamento de verano y, aunque tienen una educación muy diferente, se parecen en todo. Una viene de la ciudad y la otra es una ruda chica del campo. Nada más conocerse se odian mutuamente, hasta que descubren una increíble sorpresa.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP171700" />
   </programme>
-  <programme start="20261224175500 +0100" stop="20261224184000 +0100" channel="LA 1">
+  <programme start="20261224175600 +0100" stop="20261224184000 +0100" channel="LA 1">
     <title lang="es">Valle Salvaje</title>
-    <desc lang="es">Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.</desc>
+    <desc lang="es">Braulio intenta convencer a Manuela de que deje de castigarse por el daño causado. Mientras, acorralada por las amenazas de Mauricio, Rosalía le pide tiempo antes de irse con él. Y Luisa revela a Pedrito que conoce que fue testigo de la muerte de Gálvez de Aguirre.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4314916" />
+    <episode-num system="onscreen">T4 Ep.132</episode-num>
   </programme>
-  <programme start="20261224184000 +0100" stop="20261224193500 +0100" channel="LA 1">
+  <programme start="20261224184000 +0100" stop="20261224194300 +0100" channel="LA 1">
     <title lang="es">La Promesa</title>
-    <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+    <desc lang="es">El sargento Vargas detiene a Leocadia por la muerte de Trini, pero Máximo logra interceder y evitar, por el momento, la prisión. Lorenzo parece que ha evitado su expulsión de La Promesa usando como excusa el giro de los acontecimientos con Leocadia.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP2162814" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490697" />
+    <episode-num system="onscreen">T1 Ep.976</episode-num>
   </programme>
-  <programme start="20261224193500 +0100" stop="20261224203000 +0100" channel="LA 1">
+  <programme start="20261224194300 +0100" stop="20261224203000 +0100" channel="LA 1">
     <title lang="es">La Promesa</title>
-    <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+    <desc lang="es">Máximo no logra evitar el arresto domiciliario de Leocadia: debe permanecer en su alcoba, custodiada por la Guardia Civil. El sargento Vargas le muestra la prueba que la convierte en sospechosa: hallaron un pañuelo con calas bordadas hallado junto al cadáver de Trini.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP2162814" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490699" />
+    <episode-num system="onscreen">T1 Ep.977</episode-num>
   </programme>
   <programme start="20261224203000 +0100" stop="20261224205500 +0100" channel="LA 1">
     <title lang="es">Telediario 2</title>
@@ -1634,43 +1636,44 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P3936296" />
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224162500 +0100" channel="LA 2">
+  <programme start="20261224153500 +0100" stop="20261224162600 +0100" channel="LA 2">
     <title lang="es">Saber y ganar</title>
-    <desc lang="es">El concurso, presentado por Jordi Hurtado, es el programa diario con más años de emisión en la historia de la televisión en España. Durante el programa, varios concursantes se enfrentan a diferentes pruebas de conocimientos culturales y de agilidad mental.</desc>
+    <desc lang="es">Programas ESPECIALES DE NAVIDAD. Primero de los 14 programas en los que participarán estudiantes de 4o de la ESO.Concursantes: IES ANTONIO MACHADO (SORIA), IES TRES MOLINOS (HUELVA).</desc>
     <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4113239" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490901" />
+    <episode-num system="onscreen">T30 Ep.690</episode-num>
   </programme>
-  <programme start="20261224162500 +0100" stop="20261224172000 +0100" channel="LA 2">
+  <programme start="20261224162600 +0100" stop="20261224172000 +0100" channel="LA 2">
     <title lang="es">El Salvaje Mar Báltico: Entre Dinamarca y Letonia</title>
     <desc lang="es">El Báltico, joven mar interior que evolucionó tras la última glaciación, cobija gran diversidad de fauna en sus aguas y en las costas que baña. El litoral que se extiende desde Dinamarca hasta Letonia tiene largas y arenosas playas sometidas a cambios constantes.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1673563" />
   </programme>
-  <programme start="20261224172000 +0100" stop="20261224175000 +0100" channel="LA 2">
+  <programme start="20261224172000 +0100" stop="20261224175100 +0100" channel="LA 2">
     <title lang="es">Un año cazando en las montañas: Un año en las montañas</title>
     <desc lang="es">Los veranos en altitud pueden ser templados y las criaturas que trepan explotan este paraíso, pero la estación es corta y los inviernos son brutales. Si sobreviven a estos cambios, los animales más resistentes saben que las estaciones y traerán recompensas cada año.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490908" />
   </programme>
-  <programme start="20261224175000 +0100" stop="20261224182000 +0100" channel="LA 2">
+  <programme start="20261224175100 +0100" stop="20261224182100 +0100" channel="LA 2">
     <title lang="es">La intrépida reina de la noche</title>
     <desc lang="es">Documental sobre la vida secreta de uno de los búhos más grandes de Europa, el búho de los Urales. Veremos el reencuentro de una pareja de búhos que fue separada por unas lluvias intensas y cómo el polluelo de otra pareja es obligado por sus padres a abandonar su nido.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490815" />
   </programme>
-  <programme start="20261224182000 +0100" stop="20261224191000 +0100" channel="LA 2">
+  <programme start="20261224182100 +0100" stop="20261224191200 +0100" channel="LA 2">
     <title lang="es">Caminando entre dinosaurios: La huérfana Triceratops</title>
     <desc lang="es">Hace 66 millones de años, una cría de Triceratops tuvo que aprender a sobrevivir sola. Hoy, paleontólogos han descubierto sus fósiles para que podamos revivir los peligros a los que tuvo que enfrentarse, entre ellos al temible T-rex.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4377386" />
   </programme>
-  <programme start="20261224191000 +0100" stop="20261224200000 +0100" channel="LA 2">
+  <programme start="20261224191200 +0100" stop="20261224200300 +0100" channel="LA 2">
     <title lang="es">Caminando entre dinosaurios: La lucha en el río del Spinosaurus</title>
     <desc lang="es">En el norte de África, hace cien millones de años, un padre Spinosaurus debe embarcarse en un peligroso viaje para alimentar a sus crías. Para llegar a su destino, debe guiar a su joven familia a través de uno de los entornos más mortíferos.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F4373123" />
   </programme>
-  <programme start="20261224200000 +0100" stop="20261224210000 +0100" channel="LA 2">
+  <programme start="20261224200300 +0100" stop="20261224210000 +0100" channel="LA 2">
     <title lang="es">Los conciertos de La 2</title>
     <sub-title lang="es">Concierto Navidad Capilla Palacio Real 2026</sub-title>
     <desc lang="es">Conciertos sinfónicos, recitales, galas líricas, música coral y de cámara. Simplemente, siéntense y disfruten de la mejor música clásica desde donde quieran. Los Conciertos de La 2 acercan más de 110 horas al año de conciertos con una nueva cita cada sábado y domingo.</desc>
@@ -2013,46 +2016,46 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4480324" />
     <episode-num system="onscreen">T2026 Ep.4850</episode-num>
   </programme>
-  <programme start="20261224145800 +0100" stop="20261224153000 +0100" channel="Antena 3">
+  <programme start="20261224145800 +0100" stop="20261224152800 +0100" channel="Antena 3">
     <title lang="es">Antena 3 Noticias 1</title>
     <desc lang="es">Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P758302" />
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224153500 +0100" channel="Antena 3">
+  <programme start="20261224152800 +0100" stop="20261224153600 +0100" channel="Antena 3">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1105271" />
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="Antena 3">
+  <programme start="20261224153600 +0100" stop="20261224155000 +0100" channel="Antena 3">
     <title lang="es">Al detalle</title>
     <desc lang="es">Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4480330" />
     <episode-num system="onscreen">T1 Ep.367</episode-num>
   </programme>
-  <programme start="20261224154000 +0100" stop="20261224154500 +0100" channel="Antena 3">
+  <programme start="20261224155000 +0100" stop="20261224155600 +0100" channel="Antena 3">
     <title lang="es">Tu tiempo con Roberto Brasero</title>
     <desc lang="es">Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P997438" />
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224170000 +0100" channel="Antena 3">
+  <programme start="20261224155600 +0100" stop="20261224170000 +0100" channel="Antena 3">
     <title lang="es">Sueños de libertad</title>
     <desc lang="es">Begoña Montes es una mujer atrapada en un matrimonio abusivo que busca la libertad para ella y su hijastra. Pero la España de 1958 no promete grandes oportunidades para una mujer sola.</desc>
     <category lang="es">Series</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4480336" />
     <episode-num system="onscreen">T1 Ep.717</episode-num>
   </programme>
-  <programme start="20261224170000 +0100" stop="20261224193000 +0100" channel="Antena 3">
+  <programme start="20261224170000 +0100" stop="20261224192500 +0100" channel="Antena 3">
     <title lang="es">Y ahora, Sonsoles</title>
     <desc lang="es">Programa de actualidad en directo presentado por Sonsoles Ónega. Contará con los mejores invitados y colaboradores en plató para comentar las noticias y sucesos más relevantes de cada día.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4480342" />
     <episode-num system="onscreen">T5 Ep.1060</episode-num>
   </programme>
-  <programme start="20261224193000 +0100" stop="20261224203000 +0100" channel="Antena 3">
+  <programme start="20261224192500 +0100" stop="20261224203000 +0100" channel="Antena 3">
     <title lang="es">Pasapalabra</title>
     <desc lang="es">El mítico concurso vuelve renovado a la que fuera su casa con Roberto Leal al frente del formato. Pasapalabra es uno de los formatos más queridos por la audiencia, con 20 años de historia en la televisión española, se trata de uno de los concursos más potentes a nivel internacional.</desc>
     <category lang="es">Entretenimiento</category>
@@ -2337,14 +2340,14 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261224153200 +0100" stop="20261224190000 +0100" channel="Cuatro">
+  <programme start="20261224153200 +0100" stop="20261224185900 +0100" channel="Cuatro">
     <title lang="es">Todo es mentira</title>
     <desc lang="es">Espacio que analiza las noticias falsas y los bulos que inundan las páginas de los diarios y las redes sociales. Risto Mejide y su equipo ponen humor a este ácido análisis de la actualidad.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4488507" />
     <episode-num system="onscreen">T11 Ep.102</episode-num>
   </programme>
-  <programme start="20261224190000 +0100" stop="20261224200000 +0100" channel="Cuatro">
+  <programme start="20261224185900 +0100" stop="20261224200000 +0100" channel="Cuatro">
     <title lang="es">Lo sabe, no lo sabe</title>
     <desc lang="es">Xuso Jones recorre la geografía española para hacer participar a la ciudadanía en un concurso de preguntas, en el que pueden ganar hasta 50.000 euros.</desc>
     <category lang="es">Entretenimiento</category>
@@ -2603,39 +2606,39 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4488527" />
     <episode-num system="onscreen">T6 Ep.82</episode-num>
   </programme>
-  <programme start="20261224145600 +0100" stop="20261224153500 +0100" channel="Telecinco">
+  <programme start="20261224145600 +0100" stop="20261224153700 +0100" channel="Telecinco">
     <title lang="es">Informativos Telecinco</title>
     <desc lang="es">Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P3899147" />
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154500 +0100" channel="Telecinco">
+  <programme start="20261224153700 +0100" stop="20261224155000 +0100" channel="Telecinco">
     <title lang="es">El Desmarque Telecinco</title>
     <desc lang="es">El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4207085" />
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224155000 +0100" channel="Telecinco">
+  <programme start="20261224155000 +0100" stop="20261224155900 +0100" channel="Telecinco">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261224155000 +0100" stop="20261224183000 +0100" channel="Telecinco">
+  <programme start="20261224155900 +0100" stop="20261224183000 +0100" channel="Telecinco">
     <title lang="es">La tarde se mueve</title>
     <desc lang="es">Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4488529" />
     <episode-num system="onscreen">T1 Ep.56</episode-num>
   </programme>
-  <programme start="20261224183000 +0100" stop="20261224193000 +0100" channel="Telecinco">
+  <programme start="20261224183000 +0100" stop="20261224192500 +0100" channel="Telecinco">
     <title lang="es">Rueda la Letra</title>
     <desc lang="es">Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4488531" />
     <episode-num system="onscreen">T1 Ep.92</episode-num>
   </programme>
-  <programme start="20261224193000 +0100" stop="20261224204500 +0100" channel="Telecinco">
+  <programme start="20261224192500 +0100" stop="20261224204500 +0100" channel="Telecinco">
     <title lang="es">¡Allá tú! Diarios</title>
     <desc lang="es">Regreso del mítico concurso que pone a prueba la capacidad de negociación de los concursantes. Pone a prueba la capacidad de negociación, intuición y templanza a la hora de tomar decisiones de 22 concursantes en cada programa.</desc>
     <category lang="es">Entretenimiento</category>
@@ -2888,14 +2891,14 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP985259" />
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224170000 +0100" channel="La Sexta">
+  <programme start="20261224153000 +0100" stop="20261224170100 +0100" channel="La Sexta">
     <title lang="es">Zapeando</title>
     <desc lang="es">En 'Zapeando' se hace eco de los que se cuece en las Redes Sociales, comentan y hacen quinielas con las audiencias, elaboran divertidos montajes y, por supuesto, tampoco faltan vídeos de zapping. 'Zapeando' pone su ojo crítico en los detalles más sutiles de programas, series, concursos, informativos... Detalles que quizá a los espectadores se le han escapado pero no a los guionistas de este programa.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4480261" />
     <episode-num system="onscreen">T14 Ep.3257</episode-num>
   </programme>
-  <programme start="20261224170000 +0100" stop="20261224200000 +0100" channel="La Sexta">
+  <programme start="20261224170100 +0100" stop="20261224200000 +0100" channel="La Sexta">
     <title lang="es">Dune</title>
     <desc lang="es">La historia de Paul Atreides, un joven brillante que ha nacido con un destino más grande que él mismo. En esta epopeya, deberá viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su gente.</desc>
     <category lang="es">Cine</category>
@@ -23342,51 +23345,50 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490695" />
     <episode-num system="onscreen">T3 Ep.89</episode-num>
   </programme>
-  <programme start="20261224145500 +0100" stop="20261224153500 +0100" channel="DAZN MotoGP">
+  <programme start="20261224145500 +0100" stop="20261224153000 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP518438" />
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="DAZN MotoGP">
+  <programme start="20261224153000 +0100" stop="20261224153600 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261224154000 +0100" stop="20261224154500 +0100" channel="DAZN MotoGP">
+  <programme start="20261224153600 +0100" stop="20261224153900 +0100" channel="DAZN MotoGP">
     <title lang="es">El tiempo</title>
     <desc lang="es">La mejor manera de enterarse de la previsión meteorológica para los próximos días. La información del tiempo de TVE es un clásico de la historia audiovisual española. Avalada por el Instituto Nacional de Meteorología, goza de un alto nivel de acierto.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP332735" />
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261224153900 +0100" stop="20261224155000 +0100" channel="DAZN MotoGP">
     <title lang="es">Informativo territorial 2</title>
     <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP2189999" />
   </programme>
-  <programme start="20261224155500 +0100" stop="20261224175500 +0100" channel="DAZN MotoGP">
+  <programme start="20261224155000 +0100" stop="20261224175600 +0100" channel="DAZN MotoGP">
     <title lang="es">Tú a Boston y yo a California</title>
     <desc lang="es">Dos chicas se conocen en un campamento de verano y, aunque tienen una educación muy diferente, se parecen en todo. Una viene de la ciudad y la otra es una ruda chica del campo. Nada más conocerse se odian mutuamente, hasta que descubren una increíble sorpresa.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP171700" />
   </programme>
-  <programme start="20261224175500 +0100" stop="20261224184000 +0100" channel="DAZN MotoGP">
+  <programme start="20261224175600 +0100" stop="20261224184000 +0100" channel="DAZN MotoGP">
     <title lang="es">Valle Salvaje</title>
     <desc lang="es">Braulio intenta convencer a Manuela de que deje de castigarse por el daño causado. Mientras, acorralada por las amenazas de Mauricio, Rosalía le pide tiempo antes de irse con él. Y Luisa revela a Pedrito que conoce que fue testigo de la muerte de Gálvez de Aguirre.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490689" />
     <episode-num system="onscreen">T4 Ep.132</episode-num>
   </programme>
-  <programme start="20261224184000 +0100" stop="20261224193500 +0100" channel="DAZN MotoGP">
+  <programme start="20261224184000 +0100" stop="20261224194300 +0100" channel="DAZN MotoGP">
     <title lang="es">La Promesa</title>
     <desc lang="es">El sargento Vargas detiene a Leocadia por la muerte de Trini, pero Máximo logra interceder y evitar, por el momento, la prisión. Lorenzo parece que ha evitado su expulsión de La Promesa usando como excusa el giro de los acontecimientos con Leocadia.</desc>
     <category lang="es">Series</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490697" />
     <episode-num system="onscreen">T1 Ep.976</episode-num>
   </programme>
-  <programme start="20261224193500 +0100" stop="20261224203000 +0100" channel="DAZN MotoGP">
+  <programme start="20261224194300 +0100" stop="20261224203000 +0100" channel="DAZN MotoGP">
     <title lang="es">La Promesa</title>
     <desc lang="es">Máximo no logra evitar el arresto domiciliario de Leocadia: debe permanecer en su alcoba, custodiada por la Guardia Civil. El sargento Vargas le muestra la prueba que la convierte en sospechosa: hallaron un pañuelo con calas bordadas hallado junto al cadáver de Trini.</desc>
     <category lang="es">Series</category>
@@ -23477,51 +23479,50 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490695" />
     <episode-num system="onscreen">T3 Ep.89</episode-num>
   </programme>
-  <programme start="20261225145500 +0100" stop="20261225153500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225145500 +0100" stop="20261225153000 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP518438" />
   </programme>
-  <programme start="20261225153500 +0100" stop="20261225154000 +0100" channel="DAZN MotoGP">
+  <programme start="20261225153000 +0100" stop="20261225153600 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261225154000 +0100" stop="20261225154500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225153600 +0100" stop="20261225153900 +0100" channel="DAZN MotoGP">
     <title lang="es">El tiempo</title>
     <desc lang="es">La mejor manera de enterarse de la previsión meteorológica para los próximos días. La información del tiempo de TVE es un clásico de la historia audiovisual española. Avalada por el Instituto Nacional de Meteorología, goza de un alto nivel de acierto.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP332735" />
   </programme>
-  <programme start="20261225154500 +0100" stop="20261225155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225153900 +0100" stop="20261225155000 +0100" channel="DAZN MotoGP">
     <title lang="es">Informativo territorial 2</title>
     <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP2189999" />
   </programme>
-  <programme start="20261225155500 +0100" stop="20261225175500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225155000 +0100" stop="20261225175600 +0100" channel="DAZN MotoGP">
     <title lang="es">Tú a Boston y yo a California</title>
     <desc lang="es">Dos chicas se conocen en un campamento de verano y, aunque tienen una educación muy diferente, se parecen en todo. Una viene de la ciudad y la otra es una ruda chica del campo. Nada más conocerse se odian mutuamente, hasta que descubren una increíble sorpresa.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP171700" />
   </programme>
-  <programme start="20261225175500 +0100" stop="20261225184000 +0100" channel="DAZN MotoGP">
+  <programme start="20261225175600 +0100" stop="20261225184000 +0100" channel="DAZN MotoGP">
     <title lang="es">Valle Salvaje</title>
     <desc lang="es">Braulio intenta convencer a Manuela de que deje de castigarse por el daño causado. Mientras, acorralada por las amenazas de Mauricio, Rosalía le pide tiempo antes de irse con él. Y Luisa revela a Pedrito que conoce que fue testigo de la muerte de Gálvez de Aguirre.</desc>
     <category lang="es">Series</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490689" />
     <episode-num system="onscreen">T4 Ep.132</episode-num>
   </programme>
-  <programme start="20261225184000 +0100" stop="20261225193500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225184000 +0100" stop="20261225194300 +0100" channel="DAZN MotoGP">
     <title lang="es">La Promesa</title>
     <desc lang="es">El sargento Vargas detiene a Leocadia por la muerte de Trini, pero Máximo logra interceder y evitar, por el momento, la prisión. Lorenzo parece que ha evitado su expulsión de La Promesa usando como excusa el giro de los acontecimientos con Leocadia.</desc>
     <category lang="es">Series</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490697" />
     <episode-num system="onscreen">T1 Ep.976</episode-num>
   </programme>
-  <programme start="20261225193500 +0100" stop="20261225203000 +0100" channel="DAZN MotoGP">
+  <programme start="20261225194300 +0100" stop="20261225203000 +0100" channel="DAZN MotoGP">
     <title lang="es">La Promesa</title>
     <desc lang="es">Máximo no logra evitar el arresto domiciliario de Leocadia: debe permanecer en su alcoba, custodiada por la Guardia Civil. El sargento Vargas le muestra la prueba que la convierte en sospechosa: hallaron un pañuelo con calas bordadas hallado junto al cadáver de Trini.</desc>
     <category lang="es">Series</category>
@@ -80806,11 +80807,17 @@
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/385940/vertical/?h=400" />
   </programme>
-  <programme start="20261224144500 +0100" stop="20261224160500 +0100" channel="Cuéntame">
+  <programme start="20261224144500 +0100" stop="20261224160400 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T2 - Episodio 13: Mutilado y caballero</title>
     <desc lang="es">Mientras en sigue vigente en España la Ley de vagos y maleantes, aparece un misterioso vagabundo. Antonio recoge los resultados médicos de su madre. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/1604749/vertical/?h=400" />
+  </programme>
+  <programme start="20261224160400 +0100" stop="20261224171400 +0100" channel="Cuéntame">
+    <title lang="es">Cuéntame cómo pasó - T4 - Episodio 13: El principio del fin</title>
+    <desc lang="es">La familia Alcántara se dispone a pasar la Navidad en un ambiente de temor y expectación. El cónsul alemán, Eugenio Beihl, sigue secuestrado. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
+    <category lang="es">Series</category>
+    <icon src="https://img2.rtve.es/v/720421/vertical/?h=400" />
   </programme>
   <programme start="20261224171500 +0100" stop="20261224183200 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T6 - Episodio 6: Polvorones bajo palio</title>
@@ -84906,18 +84913,6 @@
   <programme start="20261224185000 +0100" stop="20261224205500 +0100" channel="Sport 1">
     <title lang="es">E3D - Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</title>
     <desc lang="es">La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
-  </programme>
-  <programme start="20261224190000 +0100" stop="20261224190000 +0100" channel="Sport 3">
-    <title lang="es">Tot Costa</title>
-    <sub-title lang="es">Anàlisi rigorós, però també desenfadat, de tota l'actualitat esportiva</sub-title>
-    <desc lang="es">Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.</desc>
-    <icon src="http://img.3cat.cat/multimedia/png/5/1/1773910250715.png" />
-  </programme>
-  <programme start="20261224190000 +0100" stop="20261224190000 +0100" channel="Sport 3">
-    <title lang="es">Tot Costa</title>
-    <sub-title lang="es">Anàlisi rigorós, però també desenfadat, de tota l'actualitat esportiva</sub-title>
-    <desc lang="es">Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.</desc>
-    <icon src="http://img.3cat.cat/multimedia/png/5/1/1773910250715.png" />
   </programme>
   <programme start="20261224000459 +0100" stop="20261224004719 +0100" channel="BonDia.TV">
     <title lang="es">Nervi - Qui és el teu mirall? Amb Àngels Gonyalons</title>
