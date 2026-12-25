@@ -1146,7 +1146,7 @@
   </channel>
   <channel id="Somos Cine">
     <display-name lang="es">Somos Cine</display-name>
-    <url>http://www.rtve.es</url>
+    <url>http://www.Nomentero_EPG</url>
   </channel>
   <channel id="La Revuelta">
     <display-name lang="es">La Revuelta</display-name>
@@ -1298,19 +1298,19 @@
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP4490683" />
   </programme>
-  <programme start="20261225102200 +0100" stop="20261225113500 +0100" channel="LA 1">
+  <programme start="20261225102200 +0100" stop="20261225113100 +0100" channel="LA 1">
     <title lang="es">Raphael: yo sigo siendo aquél</title>
     <desc lang="es">Gala musical de la mano del célebre cantante español de baladas Raphael, en un especial de Nochebuena antes de estrenar una nueva gira de conciertos en el año nuevo. El artista contará con la colaboración de invitados especiales.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489237" />
   </programme>
-  <programme start="20261225113500 +0100" stop="20261225123500 +0100" channel="LA 1">
+  <programme start="20261225113100 +0100" stop="20261225123400 +0100" channel="LA 1">
     <title lang="es">Telepasión 2026: Todo por Telepasión</title>
     <desc lang="es">Paula Vázquez, Javi Hoyos y Aitor Albizua protagonizan una parodia de ambiciones y lealtades que les lleva hasta el hotel Villa Telepasión, donde se celebra la gran fiesta familiar de la televisión en España.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489235" />
   </programme>
-  <programme start="20261225123500 +0100" stop="20261225145500 +0100" channel="LA 1">
+  <programme start="20261225123400 +0100" stop="20261225145400 +0100" channel="LA 1">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">70 superestrellas</sub-title>
     <desc lang="es">TVE ofrece un espacio que busca la cara más fresca y sorprendente de algunas de las mejores imágenes que Televisión Española ha mostrado en las últimas décadas. El programa de producción propia, dirigido por Pedro Santos, permite al espectador disfrutar y sorprenderse con el viaje al pasado que le ofrece este programa.</desc>
@@ -1318,13 +1318,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489243" />
     <episode-num system="onscreen">T15</episode-num>
   </programme>
-  <programme start="20261225145500 +0100" stop="20261225155000 +0100" channel="LA 1">
+  <programme start="20261225145400 +0100" stop="20261225154800 +0100" channel="LA 1">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP518438" />
   </programme>
-  <programme start="20261225155000 +0100" stop="20261225155500 +0100" channel="LA 1">
+  <programme start="20261225154800 +0100" stop="20261225155500 +0100" channel="LA 1">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
@@ -1582,7 +1582,7 @@
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P3259398" />
   </programme>
-  <programme start="20261225095900 +0100" stop="20261225113000 +0100" channel="LA 2">
+  <programme start="20261225095900 +0100" stop="20261225112700 +0100" channel="LA 2">
     <title lang="es">El día del señor</title>
     <sub-title lang="es">Misa de Navidad</sub-title>
     <desc lang="es">Retransmisiones Santa Misa Católica.</desc>
@@ -1590,7 +1590,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490920" />
     <episode-num system="onscreen">T2026</episode-num>
   </programme>
-  <programme start="20261225113000 +0100" stop="20261225120000 +0100" channel="LA 2">
+  <programme start="20261225112700 +0100" stop="20261225120000 +0100" channel="LA 2">
     <title lang="es">Pueblo de Dios</title>
     <sub-title lang="es">Segovia, iglesia de piedras vivas</sub-title>
     <desc lang="es">En el hogar ''Padre François'' que la fraternidad Cristiana de Personas con Discapacidad tiene en la ciudad de Segovia, se ha creado una familia y ofrece autonomía a quienes conviven con limitaciones físicas.</desc>
@@ -1598,7 +1598,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490974" />
     <episode-num system="onscreen">T19/20</episode-num>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225123000 +0100" channel="LA 2">
+  <programme start="20261225120000 +0100" stop="20261225122900 +0100" channel="LA 2">
     <title lang="es">El día del señor</title>
     <sub-title lang="es">Misa de Navidad</sub-title>
     <desc lang="es">Retransmisiones Santa Misa Católica.</desc>
@@ -1606,7 +1606,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490920" />
     <episode-num system="onscreen">T2026</episode-num>
   </programme>
-  <programme start="20261225123000 +0100" stop="20261225134000 +0100" channel="LA 2">
+  <programme start="20261225122900 +0100" stop="20261225134000 +0100" channel="LA 2">
     <title lang="es">Los conciertos de La 2</title>
     <sub-title lang="es">OCRTVE Concierto Navidad - Teatro Monumental</sub-title>
     <desc lang="es">Desde el Teatro Monumental, concierto a cargo de la Orquesta Sinfónica y Coro RTVE bajo la dirección de Alexandre Bloch.</desc>
@@ -1614,28 +1614,28 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490893" />
     <episode-num system="onscreen">T28</episode-num>
   </programme>
-  <programme start="20261225134000 +0100" stop="20261225143500 +0100" channel="LA 2">
+  <programme start="20261225134000 +0100" stop="20261225143800 +0100" channel="LA 2">
     <title lang="es">El cazador</title>
     <desc lang="es">Concurso de preguntas y respuestas en el que concursantes anónimos luchan frente a un concursante profesional de la televisión para obtener un gran premio final. En el programa, los cuatro concursantes unirán sus conocimientos para ganar al 'cazador'.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P2183785" />
     <episode-num system="onscreen">T8 Ep.179</episode-num>
   </programme>
-  <programme start="20261225143500 +0100" stop="20261225153500 +0100" channel="LA 2">
+  <programme start="20261225143800 +0100" stop="20261225153600 +0100" channel="LA 2">
     <title lang="es">El cazador</title>
     <desc lang="es">Concurso de preguntas y respuestas en el que concursantes anónimos luchan frente a un concursante profesional de la televisión para obtener un gran premio final. En el programa, los cuatro concursantes unirán sus conocimientos para ganar al 'cazador'.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P2184242" />
     <episode-num system="onscreen">T8 Ep.180</episode-num>
   </programme>
-  <programme start="20261225153500 +0100" stop="20261225162500 +0100" channel="LA 2">
+  <programme start="20261225153600 +0100" stop="20261225162800 +0100" channel="LA 2">
     <title lang="es">Saber y ganar</title>
     <desc lang="es">Programas ESPECIALES DE NAVIDAD. Segundo de los 14 programas en los que participarán estudiantes de 4o de la ESO.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490912" />
     <episode-num system="onscreen">T30 Ep.691</episode-num>
   </programme>
-  <programme start="20261225162500 +0100" stop="20261225172000 +0100" channel="LA 2">
+  <programme start="20261225162800 +0100" stop="20261225172000 +0100" channel="LA 2">
     <title lang="es">El Salvaje Mar Báltico: Entre Estonia y Finlandia</title>
     <desc lang="es">El litoral que se extiende desde Estonia a Finlandia comprende decenas de miles de islas, la isla sueca de Gotland y el mar del archipiélago finlandés, de playas pedregosas y llanas y de altos acantilados de piedra caliza.</desc>
     <category lang="es">Documentales</category>
@@ -1975,19 +1975,13 @@
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P3878724" />
   </programme>
-  <programme start="20261225060000 +0100" stop="20261225064500 +0100" channel="Antena 3">
-    <title lang="es">Juwelo</title>
-    <desc lang="es">Programa de televenta directa de joyería.</desc>
-    <category lang="es">Ocio y Aficiones</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P3878724" />
-  </programme>
-  <programme start="20261225064500 +0100" stop="20261225070000 +0100" channel="Antena 3">
+  <programme start="20261225061600 +0100" stop="20261225063100 +0100" channel="Antena 3">
     <title lang="es">Pazy: Que te recuerden como has vivido</title>
     <desc lang="es">Pazy: Que te recuerden como has vivido.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MMEGAP4293545" />
   </programme>
-  <programme start="20261225070000 +0100" stop="20261225071900 +0100" channel="Antena 3">
+  <programme start="20261225063100 +0100" stop="20261225071900 +0100" channel="Antena 3">
     <title lang="es">Pelopicopata</title>
     <desc lang="es">Docudrama en el que se muestran cuatro historias reales sobre las relaciones entre animales y seres humanos. El espacio cuenta también con una sección en la que personajes famosos presentan a sus mascotas.</desc>
     <category lang="es">Entretenimiento</category>
@@ -1999,32 +1993,32 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4489749" />
   </programme>
-  <programme start="20261225093000 +0100" stop="20261225123000 +0100" channel="Antena 3">
+  <programme start="20261225093000 +0100" stop="20261225122600 +0100" channel="Antena 3">
     <title lang="es">Nochebuena con tu cara me suena</title>
     <desc lang="es">Nochebuena con tu cara me suena.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4489751" />
   </programme>
-  <programme start="20261225123000 +0100" stop="20261225135500 +0100" channel="Antena 3">
+  <programme start="20261225122600 +0100" stop="20261225135400 +0100" channel="Antena 3">
     <title lang="es">Cocina abierta de Karlos Arguiñano</title>
     <desc lang="es">Karlos Arguiñano, el cocinero más famoso de la televisión, ofrece cada día nuevas recetas y trucos culinarios en este programa de Antena 3. El cocinero vasco hace las delicias de los aficionados a los fogones ofreciendo a diario ideas para realizar suculentos platos.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MNOVAP3899491" />
   </programme>
-  <programme start="20261225135500 +0100" stop="20261225150000 +0100" channel="Antena 3">
+  <programme start="20261225135400 +0100" stop="20261225145900 +0100" channel="Antena 3">
     <title lang="es">La ruleta de la suerte</title>
     <desc lang="es">Concurso presentado por Jorge Fernández. Cada día participan tres concursantes que se enfrentan a un panel en blanco en el que los jugadores deben adivinar las letras correctas que forman una palabra o una frase con la ayuda de una ruleta que cuenta con 24 opciones. Según la opción elegida, los concursantes pueden comprar una vocal o intentar resolver directamente el puzzle.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4481402" />
     <episode-num system="onscreen">T2026 Ep.4607</episode-num>
   </programme>
-  <programme start="20261225150000 +0100" stop="20261225154500 +0100" channel="Antena 3">
+  <programme start="20261225145900 +0100" stop="20261225153200 +0100" channel="Antena 3">
     <title lang="es">Antena 3 Noticias 1</title>
     <desc lang="es">Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P758302" />
   </programme>
-  <programme start="20261225154500 +0100" stop="20261225155000 +0100" channel="Antena 3">
+  <programme start="20261225153200 +0100" stop="20261225155000 +0100" channel="Antena 3">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.</desc>
     <category lang="es">Información</category>
@@ -2036,13 +2030,13 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4214947" />
   </programme>
-  <programme start="20261225155500 +0100" stop="20261225160000 +0100" channel="Antena 3">
+  <programme start="20261225155500 +0100" stop="20261225155900 +0100" channel="Antena 3">
     <title lang="es">Tu tiempo con Roberto Brasero</title>
     <desc lang="es">Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P997438" />
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225175500 +0100" channel="Antena 3">
+  <programme start="20261225155900 +0100" stop="20261225175500 +0100" channel="Antena 3">
     <title lang="es">Padre no hay más que uno 3</title>
     <desc lang="es">Se acercan las Navidades y la familia de "Padre no hay más que uno" se enfrenta a nuevas y divertidas peripecias. Los niños rompen accidentalmente una figurilla del Belén de colección de su padre y deben conseguir por todos los medios una igual, el problema es que es una pieza única de anticuario.</desc>
     <category lang="es">Cine</category>
@@ -2346,43 +2340,43 @@
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P2130469" />
   </programme>
-  <programme start="20261225095500 +0100" stop="20261225111500 +0100" channel="Cuatro">
+  <programme start="20261225095500 +0100" stop="20261225111700 +0100" channel="Cuatro">
     <title lang="es">Volando voy: Comarcas norte de Granada</title>
     <desc lang="es">En este programa, Jesús Calleja visita las comarcas del norte de Granada, lleno de Cárcavas, cañones y desfiladeros increíbles. Para que este paisaje no caiga en el olvido, Calleja va a montar la misión más multitudinaria de la historia del programa.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1729315" />
   </programme>
-  <programme start="20261225111500 +0100" stop="20261225123500 +0100" channel="Cuatro">
+  <programme start="20261225111700 +0100" stop="20261225123600 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: España, sin ir más lejos: Asturias</title>
     <desc lang="es">El programa se adentra en Asturias de la mano de los 'influencers' Pelayo Díaz e Isasaweis y la surfista Lucía Martiño. Imponentes montañas, ciudades señoriales, villas marineras y una contundente y deliciosa gastronomía caracterizan esta rica y valorada tierra.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1809574" />
   </programme>
-  <programme start="20261225123500 +0100" stop="20261225140000 +0100" channel="Cuatro">
+  <programme start="20261225123600 +0100" stop="20261225135700 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: Costa de Almería</title>
     <desc lang="es">''Viajeros Cuatro'' recorre la Costa de Almería para descubrir sus pequeños pueblos marineros, algunas de las playas más salvajes y espectaculares del Mediterráneo y unos fondos marinos únicos. Un viaje por un rincón del sur donde el mar de plástico convive con un litoral de gran belleza natural.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4367218" />
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225145500 +0100" channel="Cuatro">
+  <programme start="20261225135700 +0100" stop="20261225145800 +0100" channel="Cuatro">
     <title lang="es">Noticias Cuatro mediodía</title>
     <desc lang="es">Alba Lago repasa cada sobremesa las últimas noticias que marcan la actualidad informativa mundial. Un análisis con rigor de toda la realidad política, social y cultural.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3890348" />
   </programme>
-  <programme start="20261225145500 +0100" stop="20261225152000 +0100" channel="Cuatro">
+  <programme start="20261225145800 +0100" stop="20261225152100 +0100" channel="Cuatro">
     <title lang="es">ElDesmarque de Cuatro mediodía. Lunes a viernes</title>
     <desc lang="es">Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, ''El Desmarque de Cuatro'' ofrece imágenes curiosas del universo deportivo.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4371446" />
   </programme>
-  <programme start="20261225152000 +0100" stop="20261225153500 +0100" channel="Cuatro">
+  <programme start="20261225152100 +0100" stop="20261225153400 +0100" channel="Cuatro">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261225153500 +0100" stop="20261225182000 +0100" channel="Cuatro">
+  <programme start="20261225153400 +0100" stop="20261225182000 +0100" channel="Cuatro">
     <title lang="es">El médico</title>
     <desc lang="es">En la Inglaterra del siglo XI, el joven Rob Cole se queda huérfano al morir su madre víctima de una extraña enfermedad.</desc>
     <category lang="es">Cine</category>
@@ -2608,39 +2602,39 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4213654" />
     <episode-num system="onscreen">T11 Ep.1</episode-num>
   </programme>
-  <programme start="20261225095400 +0100" stop="20261225134000 +0100" channel="Telecinco">
+  <programme start="20261225095400 +0100" stop="20261225133900 +0100" channel="Telecinco">
     <title lang="es">Got Talent España</title>
     <desc lang="es">Concurso que busca nuevas promesas en distintas disciplinas artísticas como el canto, el baile, la magia o el humor, entre otros. Los aspirantes mostrarán sus habilidades frente a un jurado compuesto por Lorena Castell, Carlos Latre, Paula Echevarría y Risto Mejide.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4217652" />
     <episode-num system="onscreen">T11 Ep.2</episode-num>
   </programme>
-  <programme start="20261225134000 +0100" stop="20261225150000 +0100" channel="Telecinco">
+  <programme start="20261225133900 +0100" stop="20261225145900 +0100" channel="Telecinco">
     <title lang="es">El precio justo</title>
     <desc lang="es">Concurso basado en la habilidad de los participantes para poder acertar el precio de los objetos que se le presentan sin pasarse de su precio justo. Estrenado en Estados Unidos en 1956, ''El precio justo'' es el concurso más longevo de la historia de la televisión.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4489845" />
     <episode-num system="onscreen">T3 Ep.65</episode-num>
   </programme>
-  <programme start="20261225150000 +0100" stop="20261225153000 +0100" channel="Telecinco">
+  <programme start="20261225145900 +0100" stop="20261225153300 +0100" channel="Telecinco">
     <title lang="es">Informativos Telecinco Fin de Semana</title>
     <desc lang="es">Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P756592" />
   </programme>
-  <programme start="20261225153000 +0100" stop="20261225154500 +0100" channel="Telecinco">
+  <programme start="20261225153300 +0100" stop="20261225154700 +0100" channel="Telecinco">
     <title lang="es">ElDesmarque Telecinco fin de semana</title>
     <desc lang="es">El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4208551" />
   </programme>
-  <programme start="20261225154500 +0100" stop="20261225160000 +0100" channel="Telecinco">
+  <programme start="20261225154700 +0100" stop="20261225155900 +0100" channel="Telecinco">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225210000 +0100" channel="Telecinco">
+  <programme start="20261225155900 +0100" stop="20261225210000 +0100" channel="Telecinco">
     <title lang="es">Fiesta</title>
     <desc lang="es">Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.</desc>
     <category lang="es">Entretenimiento</category>
@@ -2876,37 +2870,37 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261225104900 +0100" stop="20261225125000 +0100" channel="La Sexta">
+  <programme start="20261225104900 +0100" stop="20261225125200 +0100" channel="La Sexta">
     <title lang="es">Equipo de investigación</title>
     <desc lang="es">Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261225125000 +0100" stop="20261225140000 +0100" channel="La Sexta">
+  <programme start="20261225125200 +0100" stop="20261225135500 +0100" channel="La Sexta">
     <title lang="es">Equipo de investigación</title>
     <desc lang="es">Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261225140000 +0100" stop="20261225150500 +0100" channel="La Sexta">
+  <programme start="20261225135500 +0100" stop="20261225150400 +0100" channel="La Sexta">
     <title lang="es">laSexta Noticias</title>
     <desc lang="es">Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP575379" />
   </programme>
-  <programme start="20261225150500 +0100" stop="20261225151500 +0100" channel="La Sexta">
+  <programme start="20261225150400 +0100" stop="20261225151600 +0100" channel="La Sexta">
     <title lang="es">laSexta Deportes</title>
     <desc lang="es">Conducido por José Luis Sánchez, este espacio ofrece la más completa información del fútbol, el baloncesto nacional e internacional y lo más destacado del deporte en general. Para analizar los eventos y las polémicas, el programa cuenta con la opinión de especialistas.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP764081" />
   </programme>
-  <programme start="20261225151500 +0100" stop="20261225153000 +0100" channel="La Sexta">
+  <programme start="20261225151600 +0100" stop="20261225152900 +0100" channel="La Sexta">
     <title lang="es">laSexta Meteo</title>
     <desc lang="es">Tras el informativo, ''laSexta Meteo'' ofrecerá al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente de nuestro planeta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP985259" />
   </programme>
-  <programme start="20261225153000 +0100" stop="20261225180500 +0100" channel="La Sexta">
+  <programme start="20261225152900 +0100" stop="20261225180500 +0100" channel="La Sexta">
     <title lang="es">Atrápame si puedes</title>
     <desc lang="es">El estafador y maestro del engaño Frank Abagnale Jr. se hace pasar por médico, abogado y piloto de avión antes de cumplir dieciocho años, pero debe ir siempre un paso por delante del agente del FBI que está decidido a llevarle ante la justicia.</desc>
     <category lang="es">Cine</category>
@@ -23664,19 +23658,19 @@
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP4490683" />
   </programme>
-  <programme start="20261225102200 +0100" stop="20261225113500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225102200 +0100" stop="20261225113100 +0100" channel="DAZN MotoGP">
     <title lang="es">Raphael: yo sigo siendo aquél</title>
     <desc lang="es">Gala musical de la mano del célebre cantante español de baladas Raphael, en un especial de Nochebuena antes de estrenar una nueva gira de conciertos en el año nuevo. El artista contará con la colaboración de invitados especiales.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489237" />
   </programme>
-  <programme start="20261225113500 +0100" stop="20261225123500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225113100 +0100" stop="20261225123400 +0100" channel="DAZN MotoGP">
     <title lang="es">Telepasión 2026: Todo por Telepasión</title>
     <desc lang="es">Paula Vázquez, Javi Hoyos y Aitor Albizua protagonizan una parodia de ambiciones y lealtades que les lleva hasta el hotel Villa Telepasión, donde se celebra la gran fiesta familiar de la televisión en España.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489235" />
   </programme>
-  <programme start="20261225123500 +0100" stop="20261225145500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225123400 +0100" stop="20261225145400 +0100" channel="DAZN MotoGP">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">70 superestrellas</sub-title>
     <desc lang="es">TVE ofrece un espacio que busca la cara más fresca y sorprendente de algunas de las mejores imágenes que Televisión Española ha mostrado en las últimas décadas. El programa de producción propia, dirigido por Pedro Santos, permite al espectador disfrutar y sorprenderse con el viaje al pasado que le ofrece este programa.</desc>
@@ -23684,13 +23678,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489243" />
     <episode-num system="onscreen">T15</episode-num>
   </programme>
-  <programme start="20261225145500 +0100" stop="20261225155000 +0100" channel="DAZN MotoGP">
+  <programme start="20261225145400 +0100" stop="20261225154800 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP518438" />
   </programme>
-  <programme start="20261225155000 +0100" stop="20261225155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261225154800 +0100" stop="20261225155500 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
@@ -23774,19 +23768,19 @@
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP4490683" />
   </programme>
-  <programme start="20261226102200 +0100" stop="20261226113500 +0100" channel="DAZN MotoGP">
+  <programme start="20261226102200 +0100" stop="20261226113100 +0100" channel="DAZN MotoGP">
     <title lang="es">Raphael: yo sigo siendo aquél</title>
     <desc lang="es">Gala musical de la mano del célebre cantante español de baladas Raphael, en un especial de Nochebuena antes de estrenar una nueva gira de conciertos en el año nuevo. El artista contará con la colaboración de invitados especiales.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489237" />
   </programme>
-  <programme start="20261226113500 +0100" stop="20261226123500 +0100" channel="DAZN MotoGP">
+  <programme start="20261226113100 +0100" stop="20261226123400 +0100" channel="DAZN MotoGP">
     <title lang="es">Telepasión 2026: Todo por Telepasión</title>
     <desc lang="es">Paula Vázquez, Javi Hoyos y Aitor Albizua protagonizan una parodia de ambiciones y lealtades que les lleva hasta el hotel Villa Telepasión, donde se celebra la gran fiesta familiar de la televisión en España.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489235" />
   </programme>
-  <programme start="20261226123500 +0100" stop="20261226145500 +0100" channel="DAZN MotoGP">
+  <programme start="20261226123400 +0100" stop="20261226145400 +0100" channel="DAZN MotoGP">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">70 superestrellas</sub-title>
     <desc lang="es">TVE ofrece un espacio que busca la cara más fresca y sorprendente de algunas de las mejores imágenes que Televisión Española ha mostrado en las últimas décadas. El programa de producción propia, dirigido por Pedro Santos, permite al espectador disfrutar y sorprenderse con el viaje al pasado que le ofrece este programa.</desc>
@@ -23794,13 +23788,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4489243" />
     <episode-num system="onscreen">T15</episode-num>
   </programme>
-  <programme start="20261226145500 +0100" stop="20261226155000 +0100" channel="DAZN MotoGP">
+  <programme start="20261226145400 +0100" stop="20261226154800 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP518438" />
   </programme>
-  <programme start="20261226155000 +0100" stop="20261226155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261226154800 +0100" stop="20261226155500 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
@@ -63809,62 +63803,62 @@
     <desc lang="pt">Transmissão do encontro a contar para o Futebol Grandes Jogos.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DPSG+x+Arsenal+-+Futebol+Grandes+Jogos+-+Liga+dos+Campe%C3%B5es+Final%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226122400 +0000" stop="20261226143100 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226122400 +0000" stop="20261226143200 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Sheffield United x Middlesbrough - EFL Championship (Direto)</title>
     <desc lang="pt">Transmissão do encontro a contar para a EFL Championship.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DSheffield+United+x+Middlesbrough+-+EFL+Championship+(Direto)%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226143100 +0000" stop="20261226145300 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226143200 +0000" stop="20261226145400 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Vamos À Bola: Vitória SC</title>
     <desc lang="pt">Magazine dedicado aos destaques da Vamos À Bola.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVamos+%C3%80+Bola%3A+Vit%C3%B3ria+SC%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226145300 +0000" stop="20261226170200 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226145400 +0000" stop="20261226170300 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Blackburn Rovers x Birmingham City - EFL Championship (Direto)</title>
     <desc lang="pt">Transmissão do encontro a contar para a EFL Championship.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DBlackburn+Rovers+x+Birmingham+City+-+EFL+Championship+(Direto)%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226170200 +0000" stop="20261226174100 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226170300 +0000" stop="20261226173900 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Primeira Liga: Resumo da Jornada</title>
     <desc lang="pt">Resumo da jornada a contar para a Primeira Liga.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DPrimeira+Liga%3A+Resumo+da+Jornada%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226174100 +0000" stop="20261226194600 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226173900 +0000" stop="20261226194400 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Kilmarnock x Rangers - Liga Escocesa (Direto)</title>
     <desc lang="pt">Transmissão do encontro a contar para a Liga Escocesa.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DKilmarnock+x+Rangers+-+Liga+Escocesa+(Direto)%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226194600 +0000" stop="20261226214100 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226194400 +0000" stop="20261226213900 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Sheffield United x Middlesbrough - EFL Championship</title>
     <desc lang="pt">Transmissão do encontro a contar para a EFL Championship.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DSheffield+United+x+Middlesbrough+-+EFL+Championship%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226214100 +0000" stop="20261226223200 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226213900 +0000" stop="20261226223100 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Bancada Livre: Sporting CP Fica Ou Vende?</title>
     <desc lang="pt">Magazine dedicado aos destaques da Bancada Livre.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DBancada+Livre%3A+Sporting+CP+Fica+Ou+Vende%3F%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226223200 +0000" stop="20261226225900 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226223100 +0000" stop="20261226225700 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">NBA Action - Magazine</title>
     <desc lang="pt">Magazine dedicado aos destaques da NBA Action.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DNBA+Action+-+Magazine%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226225900 +0000" stop="20261227013300 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261226225700 +0000" stop="20261227013200 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Basquetebol: Brooklyn Nets x New Orleans Pelicans - NBA (Direto)</title>
     <desc lang="pt">Transmissão do encontro a contar para a NBA.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DBasquetebol%3A+Brooklyn+Nets+x+New+Orleans+Pelicans+-+NBA+(Direto)%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227013300 +0000" stop="20261227033200 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261227013200 +0000" stop="20261227033100 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Blackburn Rovers x Birmingham City - EFL Championship</title>
     <desc lang="pt">Transmissão do encontro a contar para a EFL Championship.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DBlackburn+Rovers+x+Birmingham+City+-+EFL+Championship%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227033200 +0000" stop="20261227053100 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261227033100 +0000" stop="20261227053000 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Kilmarnock x Rangers - Liga Escocesa</title>
     <desc lang="pt">Transmissão do encontro a contar para a Liga Escocesa.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DKilmarnock+x+Rangers+-+Liga+Escocesa%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227053100 +0000" stop="20261227073000 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261227053000 +0000" stop="20261227073000 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Sheffield United x Middlesbrough - EFL Championship</title>
     <desc lang="pt">Transmissão do encontro a contar para a EFL Championship.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DSheffield+United+x+Middlesbrough+-+EFL+Championship%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
@@ -63889,17 +63883,17 @@
     <desc lang="pt">Magazine dedicado aos destaques da Frente A Frente.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DFrente+A+Frente%3A+Leix%C3%B5es%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227134100 +0000" stop="20261227141100 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261227134100 +0000" stop="20261227141000 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Inter x Lazio - Supertaça de Itália</title>
     <desc lang="pt">Transmissão do jogo a contar para a Supertaça de Itália.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DInter+x+Lazio+-+Superta%C3%A7a+de+It%C3%A1lia%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227141100 +0000" stop="20261227144100 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261227141000 +0000" stop="20261227144000 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Al Ahli x Al Nassr - Saudi Super Cup</title>
     <desc lang="pt">Transmissão do encontro a contar para a Saudi Super Cup.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAl+Ahli+x+Al+Nassr+-+Saudi+Super+Cup%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227144100 +0000" stop="20261227145700 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261227144000 +0000" stop="20261227145700 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Vamos À Bola: Vitória SC</title>
     <desc lang="pt">Magazine dedicado aos destaques da Vamos À Bola.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVamos+%C3%80+Bola%3A+Vit%C3%B3ria+SC%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
@@ -63934,7 +63928,7 @@
     <desc lang="pt">Magazine dedicado aos destaques da Vamos À Bola.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVamos+%C3%80+Bola%3A+Vit%C3%B3ria+SC%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227225700 +0000" stop="20261228012900 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20261227225700 +0000" stop="20261228013000 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Basquetebol: Detroit Pistons x Portland Trail Blazers - NBA (Direto)</title>
     <desc lang="pt">Transmissão do encontro a contar para a NBA.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DBasquetebol%3A+Detroit+Pistons+x+Portland+Trail+Blazers+-+NBA+(Direto)%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
@@ -63989,17 +63983,17 @@
     <desc lang="pt">Transmissão do jogo a contar para a Supertaça de Itália.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DInter+x+Lazio+-+Superta%C3%A7a+de+It%C3%A1lia%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261225161500 +0000" stop="20261225183000 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261225161500 +0000" stop="20261225182600 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">Al Ahli x Al Nassr - Saudi Super Cup</title>
     <desc lang="pt">Transmissão do encontro a contar para a Saudi Super Cup.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAl+Ahli+x+Al+Nassr+-+Saudi+Super+Cup%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261225183000 +0000" stop="20261225213000 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261225182600 +0000" stop="20261225212600 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">PSG x Arsenal - Futebol Grandes Jogos - Liga dos Campeões Final</title>
     <desc lang="pt">Transmissão do encontro a contar para o Futebol Grandes Jogos.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DPSG+x+Arsenal+-+Futebol+Grandes+Jogos+-+Liga+dos+Campe%C3%B5es+Final%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261225213000 +0000" stop="20261226002700 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261225212600 +0000" stop="20261226002700 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">Espanha x Argentina - Futebol Grandes Jogos (Final)</title>
     <desc lang="pt">Transmissão do encontro a contar para o Futebol Grandes Jogos.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DEspanha+x+Argentina+-+Futebol+Grandes+Jogos+(Final)%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
@@ -64064,12 +64058,12 @@
     <desc lang="pt">Transmissão do encontro a contar para a Liga dos Campeões.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DLiverpool+x+FC+Porto+-+Liga+dos+Campe%C3%B5es%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226062900 +0000" stop="20261226070000 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261226062900 +0000" stop="20261226065900 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">AS Roma x Sporting - Liga dos Campeões</title>
     <desc lang="pt">Transmissão do encontro a contar para a Liga dos Campeões.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAS+Roma+x+Sporting+-+Liga+dos+Campe%C3%B5es%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226070000 +0000" stop="20261226072900 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261226065900 +0000" stop="20261226072900 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">NBA On Fire</title>
     <desc lang="pt">Magazine dedicado aos destaques da NBA On Fire.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DNBA+On+Fire%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
@@ -64094,12 +64088,12 @@
     <desc lang="pt">Transmissão do encontro a contar para a NBA.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DBasquetebol%3A+Minnesota+Timberwolves+x+Oklahoma+City+Thunder+-+NBA%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226164900 +0000" stop="20261226191000 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261226164900 +0000" stop="20261226191100 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">Basquetebol: Golden State Warriors x Denver Nuggets - NBA</title>
     <desc lang="pt">Transmissão do encontro a contar para a NBA.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DBasquetebol%3A+Golden+State+Warriors+x+Denver+Nuggets+-+NBA%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226191000 +0000" stop="20261226193900 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261226191100 +0000" stop="20261226193900 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">NBA Action - Magazine</title>
     <desc lang="pt">Magazine dedicado aos destaques da NBA Action.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DNBA+Action+-+Magazine%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
@@ -64109,17 +64103,17 @@
     <desc lang="pt">Resumo da jornada a contar para a Superliga Turca.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DSuperliga+Turca%3A+Resumo+da+Jornada%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226201000 +0000" stop="20261226202800 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261226201000 +0000" stop="20261226202900 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">Vamos À Bola: Vitória SC</title>
     <desc lang="pt">Magazine dedicado aos destaques da Vamos À Bola.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVamos+%C3%80+Bola%3A+Vit%C3%B3ria+SC%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226202800 +0000" stop="20261226205800 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261226202900 +0000" stop="20261226205900 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">Liga Francesa: Resumo 1.ª Parte da Época</title>
     <desc lang="pt">Magazine dedicado aos destaques da Liga Francesa.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DLiga+Francesa%3A+Resumo+1.%C2%AA+Parte+da+%C3%89poca%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226205800 +0000" stop="20261226225800 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261226205900 +0000" stop="20261226225800 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">Kilmarnock x Rangers - Liga Escocesa</title>
     <desc lang="pt">Transmissão do encontro a contar para a Liga Escocesa.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DKilmarnock+x+Rangers+-+Liga+Escocesa%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
@@ -64164,12 +64158,12 @@
     <desc lang="pt">Antevisão do jogo a contar para a Segunda Liga.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAntevis%C3%A3o%3A+AFS+x+FC+Porto+B+-+Segunda+Liga%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227134900 +0000" stop="20261227161100 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261227134900 +0000" stop="20261227161000 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">AFS x FC Porto B - Segunda Liga (Direto)</title>
     <desc lang="pt">Transmissão do encontro a contar para a Segunda Liga.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAFS+x+FC+Porto+B+-+Segunda+Liga+(Direto)%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227161100 +0000" stop="20261227163800 +0000" channel="PT-Sport TV2 HD">
+  <programme start="20261227161000 +0000" stop="20261227163800 +0000" channel="PT-Sport TV2 HD">
     <title lang="pt">Liga Francesa: Resumo 1.ª Parte da Época</title>
     <desc lang="pt">Magazine dedicado aos destaques da Liga Francesa.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DLiga+Francesa%3A+Resumo+1.%C2%AA+Parte+da+%C3%89poca%26chCallLetter%3DSPT2HD%26profile%3D16_9%26width%3D275" />
@@ -64574,12 +64568,12 @@
     <desc lang="pt">Acompanhe este evento de Automobilismo.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAutomobilismo%3A+Rali+da+Pol%C3%B3nia+-+Campeonato+Europeu+de+Ralis+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226123900 +0000" stop="20261226131000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261226123900 +0000" stop="20261226130900 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Automobilismo: Rali da Chéquia - Campeonato Europeu de Ralis (Resumo)</title>
     <desc lang="pt">Resumo dos melhores momentos do Campeonato Europeu de Ralis.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAutomobilismo%3A+Rali+da+Ch%C3%A9quia+-+Campeonato+Europeu+de+Ralis+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226131000 +0000" stop="20261226134000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261226130900 +0000" stop="20261226134000 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Automobilismo: Rali do Reino Unido - Campeonato Europeu (Resumo)</title>
     <desc lang="pt">Resumo da prova de Ralis, integrada no Campeonato Europeu de Ralis.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAutomobilismo%3A+Rali+do+Reino+Unido+-+Campeonato+Europeu+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
@@ -64589,12 +64583,12 @@
     <desc lang="pt">Acompanhe este evento de Automobilismo.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DRali+6+Cidades+Norte+Portugal+-+Camp.+Europeu+de+Ralis+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226141000 +0000" stop="20261226150500 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261226141000 +0000" stop="20261226150600 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Vela: Oracle Perth Sail GP - Sail Grand Prix (Resumo)</title>
     <desc lang="pt">Acompanhe este evento de Vela.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVela%3A+Oracle+Perth+Sail+GP+-+Sail+Grand+Prix+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226150500 +0000" stop="20261226160000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261226150600 +0000" stop="20261226160000 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Vela: Itm New Zealand Sail GP - Sail Grand Prix (Resumo)</title>
     <desc lang="pt">Acompanhe este evento de Vela.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVela%3A+Itm+New+Zealand+Sail+GP+-+Sail+Grand+Prix+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
@@ -64609,12 +64603,12 @@
     <desc lang="pt">Acompanhe este evento de Vela.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVela%3A+Enel+Rio+Sail+GP+-+Sail+Grand+Prix+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226175000 +0000" stop="20261226184500 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261226175000 +0000" stop="20261226184400 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Vela: Apex Group Bermuda Sail GP - Sail Grand Prix (Resumo)</title>
     <desc lang="pt">Acompanhe este evento de Vela.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVela%3A+Apex+Group+Bermuda+Sail+GP+-+Sail+Grand+Prix+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261226184500 +0000" stop="20261226194000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261226184400 +0000" stop="20261226194000 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Vela: Mubadala New York Sail GP - Sail Grand Prix (Resumo)</title>
     <desc lang="pt">Acompanhe este evento de Vela.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVela%3A+Mubadala+New+York+Sail+GP+-+Sail+Grand+Prix+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
@@ -64649,17 +64643,17 @@
     <desc lang="pt">Acompanhe este evento de Vela.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVela%3A+Dubai+Sail+GP+-+Sail+Grand+Prix+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227011000 +0000" stop="20261227020500 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227011000 +0000" stop="20261227020400 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Vela: Mubadala Abu Dhabi Sail GP - Sail Grand Prix (Resumo)</title>
     <desc lang="pt">Acompanhe este evento de Vela.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DVela%3A+Mubadala+Abu+Dhabi+Sail+GP+-+Sail+Grand+Prix+(Resumo)%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227020500 +0000" stop="20261227050300 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227020400 +0000" stop="20261227050200 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Fora de Horas: Sem Transmissão</title>
     <desc lang="pt">Fora de Horas: Sem Transmissão.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DFora+de+Horas%3A+Sem+Transmiss%C3%A3o%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227050300 +0000" stop="20261227080000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227050200 +0000" stop="20261227080000 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Fora de Horas: Sem Transmissão</title>
     <desc lang="pt">Fora de Horas: Sem Transmissão.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DFora+de+Horas%3A+Sem+Transmiss%C3%A3o%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
@@ -64679,22 +64673,22 @@
     <desc lang="pt">Magazine dedicado aos destaques da FIA GT Series 2026 Macau - Resumos.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DFIA+GT+Series+2026+Macau+-+Resumos%3A+Resumo+GT+Macau%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227100000 +0000" stop="20261227105400 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227100000 +0000" stop="20261227105500 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">FIA GT Series 2026 Macau - Resumos: Resumo FR Macau</title>
     <desc lang="pt">Magazine dedicado aos destaques da FIA GT Series 2026 Macau - Resumos.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DFIA+GT+Series+2026+Macau+-+Resumos%3A+Resumo+FR+Macau%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227105400 +0000" stop="20261227114000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227105500 +0000" stop="20261227113900 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">WRC: Episódio 1</title>
     <desc lang="pt">Magazine dedicado aos destaques da WRC.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DWRC%3A+Epis%C3%B3dio+1%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227114000 +0000" stop="20261227122000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227113900 +0000" stop="20261227121900 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">WRC: Episódio 2</title>
     <desc lang="pt">Magazine dedicado aos destaques da WRC.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DWRC%3A+Epis%C3%B3dio+2%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227122000 +0000" stop="20261227130000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227121900 +0000" stop="20261227130000 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">WRC: Episódio 3</title>
     <desc lang="pt">Magazine dedicado aos destaques da WRC.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DWRC%3A+Epis%C3%B3dio+3%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
@@ -64704,22 +64698,22 @@
     <desc lang="pt">Magazine sobre o mundo automóvel.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DAutogear%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227131900 +0000" stop="20261227142900 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227131900 +0000" stop="20261227143000 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Motociclismo: Madrid Qualificação 1 - Campeonato do Mundo de X-Trial</title>
     <desc lang="pt">Acompanhe este evento de Motociclismo.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DMotociclismo%3A+Madrid+Qualifica%C3%A7%C3%A3o+1+-+Campeonato+do+Mundo+de+X-Trial%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227142900 +0000" stop="20261227145600 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227143000 +0000" stop="20261227145600 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Indycar - All In: The Lightning Rod - Santino Ferrucci's Second Chance</title>
     <desc lang="pt">Magazine dedicado aos destaques da Indycar - All In.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DIndycar+-+All+In%3A+The+Lightning+Rod+-+Santino+Ferrucci%27s+Second+Chance%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227145600 +0000" stop="20261227152000 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227145600 +0000" stop="20261227151900 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Indycar - All In: The Price Of Victory</title>
     <desc lang="pt">Magazine dedicado aos destaques da Indycar - All In.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DIndycar+-+All+In%3A+The+Price+Of+Victory%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20261227152000 +0000" stop="20261227162900 +0000" channel="PT-Sport TV4 HD">
+  <programme start="20261227151900 +0000" stop="20261227162900 +0000" channel="PT-Sport TV4 HD">
     <title lang="pt">Motociclismo: Madrid Qualif. 2 + Final - Camp. do Mundo de X-Trial</title>
     <desc lang="pt">Acompanhe este evento de Motociclismo.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DMotociclismo%3A+Madrid+Qualif.+2+%2B+Final+-+Camp.+do+Mundo+de+X-Trial%26chCallLetter%3DSPT4HD%26profile%3D16_9%26width%3D275" />
@@ -67209,6 +67203,87 @@
       <value>Todas las edades</value>
     </rating>
   </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261225060000 +0000" channel="AR - ESPN">
+    <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
+    <sub-title lang="es">NBA</sub-title>
+    <desc lang="es">Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_basquet-denver-nuggets-vs-golden-state-warriors-temporada-regular-chase-center_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
   <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
     <title lang="es">Denver Nuggets vs. Golden State Warriors, Temporada regular, Chase Center</title>
     <sub-title lang="es">NBA</sub-title>
@@ -67481,6 +67556,87 @@
     <sub-title lang="es">Especial de SportsCenter</sub-title>
     <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
     <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-brian-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
+    <rating system="IMdb">
+      <value>Todas las edades</value>
+    </rating>
+  </programme>
+  <programme start="20261227055500 +0000" stop="20261226060000 +0000" channel="AR - ESPN">
+    <title lang="es">Nacho Fernández</title>
+    <sub-title lang="es">Especial de SportsCenter</sub-title>
+    <desc lang="es">Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+    <icon src="https://cdn.mitvstatic.com/programs/ar_deportivo-nacho-fernandez-1_l_l.jpg" />
     <rating system="IMdb">
       <value>Todas las edades</value>
     </rating>
@@ -79129,11 +79285,6 @@
     <desc lang="es">Viajamos a Villanueva de la Vera (Cáceres) para acercarnos a su fiesta del Peropalo, un muñeco de paja con traje típico que es decapitado y deshecho cada año en la plaza del pueblo.</desc>
     <icon src="https://img2.rtve.es/v/4774106/vertical/?h=400" />
   </programme>
-  <programme start="20261225161500 +0100" stop="20261225171400 +0100" channel="RTVE 70">
-    <title lang="es">Los sabios - Darwin</title>
-    <desc lang="es">Programa juvenil dedicado a la ciencia presentado por Isabel Gemio y el muñeco MIM (el espíritu de la ciencia). En la primera parte se emite los dibujos animados de MIM sobre la teoría de la evolución de Charles Darwin y su biografía. La segunda parte está compuesta por un concurso presentado por Andrés Caparrós en el que un niño y una dulto responden a preguntas sobre Charles Darwin. En la tercera parte se entrevista al periodista, médico y dramaturgo Jaime Salom.</desc>
-    <icon src="https://img2.rtve.es/v/4772638/vertical/?h=400" />
-  </programme>
   <programme start="20261225171400 +0100" stop="20261225181800 +0100" channel="RTVE 70">
     <title lang="es">Sabadabada - 18/07/1981</title>
     <desc lang="es">Mayra Gómez Kemp y Rosa María Otero presentan el programa, que incluye reportajes sobre el veraneo en una casa de labranza y sobre tiburones, la actuación del fakir Kirman y la sección del chimpancé Charley con sus noticias zoológicas. Entrevista y actuación de María Jesús y su acordeón. Además, la sección del dibujante José Ramón Sánchez, la lista musical de Horacio Pinchadiscos y el concurso de los tigres y los leones de Torrebruno.</desc>
@@ -79899,11 +80050,6 @@
     <category lang="es">Humor</category>
     <icon src="https://img2.rtve.es/v/16550224/vertical/?h=400" />
   </programme>
-  <programme start="20261225171400 +0100" stop="20261225183900 +0100" channel="La Revuelta">
-    <title lang="es">La Revuelta - David y José Muñoz, Estopa (23/04/2025)</title>
-    <desc lang="es">La Revuelta recibe a los hermanos David y José Muñoz, Estopa, que presentan nueva gira tras haber cumplido los 25 años en la música. Antonio Resines,Ernesto Sevilla,Jorge Ponce,Lala Chus,Marcos Martínez 'Grison.</desc>
-    <icon src="https://img2.rtve.es/v/16551929/vertical/?h=400" />
-  </programme>
   <programme start="20261225183900 +0100" stop="20261225200600 +0100" channel="La Revuelta">
     <title lang="es">La Revuelta - Belén Esteban y María Patiño (24/04/2025)</title>
     <desc lang="es">Belén Esteban y María Patiño visitan 'La Revuelta' para presentar 'La familia de la tele' y anunciar el regreso del Grand Prix del Verano 2025 a RTVE Antonio Resines,Ernesto Sevilla,Jorge Ponce,Lala Chus,Marcos Martínez 'Grison. Edición en lengua de signos del programa 'La revuelta'. Un grupo de grandes cómicos y cómicas acompañan a David Broncano, que entrevista a gente famosa en un teatro del centro de Madrid para que al final el protagonista sea uno del público que se sentó en la tercera fila.</desc>
@@ -80317,12 +80463,6 @@
     <desc lang="es">Producto ancestral de Castilla y León, el lechazo siempre está presente en las mesas de la región y de todo el país en momentos de celebración. Miriam de Andrés,Óscar García Marina,Óscar Hernando,Paco Pérez,Pepe Solla,Víctor Martín,Xanty Elías. 'Origen' es el nuevo programa gastronómico, monográfico de producto, de RTVE. En cada programa, a lo largo de 8 semanas, descubriremos cómo se cultivan, crían, producen y consumen iconos de nuestra gastronomía.</desc>
     <category lang="es">Cocina</category>
     <icon src="https://img2.rtve.es/v/6194352/vertical/?h=400" />
-  </programme>
-  <programme start="20261225170400 +0100" stop="20261225172900 +0100" channel="Cocina">
-    <title lang="es">Origen - Corzo</title>
-    <desc lang="es">El corzo es, por su carne roja y sabor más delicado que la de otros cérvidos, muy demandado en la alta restauración. Miriam de Andrés,Óscar García Marina,Óscar Hernando,Paco Pérez,Pepe Solla,Víctor Martín,Xanty Elías. 'Origen' es el nuevo programa gastronómico, monográfico de producto, de RTVE. En cada programa, a lo largo de 8 semanas, descubriremos cómo se cultivan, crían, producen y consumen iconos de nuestra gastronomía.</desc>
-    <category lang="es">Cocina</category>
-    <icon src="https://img2.rtve.es/v/6249102/vertical/?h=400" />
   </programme>
   <programme start="20261225172900 +0100" stop="20261225175500 +0100" channel="Cocina">
     <title lang="es">Origen - Trufa</title>
@@ -80871,12 +81011,6 @@
     <desc lang="es">Jimena culpa a Teresa de haber propagado la noticia del sangrado y la abofetea. Jana consuela a la doncella como puede... Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/6973188/vertical/?h=400" />
-  </programme>
-  <programme start="20261225164700 +0100" stop="20261225174300 +0100" channel="La Promesa">
-    <title lang="es">La promesa - Temporada 2 - Episodio 196</title>
-    <desc lang="es">Tras encontrar un retrato de Jana hecho por Manuel, Abel empieza a sospechar que su amigo esté enamorado de la doncella. Cruz no auxilia a Fernando. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
-    <category lang="es">Series</category>
-    <icon src="https://img2.rtve.es/v/6973193/vertical/?h=400" />
   </programme>
   <programme start="20261225174300 +0100" stop="20261225184400 +0100" channel="La Promesa">
     <title lang="es">La promesa - Temporada 2 - Episodio 197</title>
@@ -81898,12 +82032,6 @@
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/652285/vertical/?h=400" />
   </programme>
-  <programme start="20261225160900 +0100" stop="20261225172000 +0100" channel="Cuéntame">
-    <title lang="es">Cuéntame cómo pasó - T14 - Episodio 18: No hay cuento de Navidad</title>
-    <desc lang="es">Navidades de 1981. Los Alcántara no están para celebraciones. Carlos sigue en la cárcel y se ve involucrado en un plan que le trae problemas. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
-    <category lang="es">Series</category>
-    <icon src="https://img2.rtve.es/v/1768614/vertical/?h=400" />
-  </programme>
   <programme start="20261225172100 +0100" stop="20261225183000 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T15 - Episodio 13: Noche de paz</title>
     <desc lang="es">Este año la Navidad es diferente para los Alcántara. Antonio y Mercedes siguen separados y pasan estas fiestas separados por primera vez desde su boda Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
@@ -82340,15 +82468,10 @@
     <desc lang="es">Hacen sonido contemporáneo e internacional. Es un nombre emergente del panorama pop español. Se trata del dúo hispanoitaliano Delaporte y su primer EP, ¿One.</desc>
     <icon src="https://img2.rtve.es/v/4281078/vertical/?h=400" />
   </programme>
-  <programme start="20261225164200 +0100" stop="20261225171200 +0100" channel="Los Conciertos de Radio 3">
+  <programme start="20261225164200 +0100" stop="20261225171300 +0100" channel="Los Conciertos de Radio 3">
     <title lang="es">Los conciertos de Radio 3 - Tourjets</title>
     <desc lang="es">Como parte del premio por haber ganado en el prestigioso Festimad Taste este emergente grupo de Madrid, Tourjets, se ha ganado a ley su participación de los Conciertos de Radio 3 y La 2.</desc>
     <icon src="https://img2.rtve.es/v/4369380/vertical/?h=400" />
-  </programme>
-  <programme start="20261225171200 +0100" stop="20261225174500 +0100" channel="Los Conciertos de Radio 3">
-    <title lang="es">Los conciertos de Radio 3 - Niños Mutantes</title>
-    <desc lang="es">La actualidad musical de Radio 3, ofrecida a través de TVE.</desc>
-    <icon src="https://img2.rtve.es/v/4409618/vertical/?h=400" />
   </programme>
   <programme start="20261225174500 +0100" stop="20261225181300 +0100" channel="Los Conciertos de Radio 3">
     <title lang="es">Los conciertos de Radio 3 - Mikel Erentxun</title>
@@ -83039,13 +83162,6 @@
     <category lang="es">Igualdad</category>
     <icon src="https://img2.rtve.es/v/16386724/vertical/?h=400" />
   </programme>
-  <programme start="20261225170900 +0100" stop="20261225180400 +0100" channel="Al Cielo Con Ella">
-    <title lang="es">Al cielo con ella - Programa 1: Al cielo con… Elvira Lindo, Vania Arana y Victoria Martín</title>
-    <desc lang="es">Henar Álvarez recibe a Vania Arana, presidenta y portavoz del sindicato de las Kellys de Barcelona y la escritora Elvira Lindo. Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
-    <category lang="es">Humor</category>
-    <category lang="es">Igualdad</category>
-    <icon src="https://img2.rtve.es/v/16342375/vertical/?h=400" />
-  </programme>
   <programme start="20261225180400 +0100" stop="20261225185900 +0100" channel="Al Cielo Con Ella">
     <title lang="es">Al cielo con ella - Programa 2: Al cielo con… Chenoa y Raquel Peláez</title>
     <desc lang="es">'Al cielo con ella' viene esta semana con cuatro mujeres poderosas. Al frente, Henar Álvarez y a su lado la cantante Chenoa, que presenta nuevo single, y la periodista Raquel Peláez radiografiando la figura del pijo. Bianca Kovacs reclamará dos Goyas y Tomás Fuentes hará… lo que le dejen. Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
@@ -83478,10 +83594,15 @@
     <desc lang="es">$1f.</desc>
     <icon src="https://img2.rtve.es/v/4906818/vertical/?h=400" />
   </programme>
-  <programme start="20261225094300 +0100" stop="20261225103600 +0100" channel="RTVE Navidad">
+  <programme start="20261225094300 +0100" stop="20261225103500 +0100" channel="RTVE Navidad">
     <title lang="es">Telepasión 2019 - Una noche de tormenta</title>
     <desc lang="es">Una noche de tormenta, una 'tv movie' en la que Roberto Leal será sorprendido por una gran tormenta en medio de un viaje por carretera y llegará a un mágico hostal, regentado por una dueña muy especial: Miriam Díaz Aroca. A partir de ahí, vivirá una serie de disparatadas situaciones.</desc>
     <icon src="https://img2.rtve.es/v/5472547/vertical/?h=400" />
+  </programme>
+  <programme start="20261225103500 +0100" stop="20261225114000 +0100" channel="RTVE Navidad">
+    <title lang="es">Telepasión 2020 - El gran guateque</title>
+    <desc lang="es">‘Telepasión’ celebra su 30 cumpleaños con un guateque muy especial en el que nada sale como debe. Las continuas torpezas de camareros, azafatas y cocineros nos llevarán por el mundo de la comedia más absurda. Florentino Fernández, Alaska y La Terremoto de Alcorcón tendrán que ir solucionando cada obstáculo para que la fiesta sea la mejor de la historia. Para ello tendrán que esforzarse mucho y meterse en algún que otro lío...</desc>
+    <icon src="https://img2.rtve.es/v/5746166/vertical/?h=400" />
   </programme>
   <programme start="20261225114100 +0100" stop="20261225124600 +0100" channel="RTVE Navidad">
     <title lang="es">Telepasión 2021 - Telepasión Airlines. Vuelo 2021</title>
@@ -83519,11 +83640,6 @@
     <title lang="es">Cachitos de hierro y cromo - Nochevieja a cachitos. Pre Campanadas</title>
     <desc lang="es">Música y humor para despedir el año y vivir las primeras horas de 2024 en una gala de variedades vintage.</desc>
     <icon src="https://img2.rtve.es/v/7047780/vertical/?h=400" />
-  </programme>
-  <programme start="20261225164300 +0100" stop="20261225184900 +0100" channel="RTVE Navidad">
-    <title lang="es">Hombres G 40 años y seguimos empezando</title>
-    <desc lang="es">Concierto del grupo español Hombres G en el cual celebran sus 40 años de carrera haciendo un recorrido por sus grandes éxitos.</desc>
-    <icon src="https://img2.rtve.es/v/7047246/vertical/?h=400" />
   </programme>
   <programme start="20261225184900 +0100" stop="20261225192700 +0100" channel="RTVE Navidad">
     <title lang="es">¡Qué decirte que no sepas! - Episodio 2 Temporada 2: Los regalos y disfraces más cutres de la Navidad, con Henar</title>
@@ -85244,39 +85360,39 @@
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
   </programme>
-  <programme start="20261226100000 +0100" stop="20261226120019 +0100" channel="TV3_CAT">
+  <programme start="20261226100000 +0100" stop="20261226120015 +0100" channel="TV3_CAT">
     <title lang="es">Notícies 3CatInfo</title>
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
   </programme>
-  <programme start="20261226120019 +0100" stop="20261226134859 +0100" channel="TV3_CAT">
+  <programme start="20261226120015 +0100" stop="20261226134855 +0100" channel="TV3_CAT">
     <title lang="es">Concert - Concert d'homenatge a Pau Casals</title>
     <desc lang="es">Amb motiu del 150è aniversari del naixement de Pau Casals, el Palau de la Música Catalana inaugura la temporada 2026-27 amb un homenatge a una de les figures més universals de la cultura catalana i al seu compromís amb la pau i la fraternitat.   El violoncel·lista Pablo Ferrández, el Quartet Casals, l'Orfeó Català, l'Escolania de Montserrat i l'Orquestra Simfònica del Vallès, sota la direcció de Xavier Puig, protagonitzen un recorregut musical per les diferents facetes de Casals com a intèrpret, compositor i humanista.   Amb obres de Bach, Schubert i del mateix Casals, i l'emblemàtica nadala "El cant dels ocells.</desc>
   </programme>
-  <programme start="20261226134859 +0100" stop="20261226143000 +0100" channel="TV3_CAT">
+  <programme start="20261226134855 +0100" stop="20261226143000 +0100" channel="TV3_CAT">
     <title lang="es">Zona zàping - Resum de l'any 2026 (1ª part)</title>
     <desc lang="es">En aquest capítol especial del Zona Zàping comencem el repàs del millor del 2026. Un resum de l'any amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat aquest any.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/5/1769029952157.jpg" />
   </programme>
-  <programme start="20261226143000 +0100" stop="20261226153543 +0100" channel="TV3_CAT">
+  <programme start="20261226143000 +0100" stop="20261226153718 +0100" channel="TV3_CAT">
     <title lang="es">Telenotícies migdia</title>
     <sub-title lang="es">Emissió del</sub-title>
     <icon src="http://img.3cat.cat/multimedia/jpg/6/3/1758133739436.jpg" />
   </programme>
-  <programme start="20261226153543 +0100" stop="20261226171911 +0100" channel="TV3_CAT">
+  <programme start="20261226153718 +0100" stop="20261226172028 +0100" channel="TV3_CAT">
     <title lang="es">Pel·lícula - El gran showman</title>
     <desc lang="es">EL GRAN SHOWMAN "The Greatest Showman"Direcció: Michael GraceyGuió: Jenny Bicks, Bill CondonProducció: Chernin Entertainment, 20th Century Fox, TSG EntertainmentAny: 2017Durada: 105País: Estats UnitsMúsica: John Debney, Joseph Trapanese, Benj Pasek, Justin PaulFotografia: Seamus McGarveyIntèrprets: Hugh Jackman, Zac Efron, Michelle Williams, Rebecca Ferguson, Zendaya, Diahann Carroll, Fredric Lehne, Keala Settle, Yahya Abdul-Mateen II, Isaac Eshete, Katrina E. Perkins, Shawn Contois, Ethan Coskay, Jamie Jackson, Loren AllredBiografia musical de l'empresari del món de l'espectacle Phineas Taylor Barnum (Connecticut, 1810-1891). D'origen humil però carregat d'ambició i d'imaginació, Phineas es casa amb Charity Hallett, filla de l'alta burgesia de Nova York. Aconsegueix obrir un museu de cera, però aviat el converteix en un circ amb animals i persones vivents, com més estrafolàries millor, que es guanya el menyspreu de la societat benpensant. Assedegat de bona reputació, s'ho juga tot en la promoció de la sueca Jenny Lind, famosa cantant d'òpera, però deixa massa de banda la muller i les filles.</desc>
   </programme>
-  <programme start="20261226171911 +0100" stop="20261226191552 +0100" channel="TV3_CAT">
+  <programme start="20261226172028 +0100" stop="20261226191641 +0100" channel="TV3_CAT">
     <title lang="es">Pel·lícula - Cyrano</title>
     <desc lang="es">CYRANO "Cyrano"Direcció: Joe WrightGuió: Erica SchmidtProducció: Working Title Films, Mestiere Cinema, Metro-Goldwyn-Mayer (MGM), United Artists ReleasingAny: 2021Durada: 123País: Regne UnitMúsica: Aaron Dessner, Bryce DessnerFotografia: Seamus McGarveyIntèrprets: Peter Dinklage, Haley Bennett, Kelvin Harrison Jr., Ben Mendelsohn, Bashir Salahuddin, Scott Folan, Monica Dolan, Joshua James, Anjana Vasan, Ruth Sheen, Mark Benton, Richard McCabe, Peter Wight, Colin Mace, Tim McMullan, Glen Hansard, Celeste DodwellEn aquesta versió del clàssic "Cyrano de Bergerac.</desc>
   </programme>
-  <programme start="20261226191552 +0100" stop="20261226201335 +0100" channel="TV3_CAT">
+  <programme start="20261226191641 +0100" stop="20261226201424 +0100" channel="TV3_CAT">
     <title lang="es">Atrapa'm si pots</title>
     <desc lang="es">"Atrapa'm si pots" és un "quiz show" clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. "Atrapa'm si pots" és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/1/1700643547814.jpg" />
   </programme>
-  <programme start="20261226201335 +0100" stop="20261226210000 +0100" channel="TV3_CAT">
+  <programme start="20261226201424 +0100" stop="20261226210000 +0100" channel="TV3_CAT">
     <title lang="es">Història d'una casa</title>
     <desc lang="es">Rufus Wainwright, Miguel Poveda, Maria del Mar Bonet, Xavier Sabata i Gemma Humet posen veu a una Pedrera que canta, respira i es transforma. Ho fan amb noves versions i arranjaments creats expressament per a Història d'una casa, una pel·lícula-concert de 40 minuts escrita i dirigida per Lluís Danés.Per primera vegada, l'Orquestra Simfònica del Gran Teatre del Liceu, dirigida per Sergi Cuenca, actua al complet al terrat de l'edifici, entre les xemeneies i els «guerrers de pedra» de Gaudí. Una trobada musical extraordinària que porta la cançó popular, la tradició i la creació contemporània al cor de l'arquitectura.</desc>
   </programme>
@@ -85746,12 +85862,12 @@
     <desc lang="es">El López se'n va de vacances a Cuba i torna amb una cubana. Està decidit a casar-s'hi perquè ella obtingui la nacionalitat europea. Però el David se n'enamora.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/1/6/1470992511761.jpg" />
   </programme>
-  <programme start="20261226184928 +0100" stop="20261226192232 +0100" channel="33_CAT">
+  <programme start="20261226184928 +0100" stop="20261226192244 +0100" channel="33_CAT">
     <title lang="es">Plats bruts - Tinc "touchdown"</title>
     <desc lang="es">El David va a fer unes proves per què l'agafin als Barcelona Dragons i, finalment, el fitxen per fer de "waterboy". El "quarterback" de l'equip es lesiona i el substitueix el David. Aleshores, la iaia pren el rol de "watergirl" i, sense adonar-se'n, intoxica tot l'equip.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/1/6/1470992511761.jpg" />
   </programme>
-  <programme start="20261226192232 +0100" stop="20261226210205 +0100" channel="33_CAT">
+  <programme start="20261226192244 +0100" stop="20261226210205 +0100" channel="33_CAT">
     <title lang="es">Concert Oques Grasses al Palau Sant Jordi.¿La gent que estimo¿ - Documental del concert d'Oques Grasses</title>
     <desc lang="es">Documental de "La gent que estimo": el concert del grup Oques Grasses al Palau Sant Jordi celebrat el 23 de gener de 2023.</desc>
   </programme>
@@ -85900,83 +86016,83 @@
     <sub-title lang="es">Documentals, reportatges, resums... Tot allò que t¿imagines del món de l¿esport, ho trobes aquí, a Esport3!</sub-title>
     <desc lang="es">Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de Castelldefels, Vilanova i la Geltrú i Torredembarra, explorant els alts penya-segats del Parc Natural del Garraf, les cristal·lines platges de la Costa Daurada nord, i sempre, conversant amb persones relacionades amb el mar i el territori.</desc>
   </programme>
-  <programme start="20261226052500 +0100" stop="20261226060057 +0100" channel="Esport3_CAT">
+  <programme start="20261226052500 +0100" stop="20261226060104 +0100" channel="Esport3_CAT">
     <title lang="es">Espòiler</title>
     <desc lang="es">"Espòiler" és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció "Contravolant.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/9/0/1726480517009.jpg" />
   </programme>
-  <programme start="20261226060057 +0100" stop="20261226090117 +0100" channel="Esport3_CAT">
+  <programme start="20261226060104 +0100" stop="20261226090129 +0100" channel="Esport3_CAT">
     <title lang="es">Pàdel - Pàdel Premier Sant Jordi / Final masculina</title>
     <desc lang="es">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
   </programme>
-  <programme start="20261226090117 +0100" stop="20261226095606 +0100" channel="Esport3_CAT">
+  <programme start="20261226090129 +0100" stop="20261226095619 +0100" channel="Esport3_CAT">
     <title lang="es">Toni Bou -  Els 40 de Toni Bou</title>
     <desc lang="es">Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental "Els 40 de Toni Bou" repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.</desc>
   </programme>
-  <programme start="20261226095606 +0100" stop="20261226115450 +0100" channel="Esport3_CAT">
+  <programme start="20261226095619 +0100" stop="20261226115503 +0100" channel="Esport3_CAT">
     <title lang="es">Camí de Marina</title>
     <desc lang="es">L'aventura de travessar el país, de l'alta muntanya fins al mar, amb 18 cavalls, pel recentment recuperat Camí ramader de Marina. La primera transhumància que es fa del Pirineu al mar en més de setanta anys.</desc>
   </programme>
-  <programme start="20261226115450 +0100" stop="20261226125627 +0100" channel="Esport3_CAT">
+  <programme start="20261226115503 +0100" stop="20261226125640 +0100" channel="Esport3_CAT">
     <title lang="es">Gàdor i els taurons</title>
     <desc lang="es">En la seva croada personal en defensa dels taurons, la científica marina Gàdor Muntaner s'embarca en una aventura màgica a la recerca d'aquest animal.</desc>
   </programme>
-  <programme start="20261226125627 +0100" stop="20261226140342 +0100" channel="Esport3_CAT">
+  <programme start="20261226125640 +0100" stop="20261226140355 +0100" channel="Esport3_CAT">
     <title lang="es">I l'Àliga vola: Sergi Mingote, K2</title>
     <desc lang="es">"I l'àliga vola" narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.</desc>
   </programme>
-  <programme start="20261226140342 +0100" stop="20261226145928 +0100" channel="Esport3_CAT">
+  <programme start="20261226140355 +0100" stop="20261226145941 +0100" channel="Esport3_CAT">
     <title lang="es">Més enllà de les muntanyes</title>
     <desc lang="es">Més enllà de les muntanyes és un documental coproduït per TV3 i el Centre Excursionista de Catalunya per commemorar els 150 anys de la fundació d'una de les entitats excursionistes més antigues del món. Al llarg de 55 minuts, el documental ens convida a fer un viatge per la història d'una institució que ha anat molt més enllà de l'excursionisme i l'alpinisme. Durant aquest segle i mig, el Centre Excursionista de Catalunya ha estat testimoni i protagonista de grans fites esportives, científiques i culturals, contribuint  decisivament al coneixement del territori. Però la seva petjada va molt més enllà dels cims conquerits i dels camins recorreguts. El Centre ha estat també un espai de trobada, de pensament i de divulgació cultural, estretament vinculat a la història contemporània de Catalunya i a la voluntat de preservar-ne la llengua, la identitat i el patrimoni. Més enllà de les muntanyes és, en definitiva, un recorregut per 150 anys d'esport, coneixement i compromís amb el país. El documental ha estat dirigit pel periodista de TV3 Antoni Real, i realitzat per Àlex Gonzalo amb col·laboració d'Abacusidea.</desc>
   </programme>
-  <programme start="20261226145928 +0100" stop="20261226152713 +0100" channel="Esport3_CAT">
+  <programme start="20261226145941 +0100" stop="20261226152726 +0100" channel="Esport3_CAT">
     <title lang="es">GR Barcelona - Rodejats de muntanyes</title>
     <desc lang="es">"A pocs quilòmetres del centre el xivarri es fa silenci; el ritme frenètic, repòs; l'activitat, calma...".Barcelona està rodejada de muntanyes, i no només les que fan de contraforts de la ciutat, Collserola i Montjuïc, sinó totes les que l'encerclen per l'exterior. És per aquesta raó que aquest programa el viurem fora de la ciutat, però sempre a prop d'ella, perquè seguirem el GR5 o sender dels miradors, un itinerari de 212 km que traça un arc per l'interior de l'àrea geogràfica de Barcelona travessant els seus 5 parcs naturals: Garraf, Montserrat, Sant Llorenç del Munt i l'Obac, Montseny i Montnegre-corredor. Durant el trajecte aprendrem com s'elabora el Mató de Montserrat, pujarem a la Mola acompanyats dels rucs que porten els queviures al restaurant que hi ha al seu restaurant situat a 1104 metres, coneixerem com és la feina de guarda forestal al Montseny i acabarem fent un recorregut en bicicleta al voltant del santuari del Corredor amb el Bernat Guàrdia, un dels millors corredors de BTT d'Europa.</desc>
   </programme>
-  <programme start="20261226152713 +0100" stop="20261226161944 +0100" channel="Esport3_CAT">
+  <programme start="20261226152726 +0100" stop="20261226161957 +0100" channel="Esport3_CAT">
     <title lang="es">El Bulli, l'últim vals</title>
     <desc lang="es">El 30 de juliol de 2011, el Bulli -guanyador durant cinc edicions del guardó a millor restaurant del món- va tancar les seves portes per convertir-se, el 2014, en Fundació. El seu xef, Ferran Adrià, va servir un últim i espectacular sopar, acompanyat dels qui avui són els millors xefs del món i que en els darrers anys han passat a elBulli; René Redzepi (Noma), Joan Roca (El Celler de Can Roca), Andoni Luis Aduriz (Mugaritz), Grand Achat (Alinea), Massimo Bottura (Osteria Francescana) i José Andrés (Think Food Group).</desc>
   </programme>
-  <programme start="20261226161944 +0100" stop="20261226173148 +0100" channel="Esport3_CAT">
+  <programme start="20261226161957 +0100" stop="20261226173200 +0100" channel="Esport3_CAT">
     <title lang="es">Constructing Albert</title>
     <desc lang="es">"Constructing Albert" s'ha enregistrat durant els darrers quatre anys en els quals Albert Adrià ha construït elBarri, un innovador circuit gastronòmic a Barcelona format per sis restaurants que ja acumula diverses estrelles Michelin.</desc>
   </programme>
-  <programme start="20261226173148 +0100" stop="20261226183232 +0100" channel="Esport3_CAT">
+  <programme start="20261226173200 +0100" stop="20261226183245 +0100" channel="Esport3_CAT">
     <title lang="es">Plat en blanc</title>
     <desc lang="es">Seguim el camí dels tres cuiners del Disfrutar per convertir aquest restaurant en el millor del món, mentre descobrim com és el seu procés creatiu, el seu pas per El Bulli i l'impacte de la seva professió en la seva vida personal.</desc>
   </programme>
-  <programme start="20261226183232 +0100" stop="20261226190030 +0100" channel="Esport3_CAT">
+  <programme start="20261226183245 +0100" stop="20261226190050 +0100" channel="Esport3_CAT">
     <title lang="es">E3 - Esport global - Jesús Ramírez</title>
     <sub-title lang="es">Documentals, reportatges, resums... Tot allò que t¿imagines del món de l¿esport, ho trobes aquí, a Esport3!</sub-title>
     <desc lang="es">La història de l'entrenador de bàsquet Jesús Ramírez i la seva trajectòria des dels inicis al Club Bàsquet Granollers. Ha passat per Hongria, Polònia i Alemanya, on va ser escollit millor entrenador de la Bundesliga el 2025. Després de dirigir el Saragossa a l'ACB, el 2026 ha tornat a Alemanya per fer-se càrrec del Bamberg.</desc>
   </programme>
-  <programme start="20261226190030 +0100" stop="20261226193557 +0100" channel="Esport3_CAT">
+  <programme start="20261226190050 +0100" stop="20261226193617 +0100" channel="Esport3_CAT">
     <title lang="es">Billar a 3 bandes - Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final</title>
     <desc lang="es">28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
   </programme>
-  <programme start="20261226193557 +0100" stop="20261226205627 +0100" channel="Esport3_CAT">
+  <programme start="20261226193617 +0100" stop="20261226205647 +0100" channel="Esport3_CAT">
     <title lang="es">Billar a 3 bandes - Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</title>
     <desc lang="es">28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
   </programme>
-  <programme start="20261226205627 +0100" stop="20261226215119 +0100" channel="Esport3_CAT">
+  <programme start="20261226205647 +0100" stop="20261226215140 +0100" channel="Esport3_CAT">
     <title lang="es">Toni Bou -  Els 40 de Toni Bou</title>
     <desc lang="es">Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental "Els 40 de Toni Bou" repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.</desc>
   </programme>
-  <programme start="20261226215119 +0100" stop="20261226220409 +0100" channel="Esport3_CAT">
+  <programme start="20261226215140 +0100" stop="20261226220501 +0100" channel="Esport3_CAT">
     <title lang="es">Temps de neu - Nadal amb esquís i barretina</title>
     <desc lang="es">Celebrem la vigília de Nadal amb els esquís posats! L'Eloi Cordomí ens descobreix com el vent redistribueix la neu, mentre que l'Elisabeth Marina i l'Aymar Navarro estrenen temporada a Baqueira Beret. En Ferriol Llibre ens explica les diferències entre els esquís de competició, de pista i els all-mountain. Des dels Alps italians, la Núria Pau ens prepara per a la primera baixada, en Gerard Sol ens explica per què les botes han de dormir amb nosaltres i la Mireia Massagué ens descobreix què passa darrere les càmeres del Freeride World Tour. I acabem amb tres Pares Noel molt nostres, esquiant amb barretina!</desc>
   </programme>
-  <programme start="20261226220409 +0100" stop="20261226225950 +0100" channel="Esport3_CAT">
+  <programme start="20261226220501 +0100" stop="20261226230042 +0100" channel="Esport3_CAT">
     <title lang="es">Un dia inesperat</title>
     <desc lang="es">L'Albert i els seus amics creuen que els equips de la categoria més baixa del futbol català es mereixen ser animats un dia per una afició de Champions. Per això un dissabte a l'any es presenten per sorpresa a un camp vestits del color de l'equip i es deixen el coll amb càntics personalitzats. Durant 90 minuts aconsegueixen fer sentir els jugadors com si fossin professionals en un dia que mai oblidaran.</desc>
   </programme>
-  <programme start="20261226225950 +0100" stop="20261226235337 +0100" channel="Esport3_CAT">
+  <programme start="20261226230042 +0100" stop="20261226235429 +0100" channel="Esport3_CAT">
     <title lang="es">Onze - Un Onze de Cine</title>
     <sub-title lang="es">Tota la informació, les millors opinions i l'entreteniment necessari per acabar el dia un somriure, al voltant de l'actualitat esportiva</sub-title>
     <desc lang="es">Recull de les millors "patotxades" de l'Onze per felicitar les festes.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/3/3/1689083848233.jpg" />
   </programme>
-  <programme start="20261226235337 +0100" stop="20261227002923 +0100" channel="Esport3_CAT">
+  <programme start="20261226235429 +0100" stop="20261227003015 +0100" channel="Esport3_CAT">
     <title lang="es">Billar a 3 bandes - Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final</title>
     <desc lang="es">28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.</desc>
   </programme>
@@ -86210,15 +86326,6 @@
     <sub-title lang="es">Anàlisi rigorós, però també desenfadat, de tota l'actualitat esportiva</sub-title>
     <desc lang="es">Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.</desc>
     <icon src="http://img.3cat.cat/multimedia/png/5/1/1773910250715.png" />
-  </programme>
-  <programme start="20261225004653 +0100" stop="20261225013909 +0100" channel="BonDia.TV">
-    <title lang="es">Terra de passions - TOM HANKS I RITA WILSON</title>
-    <desc lang="es">A TERRA DE PASSIONS explicarem la història d'una parella que va passar per les Balears. Un matrimoni que porta trenta anys junts i que ha resistit a la pitjor de les temptacions: Hollywood. Ells son Tom Hanks i Rita Wilson. A Mallorca, Tom Hanks va gravar part de la pel·lícula Cloud Atlas i va quedar tan impressionat amb les Balears que anys més tard va tornar amb na Rita perquè conegués aquesta terra. Desclourem tots els secrets a Terra de Passions.</desc>
-  </programme>
-  <programme start="20261225013909 +0100" stop="20261225022906 +0100" channel="BonDia.TV">
-    <title lang="es">Gent de món - El Mar del Carib (1a part)</title>
-    <desc lang="es">Avui  navegarem des de Miami fins a Haití pel mar del Carib a bord de l'Allure of the Seas, un dels creuers més grans del món.</desc>
-    <icon src="http://img.3cat.cat/multimedia/jpg/2/3/1716316054632.jpg" />
   </programme>
   <programme start="20261225023939 +0100" stop="20261225025147 +0100" channel="BonDia.TV">
     <title lang="es">Les Feres - Maria Hein</title>
