@@ -1258,13 +1258,13 @@
     <icon src="https://programacion-tv.elpais.com/imagenes/canales/643.jpg" />
     <url>http://www.Nomentero_EPG</url>
   </channel>
-  <programme start="20261227065900 +0100" stop="20261227110500 +0100" channel="LA 1">
+  <programme start="20261227065900 +0100" stop="20261227105500 +0100" channel="LA 1">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4315170" />
   </programme>
-  <programme start="20261227110500 +0100" stop="20261227120500 +0100" channel="LA 1">
+  <programme start="20261227105500 +0100" stop="20261227115700 +0100" channel="LA 1">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">Especial Mercedes Milá</sub-title>
     <desc lang="es">Un divertido viaje por la trayectoria de Mercedes MIlá, la incisiva periodista que marcó una época en TVE, Con sus memorables entrevistas y las actuaciones musicales de los mejores intérpretes de la época.</desc>
@@ -1272,7 +1272,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3094699" />
     <episode-num system="onscreen">T13</episode-num>
   </programme>
-  <programme start="20261227120500 +0100" stop="20261227130500 +0100" channel="LA 1">
+  <programme start="20261227115700 +0100" stop="20261227130500 +0100" channel="LA 1">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">Más setenta y pop</sub-title>
     <desc lang="es">Segunda parte de un viaje musical por los grupos y solistas españoles y extranjeros  que triunfaron en la década de los setenta. Tequila, Los Diablos, Tony Ronald,  Miguel Ríos, Víctor Manuel y Ana Belén.</desc>
@@ -1287,31 +1287,31 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490707" />
     <episode-num system="onscreen">T4 Ep.302</episode-num>
   </programme>
-  <programme start="20261227145500 +0100" stop="20261227154500 +0100" channel="LA 1">
+  <programme start="20261227145500 +0100" stop="20261227154200 +0100" channel="LA 1">
     <title lang="es">Telediario 1 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114179" />
   </programme>
-  <programme start="20261227154500 +0100" stop="20261227155000 +0100" channel="LA 1">
+  <programme start="20261227154200 +0100" stop="20261227154800 +0100" channel="LA 1">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261227155000 +0100" stop="20261227155500 +0100" channel="LA 1">
+  <programme start="20261227154800 +0100" stop="20261227155500 +0100" channel="LA 1">
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP518464" />
   </programme>
-  <programme start="20261227155500 +0100" stop="20261227174000 +0100" channel="LA 1">
+  <programme start="20261227155500 +0100" stop="20261227174300 +0100" channel="LA 1">
     <title lang="es">Intocable</title>
     <desc lang="es">Philippe, un aristócrata que se quedó tetrapléjico tras un trágico accidente, busca un asistente personal que lo ayude en el día a día. Durante el proceso de selección y valoración de candidatos, aparece en escena un joven de barrio con mucho desparpajo: Driss.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP1027773" />
   </programme>
-  <programme start="20261227174000 +0100" stop="20261227192500 +0100" channel="LA 1">
+  <programme start="20261227174300 +0100" stop="20261227192500 +0100" channel="LA 1">
     <title lang="es">Las últimas vacaciones</title>
     <desc lang="es">Georgia Byrd vive una pequeña vida llena de grandes sueños. Trabaja en el departamento de vajillas de unos grandes almacenes y maneja los cuchillos y artilugios con la elegancia de un maestro chef. Un día es diagnosticada de una enfermedad terminal y tan sólo le dan tres semanas de vida. Entonces Georgia toma una decisión: si tiene que morir, va a irse de este mundo a lo grande.</desc>
     <category lang="es">Cine</category>
@@ -1521,37 +1521,37 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491057" />
     <episode-num system="onscreen">T32</episode-num>
   </programme>
-  <programme start="20261227091400 +0100" stop="20261227093000 +0100" channel="LA 2">
+  <programme start="20261227091400 +0100" stop="20261227092900 +0100" channel="LA 2">
     <title lang="es">Shalom: Literatura hebrea, nostalgia y memoria</title>
     <desc lang="es">En el programa de hoy conversamos con la profesora Erica Consoli sobre la literatura hebrea escrita por judíos procedentes de países árabes y musulmanes. A través de sus obras descubriremos cómo los escritores evocan sus lugares de origen y reconstruyen la memoria de sus comunidades.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491329" />
   </programme>
-  <programme start="20261227093000 +0100" stop="20261227094500 +0100" channel="LA 2">
+  <programme start="20261227092900 +0100" stop="20261227094400 +0100" channel="LA 2">
     <title lang="es">Medina en tve: Día internacional de la lengua árabe</title>
     <desc lang="es">Programa para la difusión de la religión y cultura islámicas.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491331" />
   </programme>
-  <programme start="20261227094500 +0100" stop="20261227100000 +0100" channel="LA 2">
+  <programme start="20261227094400 +0100" stop="20261227095900 +0100" channel="LA 2">
     <title lang="es">Buenas noticias. TV: Ha llegado un salvador</title>
     <desc lang="es">La Navidad es tiempo de alegría y celebración. Aunque algunos sufrirán la ausencia de un ser querido, el peso de la enfermedad o la preocupación de no llegar a fin de mes. Y muchos, lo harán en soledad. Hoy veremos cómo Dios nos puede llevar del dolor a la esperanza.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491333" />
   </programme>
-  <programme start="20261227100000 +0100" stop="20261227102500 +0100" channel="LA 2">
+  <programme start="20261227095900 +0100" stop="20261227102400 +0100" channel="LA 2">
     <title lang="es">Últimas preguntas: La casa de Nazaret</title>
     <desc lang="es">¿Y si pudiéramos acercarnos a la casa donde creció Jesús? Una reliquia de la casa de la Virgen María en Nazaret llega a España acompañada de una imagen peregrina de la Virgen. Conocemos esta iniciativa franciscana y su invitación a redescubrir el hogar de Nazaret.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491335" />
   </programme>
-  <programme start="20261227102500 +0100" stop="20261227103000 +0100" channel="LA 2">
+  <programme start="20261227102400 +0100" stop="20261227102900 +0100" channel="LA 2">
     <title lang="es">Testimonio: 40 días por la vida</title>
     <desc lang="es">Testimonio de Nayeli Rodríguez, coordinadora nacional de la iniciativa ''40 días por la vida''.</desc>
     <category lang="es">Cultural/Educativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491337" />
   </programme>
-  <programme start="20261227103000 +0100" stop="20261227113000 +0100" channel="LA 2">
+  <programme start="20261227102900 +0100" stop="20261227113200 +0100" channel="LA 2">
     <title lang="es">El día del señor</title>
     <sub-title lang="es">Parroquia El Salvador, Cuenca</sub-title>
     <desc lang="es">Retransmisiones Santa Misa Católica.</desc>
@@ -1559,38 +1559,38 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491339" />
     <episode-num system="onscreen">T2026</episode-num>
   </programme>
-  <programme start="20261227113000 +0100" stop="20261227115500 +0100" channel="LA 2">
+  <programme start="20261227113200 +0100" stop="20261227120100 +0100" channel="LA 2">
     <title lang="es">Pueblo de Dios</title>
     <desc lang="es">Programa religioso que ofrece reportajes sobre el trabajo que realizan las ONG o comunidades religiosas en España y en el mundo. Retrata los proyectos que se desarrollan en el campo de la educación y la salud para ayudar a las capas sociales más necesitadas.</desc>
     <category lang="es">Cultural/Educativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1727415" />
   </programme>
-  <programme start="20261227115500 +0100" stop="20261227123000 +0100" channel="LA 2">
+  <programme start="20261227120100 +0100" stop="20261227123400 +0100" channel="LA 2">
     <title lang="es">Un país en bicicleta. Diario de una ciclista: El final del camino de Carrascalejo a Guadalupe</title>
     <desc lang="es">Ainara Hernando retoma su camino hacia Guadalupe desde Carrascalejo. Visita una quesería artesanal y explora el mundo del ''Oleoturismo'' en Villuercas Ibores Jara.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4244740" />
   </programme>
-  <programme start="20261227123000 +0100" stop="20261227130000 +0100" channel="LA 2">
+  <programme start="20261227123400 +0100" stop="20261227130700 +0100" channel="LA 2">
     <title lang="es">Un país en bicicleta. Diario de una ciclista: Badajoz en bicicleta: la vía verde de La Jayona</title>
     <desc lang="es">Ainara Hernando pedalea por la Vía Verde La Jayona en Badajoz, un recorrido que fusiona historia minera y belleza natural. Su viaje comienza en Fuente del Arco, donde se encuentra con el alcalde antes de adentrarse en la ruta.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4249820" />
   </programme>
-  <programme start="20261227130000 +0100" stop="20261227133000 +0100" channel="LA 2">
+  <programme start="20261227130700 +0100" stop="20261227133300 +0100" channel="LA 2">
     <title lang="es">Flash Moda</title>
     <desc lang="es">La cadena pública desfila por la pasarela de la mano de Nieves Álvarez en este repaso a las novedades del mundo de la moda, las últimas tendencias y las colecciones de vanguardia. Además, el programa presta especial atención al trabajo de los diseñadores españoles.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1173553" />
   </programme>
-  <programme start="20261227133000 +0100" stop="20261227140000 +0100" channel="LA 2">
+  <programme start="20261227133300 +0100" stop="20261227140200 +0100" channel="LA 2">
     <title lang="es">RTVE responde</title>
     <desc lang="es">La Defensora de la Audiencia, Beatriz Ariño, atiende las quejas, reclamaciones y sugerencias de los usuarios de la Corporación en el programa RTVE Responde.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491341" />
     <episode-num system="onscreen">T26/27 Ep.96</episode-num>
   </programme>
-  <programme start="20261227140000 +0100" stop="20261227142000 +0100" channel="LA 2">
+  <programme start="20261227140200 +0100" stop="20261227141800 +0100" channel="LA 2">
     <title lang="es">¡Qué animal!</title>
     <sub-title lang="es">Vulnerables</sub-title>
     <desc lang="es">El programa explora los peligros a los que se enfrentan los animales que viven en la alta montaña. Son especies especialmente vulnerables debido a las sequías, las lluvias torrenciales y el calor.</desc>
@@ -1598,7 +1598,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P2022647" />
     <episode-num system="onscreen">T6</episode-num>
   </programme>
-  <programme start="20261227142000 +0100" stop="20261227144500 +0100" channel="LA 2">
+  <programme start="20261227141800 +0100" stop="20261227144700 +0100" channel="LA 2">
     <title lang="es">El escarabajo verde</title>
     <sub-title lang="es">Puesta en libertad</sub-title>
     <desc lang="es">Más de la mitad de las gallinas ponedoras en España viven enjauladas. Tras la presión social impulsada por la iniciativa ciudadana End the Cage Age, Bruselas prepara una ley para prohibir las jaulas.</desc>
@@ -1606,27 +1606,27 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP4491059" />
     <episode-num system="onscreen">T25</episode-num>
   </programme>
-  <programme start="20261227144500 +0100" stop="20261227153500 +0100" channel="LA 2">
+  <programme start="20261227144700 +0100" stop="20261227153500 +0100" channel="LA 2">
     <title lang="es">Saber y ganar fin de semana</title>
     <desc lang="es">Programa concurso presentado por jordi hurtado.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4490932" />
     <episode-num system="onscreen">T16 Ep.506</episode-num>
   </programme>
-  <programme start="20261227153500 +0100" stop="20261227162000 +0100" channel="LA 2">
+  <programme start="20261227153500 +0100" stop="20261227162200 +0100" channel="LA 2">
     <title lang="es">Saber y ganar fin de semana</title>
     <desc lang="es">Programa especial de navidad con la participación de diferentes estudiantes de cuarto de la eso.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491391" />
     <episode-num system="onscreen">T16 Ep.580</episode-num>
   </programme>
-  <programme start="20261227162000 +0100" stop="20261227174500 +0100" channel="LA 2">
+  <programme start="20261227162200 +0100" stop="20261227175000 +0100" channel="LA 2">
     <title lang="es">La Antártida desde el aire</title>
     <desc lang="es">En el fin del mundo existe un lugar de un aislamiento salvaje: la Antártida. Su inmensidad y sus extremos desafían cualquier descripción. Pocos lugares cautivan nuestra imaginación como el gran continente blanco.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4491397" />
   </programme>
-  <programme start="20261227174500 +0100" stop="20261227184500 +0100" channel="LA 2">
+  <programme start="20261227175000 +0100" stop="20261227184500 +0100" channel="LA 2">
     <title lang="es">De tapas por España</title>
     <sub-title lang="es">Lugo. Descubre La Belleza Del Verde Paisaje Gallego</sub-title>
     <desc lang="es">''De Tapas por España'' aduce a Lugo. Esta ciudad gallega se presenta al mundo como una urbe romana, mariana, peregrina y rural. Referente gastronómico a nivel nacional con platos como las fabas de Lourenzá, el chuletón de buey gallego y el grelo.</desc>
@@ -1927,14 +1927,14 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MMEGAP4293545" />
   </programme>
-  <programme start="20261227070200 +0100" stop="20261227072500 +0100" channel="Antena 3">
+  <programme start="20261227070200 +0100" stop="20261227072600 +0100" channel="Antena 3">
     <title lang="es">Pelopicopata</title>
     <desc lang="es">Docudrama en el que se muestran cuatro historias reales sobre las relaciones entre animales y seres humanos. El espacio cuenta también con una sección en la que personajes famosos presentan a sus mascotas.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M349824V1311763" />
     <episode-num system="onscreen">T1 Ep.19</episode-num>
   </programme>
-  <programme start="20261227072500 +0100" stop="20261227075000 +0100" channel="Antena 3">
+  <programme start="20261227072600 +0100" stop="20261227075000 +0100" channel="Antena 3">
     <title lang="es">Pelopicopata</title>
     <desc lang="es">Docudrama en el que se muestran cuatro historias reales sobre las relaciones entre animales y seres humanos. El espacio cuenta también con una sección en la que personajes famosos presentan a sus mascotas.</desc>
     <category lang="es">Entretenimiento</category>
@@ -1954,65 +1954,65 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P971818" />
   </programme>
-  <programme start="20261227090400 +0100" stop="20261227105200 +0100" channel="Antena 3">
+  <programme start="20261227090400 +0100" stop="20261227110900 +0100" channel="Antena 3">
     <title lang="es">La Voz Kids: Grandes momentos</title>
     <desc lang="es">Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4325517" />
     <episode-num system="onscreen">T6 Ep.6</episode-num>
   </programme>
-  <programme start="20261227105200 +0100" stop="20261227124500 +0100" channel="Antena 3">
+  <programme start="20261227110900 +0100" stop="20261227125700 +0100" channel="Antena 3">
     <title lang="es">La Voz Kids: Grandes momentos</title>
     <desc lang="es">Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4330544" />
     <episode-num system="onscreen">T6 Ep.7</episode-num>
   </programme>
-  <programme start="20261227124500 +0100" stop="20261227135500 +0100" channel="Antena 3">
+  <programme start="20261227125700 +0100" stop="20261227135600 +0100" channel="Antena 3">
     <title lang="es">Cocina abierta de Karlos Arguiñano</title>
     <desc lang="es">A través de las redes sociales también estará en contacto con sus seguidores para conocer, de primera mano, lo que les gusta comer y cocinar. Otra novedad para esta temporada la protagoniza Ainhoa Sánchez, que además de dar la información nutricional, se encargará de preparar la ''ensalada del día'', complementando de forma equilibrada el plato que cocinará Karlos. Un día a la semana, Eva Arguiñano enseñará como preparar sus ricos postres. Quien también seguirá aportando su maestría en los fogones es Martin Berasategui, que nos acercará la alta gastronomía con elaboraciones exquisitas y novedosas. Joseba Arguiñano, hijo de Karlos, acudirá al programa para preparar platos fáciles, para los que les gusta comer bien y tienen poco tiempo para cocinar.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MNOVAP4399221" />
   </programme>
-  <programme start="20261227135500 +0100" stop="20261227150000 +0100" channel="Antena 3">
+  <programme start="20261227135600 +0100" stop="20261227145900 +0100" channel="Antena 3">
     <title lang="es">La ruleta de la suerte</title>
     <desc lang="es">Concurso presentado por Jorge Fernández. Cada día participan tres concursantes que se enfrentan a un panel en blanco en el que los jugadores deben adivinar las letras correctas que forman una palabra o una frase con la ayuda de una ruleta que cuenta con 24 opciones. Según la opción elegida, los concursantes pueden comprar una vocal o intentar resolver directamente el puzzle.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4484005" />
     <episode-num system="onscreen">T2026 Ep.4606</episode-num>
   </programme>
-  <programme start="20261227150000 +0100" stop="20261227154500 +0100" channel="Antena 3">
+  <programme start="20261227145900 +0100" stop="20261227153300 +0100" channel="Antena 3">
     <title lang="es">Antena 3 Noticias mediodía</title>
     <desc lang="es">Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P758477" />
   </programme>
-  <programme start="20261227154500 +0100" stop="20261227155000 +0100" channel="Antena 3">
+  <programme start="20261227153300 +0100" stop="20261227153900 +0100" channel="Antena 3">
     <title lang="es">Deportes fin de semana</title>
     <desc lang="es">Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1105273" />
   </programme>
-  <programme start="20261227155000 +0100" stop="20261227155500 +0100" channel="Antena 3">
+  <programme start="20261227153900 +0100" stop="20261227154100 +0100" channel="Antena 3">
     <title lang="es">Al detalle</title>
     <desc lang="es">Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4484007" />
     <episode-num system="onscreen">T1 Ep.372</episode-num>
   </programme>
-  <programme start="20261227155500 +0100" stop="20261227160000 +0100" channel="Antena 3">
+  <programme start="20261227154100 +0100" stop="20261227160000 +0100" channel="Antena 3">
     <title lang="es">Tu tiempo fin de semana</title>
     <desc lang="es">Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P1105325" />
   </programme>
-  <programme start="20261227160000 +0100" stop="20261227180000 +0100" channel="Antena 3">
+  <programme start="20261227160000 +0100" stop="20261227175900 +0100" channel="Antena 3">
     <title lang="es">Una mentira olvidada</title>
     <desc lang="es">Seis días antes de su boda, Agata aparece muerta en extrañas circunstancias en la orilla del río por donde corría a diario. Su prometido declara que el día anterior, la fallecida  le dejó un mensaje.</desc>
     <category lang="es">Cine para televisión</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4380668" />
   </programme>
-  <programme start="20261227180000 +0100" stop="20261227193000 +0100" channel="Antena 3">
+  <programme start="20261227175900 +0100" stop="20261227193000 +0100" channel="Antena 3">
     <title lang="es">La decisión de una madre</title>
     <desc lang="es">Sophie Serrano es la madre de Manon, una niña repudiada por su padre por tener el convencimiento de que no es hija suya. Una prueba de paternidad revela que ninguno de los dos son los progenitores.</desc>
     <category lang="es">Cine</category>
@@ -2252,7 +2252,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4491606" />
     <episode-num system="onscreen">T4 Ep.51</episode-num>
   </programme>
-  <programme start="20261227093200 +0100" stop="20261227110000 +0100" channel="Cuatro">
+  <programme start="20261227093200 +0100" stop="20261227110300 +0100" channel="Cuatro">
     <title lang="es">Volando voy: Valle Cabuerniga</title>
     <sub-title lang="es">Valle Cabuerniga (Cantabria)</sub-title>
     <desc lang="es">Jesús Calleja aterriza en el Valle de Cabuérniga con la misión de recuperar la muda a Sejos, una tradición centenaria consistente en la subida de las vacas a este monte, en un momento de reunión y celebración que los cabuérnigos instauraron en el siglo XVIII.</desc>
@@ -2260,41 +2260,47 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3120407" />
     <episode-num system="onscreen">T9</episode-num>
   </programme>
-  <programme start="20261227110000 +0100" stop="20261227123000 +0100" channel="Cuatro">
+  <programme start="20261227110300 +0100" stop="20261227123300 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: La Palma y El Hierro</title>
     <desc lang="es">El programa redescubre La Palma y El Hierro en esta edición. En su recorrido por estas dos islas canarias, el equipo encabezado por Estefanía Masó recorre también Santa Cruz de La Palma, donde dará a conocer la tradicional Fiesta de los Indianos.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1906698" />
   </programme>
-  <programme start="20261227123000 +0100" stop="20261227140000 +0100" channel="Cuatro">
+  <programme start="20261227123300 +0100" stop="20261227135700 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: Marsella y Mónaco</title>
     <desc lang="es">''Viajeros Cuatro'' explora el glamour de Mónaco, uno paraíso para las mayores fortunas del planeta, y la multiculturalidad de Marsella, conocida como la Marrakech de Francia (01/08/2018).</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1546664" />
   </programme>
-  <programme start="20261227140000 +0100" stop="20261227145500 +0100" channel="Cuatro">
+  <programme start="20261227135700 +0100" stop="20261227145500 +0100" channel="Cuatro">
     <title lang="es">Noticias Cuatro fin de semana</title>
     <desc lang="es">Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3890353" />
   </programme>
-  <programme start="20261227145500 +0100" stop="20261227151500 +0100" channel="Cuatro">
+  <programme start="20261227145500 +0100" stop="20261227151700 +0100" channel="Cuatro">
     <title lang="es">ElDesmarque de Cuatro mediodía fin de semana</title>
     <desc lang="es">Espacio conducido por Matías Prats Jr. que analiza los temas más relevantes de la actualidad futbolística y de otros deportes en una mesa de especialistas en información deportiva. Además, ''El Desmarque de Cuatro'' ofrece imágenes curiosas del universo deportivo.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P4375042" />
   </programme>
-  <programme start="20261227151500 +0100" stop="20261227153000 +0100" channel="Cuatro">
+  <programme start="20261227151700 +0100" stop="20261227153000 +0100" channel="Cuatro">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
   <programme start="20261227153000 +0100" stop="20261227180000 +0100" channel="Cuatro">
-    <title lang="es">Cine</title>
+    <title lang="es">Dungeons &amp; Dragons: honor entre ladrones</title>
+    <desc lang="es">Un bardo estratega, una guerrera bárbara, un pícaro traidor, un paladín, un hechicero un tanto torpe, una druida… todos los personajes que uno desearía poner sobre la mesa en una partida de "Dragones y mazmorras" se unen en esta perfecta mezcla de fantasía, acción y humor protagonizada por un elenco increíble.</desc>
+    <category lang="es">Cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MFOXGEP2200085" />
   </programme>
   <programme start="20261227180000 +0100" stop="20261227200000 +0100" channel="Cuatro">
-    <title lang="es">Cine</title>
+    <title lang="es">Astérix y Obélix al servicio de su majestad</title>
+    <desc lang="es">César tiene sed de conquistas y, al mando de sus gloriosas legiones, decide invadir esa isla situada al límite del mundo conocido, aquel país misterioso llamado Britania, la Bretaña. La victoria es rápida y total. Bueno... casi. Un pequeño poblado bretón resiste, pero sus fuerzas se debilitan. Cordelia, la reina de los bretones, decide enviar a su oficial más leal, Buentórax, en busca de ayuda a la Galia, donde hay otra pequeña aldea conocida por su obstinada resistencia a los romanos.</desc>
+    <category lang="es">Cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratulaH/F2712102" />
   </programme>
   <programme start="20261227200000 +0100" stop="20261227205500 +0100" channel="Cuatro">
     <title lang="es">Noticias Cuatro fin de semana</title>
@@ -2491,7 +2497,7 @@
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MBEMADP3341503" />
   </programme>
-  <programme start="20261227081700 +0100" stop="20261227114500 +0100" channel="Telecinco">
+  <programme start="20261227081700 +0100" stop="20261227114300 +0100" channel="Telecinco">
     <title lang="es">Got Talent España</title>
     <sub-title lang="es">Quintas audiciones</sub-title>
     <desc lang="es">Concurso que busca nuevas promesas en distintas disciplinas artísticas como el canto, el baile, la magia o el humor, entre otros. Los aspirantes mostrarán sus habilidades frente a un jurado compuesto por Lorena Castell, Carlos Latre, Paula Echevarría y Risto Mejide.</desc>
@@ -2499,36 +2505,36 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4237899" />
     <episode-num system="onscreen">T11</episode-num>
   </programme>
-  <programme start="20261227114500 +0100" stop="20261227150000 +0100" channel="Telecinco">
+  <programme start="20261227114300 +0100" stop="20261227145900 +0100" channel="Telecinco">
     <title lang="es">Got Talent España</title>
     <desc lang="es">Concurso que busca nuevas promesas en distintas disciplinas artísticas como el canto, el baile, la magia o el humor, entre otros. Los aspirantes mostrarán sus habilidades frente a un jurado compuesto por Lorena Castell, Carlos Latre, Paula Echevarría y Risto Mejide.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4243216" />
     <episode-num system="onscreen">T11 Ep.6</episode-num>
   </programme>
-  <programme start="20261227150000 +0100" stop="20261227153000 +0100" channel="Telecinco">
+  <programme start="20261227145900 +0100" stop="20261227153100 +0100" channel="Telecinco">
     <title lang="es">Informativos Telecinco Fin de Semana</title>
     <desc lang="es">Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P756592" />
   </programme>
-  <programme start="20261227153000 +0100" stop="20261227154500 +0100" channel="Telecinco">
+  <programme start="20261227153100 +0100" stop="20261227154600 +0100" channel="Telecinco">
     <title lang="es">El Desmarque Telecinco</title>
     <desc lang="es">El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4207085" />
   </programme>
-  <programme start="20261227154500 +0100" stop="20261227160000 +0100" channel="Telecinco">
+  <programme start="20261227154600 +0100" stop="20261227155900 +0100" channel="Telecinco">
     <title lang="es">El tiempo</title>
     <desc lang="es">Espacio informativo que ofrece la previsión meteorológica.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P1373654" />
   </programme>
-  <programme start="20261227160000 +0100" stop="20261227200000 +0100" channel="Telecinco">
+  <programme start="20261227155900 +0100" stop="20261227200000 +0100" channel="Telecinco">
     <title lang="es">Fiesta</title>
     <desc lang="es">Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.</desc>
     <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4369375" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4491818" />
     <episode-num system="onscreen">T7 Ep.47</episode-num>
   </programme>
   <programme start="20261227200000 +0100" stop="20261227210000 +0100" channel="Telecinco">
@@ -2785,37 +2791,37 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261227084300 +0100" stop="20261227104500 +0100" channel="La Sexta">
+  <programme start="20261227084300 +0100" stop="20261227104700 +0100" channel="La Sexta">
     <title lang="es">Aruser@s Christmas</title>
     <desc lang="es">Selección de los mejores momentos del espacio presentado por Alfonso Arús. Junto con su habitual equipo de contertulianos, Arús conduce este programa de entretenimiento matinal que se centra en desgranar los temas de actualidad en tono de humor.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4483637" />
   </programme>
-  <programme start="20261227104500 +0100" stop="20261227120000 +0100" channel="La Sexta">
+  <programme start="20261227104700 +0100" stop="20261227115400 +0100" channel="La Sexta">
     <title lang="es">Equipo de investigación</title>
     <desc lang="es">Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261227120000 +0100" stop="20261227125500 +0100" channel="La Sexta">
+  <programme start="20261227115400 +0100" stop="20261227125400 +0100" channel="La Sexta">
     <title lang="es">Equipo de investigación</title>
     <desc lang="es">Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261227125500 +0100" stop="20261227140000 +0100" channel="La Sexta">
+  <programme start="20261227125400 +0100" stop="20261227135500 +0100" channel="La Sexta">
     <title lang="es">Equipo de investigación</title>
     <desc lang="es">Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20261227140000 +0100" stop="20261227150500 +0100" channel="La Sexta">
+  <programme start="20261227135500 +0100" stop="20261227150300 +0100" channel="La Sexta">
     <title lang="es">laSexta Noticias Fin de Semana</title>
     <desc lang="es">Informativo que resume lo más destacado del día de la mano de Ana Cuesta.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP1105279" />
   </programme>
-  <programme start="20261227150500 +0100" stop="20261227151500 +0100" channel="La Sexta">
+  <programme start="20261227150300 +0100" stop="20261227151500 +0100" channel="La Sexta">
     <title lang="es">laSexta Deportes Fin de Semana</title>
     <desc lang="es">Un espacio que recoge toda la actualidad deportiva de cada jornada. El programa, presentado porÓscar Rincón, ofrece la más completa información del fútbol, el mejor baloncesto nacional e internacional y la Fórmula 1.</desc>
     <category lang="es">Información</category>
@@ -2827,13 +2833,13 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP985259" />
   </programme>
-  <programme start="20261227153000 +0100" stop="20261227174000 +0100" channel="La Sexta">
+  <programme start="20261227153000 +0100" stop="20261227173900 +0100" channel="La Sexta">
     <title lang="es">Guerra Mundial Z</title>
     <desc lang="es">Un virus letal, que se transmite mediante un simple mordisco, está convirtiendo a los seres humanos en algo irreconocible, inconsciente y feroz. Un antiguo investigador de la ONU se ve obligado a intervenir para frenar lo que podría ser el fin del mundo.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP1237959" />
   </programme>
-  <programme start="20261227174000 +0100" stop="20261227200000 +0100" channel="La Sexta">
+  <programme start="20261227173900 +0100" stop="20261227200000 +0100" channel="La Sexta">
     <title lang="es">Terminator: Génesis</title>
     <desc lang="es">Los Ángeles, 2029. John Connor, líder de la resistencia humana contra las máquinas que se han apoderado de la Tierra, prepara la ofensiva definitiva contra Skynet. Junto a él lucha su mano derecha, el sargento Kyle Reese.</desc>
     <category lang="es">Cine</category>
@@ -11540,43 +11546,49 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4482073" />
   </programme>
-  <programme start="20261227110000 +0100" stop="20261227121000 +0100" channel="M+ Vamos">
-    <title lang="es">Vamos al Frontón</title>
-    <desc lang="es">Todos los amantes de este deporte tienen una cita en ¡Vamos al frontón!</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4208152" />
-    <episode-num system="onscreen">T52</episode-num>
-  </programme>
-  <programme start="20261227121000 +0100" stop="20261227125100 +0100" channel="M+ Vamos">
+  <programme start="20261227110000 +0100" stop="20261227114300 +0100" channel="M+ Vamos">
     <title lang="es">Informe Plus. Atypical Spanish</title>
     <desc lang="es">El patinaje sobre hielo español vive una etapa de transformación, frescura y vanguardia. La británica Olivia Smart y el alemán Tim Dieck conforman una alianza tan singular como brillante que compite con orgullo y entusiasmo representando a España. Herederos y continuadores del camino trazado por el gran referente de nuestro patinaje, Javier Fernández, este tándem ha conquistado a jueces, público y rivales con su estilo renovador.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4504049" />
   </programme>
-  <programme start="20261227125100 +0100" stop="20261227150000 +0100" channel="M+ Vamos">
+  <programme start="20261227114300 +0100" stop="20261227125100 +0100" channel="M+ Vamos">
+    <title lang="es">¡Qué suerte hemos tenido!</title>
+    <desc lang="es">Un reportaje especial que, de la mano de las personas que más cerca han estado de Rafa Nadal, echa la vista atrás para recordar la carrera inolvidable de un deportista irrepetible. Los mejores golpes y las victorias más épicas del mejor deportista español de todos los tiempos. El dueño de un legado que trasciende al deporte y que en el momento de su retirada nos hace pensar que ¡qué suerte hemos tenido! de haberlo disfrutado.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4319836" />
+  </programme>
+  <programme start="20261227125100 +0100" stop="20261227151400 +0100" channel="M+ Vamos">
     <title lang="es">Liga Endesa: La Laguna Tenerife - Bilbao Basket</title>
     <desc lang="es">La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas. Los ocho mejores equipos pelean por el título en unos exigentes playoffs. El Valencia Basket defiende corona.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4520978" />
   </programme>
-  <programme start="20261227150000 +0100" stop="20261227153000 +0100" channel="M+ Vamos">
+  <programme start="20261227151400 +0100" stop="20261227154500 +0100" channel="M+ Vamos">
     <title lang="es">Bakalá</title>
     <desc lang="es">Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4414957" />
     <episode-num system="onscreen">T26/27 Ep.16</episode-num>
   </programme>
-  <programme start="20261227153000 +0100" stop="20261227163500 +0100" channel="M+ Vamos">
-    <title lang="es">Revolución 304</title>
-    <desc lang="es">Lamine Yamal se ha convertido en uno de los mejores futbolistas del mundo. Cada vez que marca un gol lo celebra dibujando con sus manos el 304, los números del distrito postal de Rocafonda, el barrio de Mataró donde todavía vive su abuela Fátima.</desc>
-    <category lang="es">Documentales</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4505190" />
-  </programme>
-  <programme start="20261227163500 +0100" stop="20261227180000 +0100" channel="M+ Vamos">
-    <title lang="es">Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <desc lang="es">Amaya Valdemoro es historia del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible. Movistar Plus recorre con ella un viaje de cinco décadas donde conviven triunfo, soledad, autocrítica, superación, talento y miedo.  Toda una vida resumida en la frase de su padre: "Amaya, un caballo de carreras nunca se convertirá en un burro".</desc>
+  <programme start="20261227154500 +0100" stop="20261227164600 +0100" channel="M+ Vamos">
+    <title lang="es">Vamos al Frontón</title>
+    <desc lang="es">Todos los amantes de este deporte tienen una cita en ¡Vamos al frontón!</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4525472" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4208152" />
+    <episode-num system="onscreen">T52</episode-num>
+  </programme>
+  <programme start="20261227164600 +0100" stop="20261227173000 +0100" channel="M+ Vamos">
+    <title lang="es">Antoine Griezmann. Enamorado del Atleti</title>
+    <desc lang="es">Este documental acompaña a Antoine Griezmann en uno de los días más especiales de su carrera: su despedida de la afición que lo ha acompañado durante 12 temporadas.</desc>
+    <category lang="es">Documentales</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4481573" />
+  </programme>
+  <programme start="20261227173000 +0100" stop="20261227180000 +0100" channel="M+ Vamos">
+    <title lang="es">Siempre hay una primera vez</title>
+    <desc lang="es">España visita Chile para su eliminatoria de Copa Davis. Para ello, David Ferrer decide convocar a un equipo lleno de debutantes como Jódar y Mérida. Landaluce es casi novato también. Es la primera vez que España juega la Davis en terreno chileno. Es un duelo lleno de trampas. El billete para Bolonia 2026 está en juego.</desc>
+    <category lang="es">Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4511860" />
   </programme>
   <programme start="20261227180000 +0100" stop="20261227200500 +0100" channel="M+ Vamos">
     <title lang="es">Top 14 Rugby: Racing 92 -  Stade Français</title>
@@ -11596,32 +11608,32 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3931873" />
   </programme>
-  <programme start="20261227221000 +0100" stop="20261228000200 +0100" channel="M+ Vamos">
+  <programme start="20261227221000 +0100" stop="20261228000800 +0100" channel="M+ Vamos">
     <title lang="es">Premier League: Newcastle - Manchester City</title>
     <desc lang="es">El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4500152" />
   </programme>
-  <programme start="20261228000200 +0100" stop="20261228014300 +0100" channel="M+ Vamos">
+  <programme start="20261228000800 +0100" stop="20261228014800 +0100" channel="M+ Vamos">
     <title lang="es">Topuria: Matador</title>
     <desc lang="es">La historia de superación personal de Ilia Topuria, campeón mundial de Peso Ligero de UFC, desde su Georgia natal en guerra y su llegada a España. Hay muchos números uno, pero solo uno logra ser leyenda.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4309396" />
   </programme>
-  <programme start="20261228014300 +0100" stop="20261228031700 +0100" channel="M+ Vamos">
+  <programme start="20261228014800 +0100" stop="20261228032300 +0100" channel="M+ Vamos">
     <title lang="es">Estrellas del fútbol mundial: Paolo Rossi</title>
     <desc lang="es">Unos meses antes del Mundial de España 82, Paolo Rossi cumplía dos años de sanción por participar en una red de apuestas fraudulentas de fútbol. Apenas tuvo tiempo de ponerse en forma para ofrecer partidos inolvidables, acabar como máximo goleador del torneo y llevar a la selección Italiana a la conquista del título.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3847612" />
   </programme>
-  <programme start="20261228031700 +0100" stop="20261228032800 +0100" channel="M+ Vamos">
+  <programme start="20261228032300 +0100" stop="20261228032900 +0100" channel="M+ Vamos">
     <title lang="es">Top Bakalá</title>
     <desc lang="es">Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4414957" />
     <episode-num system="onscreen">T26/27 Ep.16</episode-num>
   </programme>
-  <programme start="20261228032800 +0100" stop="20261228065800 +0100" channel="M+ Vamos">
+  <programme start="20261228032900 +0100" stop="20261228065800 +0100" channel="M+ Vamos">
     <title lang="es">Premier Padel Finals. Barcelona: Tapia/Coello - Lebron/Augsburger</title>
     <desc lang="es">Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category lang="es">Deportes</category>
@@ -21989,74 +22001,65 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3817593" />
   </programme>
-  <programme start="20261227102700 +0100" stop="20261227105300 +0100" channel="M+ LALIGA">
+  <programme start="20261227102700 +0100" stop="20261227105900 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Sevilla FC - UD Las Palmas</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526575" />
   </programme>
-  <programme start="20261227105300 +0100" stop="20261227111900 +0100" channel="M+ LALIGA">
+  <programme start="20261227105900 +0100" stop="20261227113100 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: RCD Espanyol - B. Leverkusen</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526561" />
   </programme>
-  <programme start="20261227111900 +0100" stop="20261227114500 +0100" channel="M+ LALIGA">
+  <programme start="20261227113100 +0100" stop="20261227120200 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Inter - Villarreal CF</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526573" />
   </programme>
-  <programme start="20261227114500 +0100" stop="20261227121100 +0100" channel="M+ LALIGA">
+  <programme start="20261227120200 +0100" stop="20261227123500 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Juventus - Getafe</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526547" />
   </programme>
-  <programme start="20261227121100 +0100" stop="20261227123700 +0100" channel="M+ LALIGA">
+  <programme start="20261227123500 +0100" stop="20261227130800 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Atlético de Madrid - Tenerife</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526567" />
   </programme>
-  <programme start="20261227123700 +0100" stop="20261227130300 +0100" channel="M+ LALIGA">
+  <programme start="20261227130800 +0100" stop="20261227134000 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Betis - PSG</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526549" />
   </programme>
-  <programme start="20261227130300 +0100" stop="20261227132900 +0100" channel="M+ LALIGA">
+  <programme start="20261227134000 +0100" stop="20261227141300 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Barcelona - Elche</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526545" />
   </programme>
-  <programme start="20261227132900 +0100" stop="20261227135900 +0100" channel="M+ LALIGA">
+  <programme start="20261227141300 +0100" stop="20261227144800 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Real Madrid - Borussia Dortmund</title>
     <desc lang="es">El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4526551" />
   </programme>
-  <programme start="20261227135900 +0100" stop="20261227143000 +0100" channel="M+ LALIGA">
-    <title lang="es">Informe Robinson</title>
-    <sub-title lang="es">De Conchi Amancio a Conchi Maradona</sub-title>
-    <desc lang="es">Hace 50 años se disputó el primer partido de fútbol femenino en España. Ocurrió en Madrid y el encuentro acabó con un resultado de cinco goles a uno a favor del Sizam, un equipo liderado por una adolescente de 13 años de nombre Conchi Sánchez. Suyos fueron los cinco goles por los que a partir de ese día pasó a ser conocida como Conchi Amancio. Se convertía así en la máxima representante de un grupo de pioneras que luchaban por desarrollar un deporte para el que su país no estaba preparado. Por eso con 15 años tomaría la decisión de cambiar de aires y desarrollar su carrera en un campeonato mucho más asentado como el italiano. Tras 23 años en el calcio, y después de ganar 8 Scudettos y 7 Copas de Italia, Conchi abandonaba su país de acogida rebautizada como Conchi Maradona.</desc>
-    <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3807216" />
-    <episode-num system="onscreen">T7</episode-num>
-  </programme>
-  <programme start="20261227143000 +0100" stop="20261227162600 +0100" channel="M+ LALIGA">
+  <programme start="20261227144800 +0100" stop="20261227163800 +0100" channel="M+ LALIGA">
     <title lang="es">LALIGA EA SPORTS: CA Osasuna - Villarreal CF</title>
     <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4491167" />
   </programme>
-  <programme start="20261227162600 +0100" stop="20261227165700 +0100" channel="M+ LALIGA">
-    <title lang="es">90 años de historias</title>
-    <sub-title lang="es">Larrañaga y Górriz</sub-title>
-    <desc lang="es">Juan Antonio Larrañaga Gurrutxaga, futbolista español de los años 80 y principios de los 90, es protagonista estelar de LaLiga por ser el jugador que más partidos consecutivos ha disputado en estos 90 años. Un total de 202 encuentros de carrerilla, sin expulsiones ni lesiones, de los 460 que jugó con la camiseta de la Real en Primera. Es después de Alberto Górriz, el segundo jugador con más partidos en la historia realista, y juntos en el mismo once, llegaron a sumar 406 comparecencias.  Fue el único jugador de la histórica plantilla bicampeona de Liga que llegó a jugar en el nuevo estadio de Anoeta y vivió la transición desde Atocha.</desc>
+  <programme start="20261227163800 +0100" stop="20261227165700 +0100" channel="M+ LALIGA">
+    <title lang="es">El Legado de Raúl</title>
+    <desc lang="es">En el verano de 2010 Raúl González Blanco aterrizaba en Alemania para jugar en el Schalke 04. Cómo fue su vida en esos dos años pasa por comprender las razones que le llevaron hasta allí.</desc>
     <category lang="es">Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F3807163" />
+    <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4044130" />
   </programme>
   <programme start="20261227165700 +0100" stop="20261227172300 +0100" channel="M+ LALIGA">
     <title lang="es">Torneo Internacional LaLiga FC Futures: Inter - Getafe</title>
@@ -23126,19 +23129,19 @@
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4084070" />
   </programme>
-  <programme start="20261227144500 +0100" stop="20261227150000 +0100" channel="M+ Deportes">
+  <programme start="20261227144500 +0100" stop="20261227150100 +0100" channel="M+ Deportes">
     <title lang="es">Resumen Final Copa Davis</title>
     <desc lang="es">Rafa Nadal se despide del tenis en la final a 8 de la Copa Davis que se disputa en Málaga. Las ocho mejores selecciones nacionales de 2024 (España, Paises Bajos, Alemania, Canadá, Estados Unidos, Australia, Argentina e Italia) se miden a eliminatoria directa en el Martín Carpena entre el martes y el domingo.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M2739691V4487936" />
   </programme>
-  <programme start="20261227150000 +0100" stop="20261227170500 +0100" channel="M+ Deportes">
+  <programme start="20261227150100 +0100" stop="20261227170400 +0100" channel="M+ Deportes">
     <title lang="es">Diamond League: Bruselas II</title>
     <desc lang="es">La Diamond League volverá a ser uno de los grandes focos de atención del atletismo en la temporada 2025. Serán 14 citas repartidas entre Europa, Asia, África y Estados Unidos, con la gran final de regreso en Zúrich (Suiza) durante el 27 y 28 de agosto. Un circuito que este año celebrará su final antes del Campeonato del Mundo de Tokio que está programado para mediados de septiembre.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4475316" />
   </programme>
-  <programme start="20261227170500 +0100" stop="20261227180000 +0100" channel="M+ Deportes">
+  <programme start="20261227170400 +0100" stop="20261227180000 +0100" channel="M+ Deportes">
     <title lang="es">Highlights ATP</title>
     <sub-title lang="es">ATP Season Review</sub-title>
     <desc lang="es">Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
@@ -23796,13 +23799,13 @@
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4168636" />
   </programme>
-  <programme start="20261227065900 +0100" stop="20261227110500 +0100" channel="DAZN MotoGP">
+  <programme start="20261227065900 +0100" stop="20261227105500 +0100" channel="DAZN MotoGP">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4315170" />
   </programme>
-  <programme start="20261227110500 +0100" stop="20261227120500 +0100" channel="DAZN MotoGP">
+  <programme start="20261227105500 +0100" stop="20261227115700 +0100" channel="DAZN MotoGP">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">Especial Mercedes Milá</sub-title>
     <desc lang="es">Un divertido viaje por la trayectoria de Mercedes MIlá, la incisiva periodista que marcó una época en TVE, Con sus memorables entrevistas y las actuaciones musicales de los mejores intérpretes de la época.</desc>
@@ -23810,7 +23813,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3094699" />
     <episode-num system="onscreen">T13</episode-num>
   </programme>
-  <programme start="20261227120500 +0100" stop="20261227130500 +0100" channel="DAZN MotoGP">
+  <programme start="20261227115700 +0100" stop="20261227130500 +0100" channel="DAZN MotoGP">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">Más setenta y pop</sub-title>
     <desc lang="es">Segunda parte de un viaje musical por los grupos y solistas españoles y extranjeros  que triunfaron en la década de los setenta. Tequila, Los Diablos, Tony Ronald,  Miguel Ríos, Víctor Manuel y Ana Belén.</desc>
@@ -23825,31 +23828,31 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490707" />
     <episode-num system="onscreen">T4 Ep.302</episode-num>
   </programme>
-  <programme start="20261227145500 +0100" stop="20261227154500 +0100" channel="DAZN MotoGP">
+  <programme start="20261227145500 +0100" stop="20261227154200 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114179" />
   </programme>
-  <programme start="20261227154500 +0100" stop="20261227155000 +0100" channel="DAZN MotoGP">
+  <programme start="20261227154200 +0100" stop="20261227154800 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261227155000 +0100" stop="20261227155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261227154800 +0100" stop="20261227155500 +0100" channel="DAZN MotoGP">
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP518464" />
   </programme>
-  <programme start="20261227155500 +0100" stop="20261227174000 +0100" channel="DAZN MotoGP">
+  <programme start="20261227155500 +0100" stop="20261227174300 +0100" channel="DAZN MotoGP">
     <title lang="es">Intocable</title>
     <desc lang="es">Philippe, un aristócrata que se quedó tetrapléjico tras un trágico accidente, busca un asistente personal que lo ayude en el día a día. Durante el proceso de selección y valoración de candidatos, aparece en escena un joven de barrio con mucho desparpajo: Driss.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP1027773" />
   </programme>
-  <programme start="20261227174000 +0100" stop="20261227192500 +0100" channel="DAZN MotoGP">
+  <programme start="20261227174300 +0100" stop="20261227192500 +0100" channel="DAZN MotoGP">
     <title lang="es">Las últimas vacaciones</title>
     <desc lang="es">Georgia Byrd vive una pequeña vida llena de grandes sueños. Trabaja en el departamento de vajillas de unos grandes almacenes y maneja los cuchillos y artilugios con la elegancia de un maestro chef. Un día es diagnosticada de una enfermedad terminal y tan sólo le dan tres semanas de vida. Entonces Georgia toma una decisión: si tiene que morir, va a irse de este mundo a lo grande.</desc>
     <category lang="es">Cine</category>
@@ -23905,13 +23908,13 @@
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4315170" />
   </programme>
-  <programme start="20261228065900 +0100" stop="20261228110500 +0100" channel="DAZN MotoGP">
+  <programme start="20261228065900 +0100" stop="20261228105500 +0100" channel="DAZN MotoGP">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/F4315170" />
   </programme>
-  <programme start="20261228110500 +0100" stop="20261228120500 +0100" channel="DAZN MotoGP">
+  <programme start="20261228105500 +0100" stop="20261228115700 +0100" channel="DAZN MotoGP">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">Especial Mercedes Milá</sub-title>
     <desc lang="es">Un divertido viaje por la trayectoria de Mercedes MIlá, la incisiva periodista que marcó una época en TVE, Con sus memorables entrevistas y las actuaciones musicales de los mejores intérpretes de la época.</desc>
@@ -23919,7 +23922,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3094699" />
     <episode-num system="onscreen">T13</episode-num>
   </programme>
-  <programme start="20261228120500 +0100" stop="20261228130500 +0100" channel="DAZN MotoGP">
+  <programme start="20261228115700 +0100" stop="20261228130500 +0100" channel="DAZN MotoGP">
     <title lang="es">Viaje al centro de la tele</title>
     <sub-title lang="es">Más setenta y pop</sub-title>
     <desc lang="es">Segunda parte de un viaje musical por los grupos y solistas españoles y extranjeros  que triunfaron en la década de los setenta. Tequila, Los Diablos, Tony Ronald,  Miguel Ríos, Víctor Manuel y Ana Belén.</desc>
@@ -23934,31 +23937,31 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4490707" />
     <episode-num system="onscreen">T4 Ep.302</episode-num>
   </programme>
-  <programme start="20261228145500 +0100" stop="20261228154500 +0100" channel="DAZN MotoGP">
+  <programme start="20261228145500 +0100" stop="20261228154200 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1 Fin de Semana</title>
     <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP1114179" />
   </programme>
-  <programme start="20261228154500 +0100" stop="20261228155000 +0100" channel="DAZN MotoGP">
+  <programme start="20261228154200 +0100" stop="20261228154800 +0100" channel="DAZN MotoGP">
     <title lang="es">Deportes 1</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
     <category lang="es">Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3921384" />
   </programme>
-  <programme start="20261228155000 +0100" stop="20261228155500 +0100" channel="DAZN MotoGP">
+  <programme start="20261228154800 +0100" stop="20261228155500 +0100" channel="DAZN MotoGP">
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP518464" />
   </programme>
-  <programme start="20261228155500 +0100" stop="20261228174000 +0100" channel="DAZN MotoGP">
+  <programme start="20261228155500 +0100" stop="20261228174300 +0100" channel="DAZN MotoGP">
     <title lang="es">Intocable</title>
     <desc lang="es">Philippe, un aristócrata que se quedó tetrapléjico tras un trágico accidente, busca un asistente personal que lo ayude en el día a día. Durante el proceso de selección y valoración de candidatos, aparece en escena un joven de barrio con mucho desparpajo: Driss.</desc>
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP1027773" />
   </programme>
-  <programme start="20261228174000 +0100" stop="20261228192500 +0100" channel="DAZN MotoGP">
+  <programme start="20261228174300 +0100" stop="20261228192500 +0100" channel="DAZN MotoGP">
     <title lang="es">Las últimas vacaciones</title>
     <desc lang="es">Georgia Byrd vive una pequeña vida llena de grandes sueños. Trabaja en el departamento de vajillas de unos grandes almacenes y maneja los cuchillos y artilugios con la elegancia de un maestro chef. Un día es diagnosticada de una enfermedad terminal y tan sólo le dan tres semanas de vida. Entonces Georgia toma una decisión: si tiene que morir, va a irse de este mundo a lo grande.</desc>
     <category lang="es">Cine</category>
@@ -78118,6 +78121,11 @@
     <desc lang="es">Una edición del programa de los payasos de la tele Gabi, Miliki, Fofito y Milikito.</desc>
     <icon src="https://img2.rtve.es/v/3183723/vertical/?h=400" />
   </programme>
+  <programme start="20261227093500 +0100" stop="20261227102400 +0100" channel="RTVE 70">
+    <title lang="es">El gran circo de TVE - 10/4/80</title>
+    <desc lang="es">Una edición del programa de los payasos de la tele Gabi, Fofito, Miliki y Milikito.</desc>
+    <icon src="https://img2.rtve.es/v/3208295/vertical/?h=400" />
+  </programme>
   <programme start="20261227102400 +0100" stop="20261227112100 +0100" channel="RTVE 70">
     <title lang="es">El gran circo de TVE - 17/4/80</title>
     <desc lang="es">Una edición del programa de los payasos de la tele Gabi, Fofito, Miliki y Milikito.</desc>
@@ -78171,11 +78179,6 @@
     <desc lang="es">Gloria descubre que el marido de Rosa le está siendo infiel.</desc>
     <icon src="https://img2.rtve.es/v/3522399/vertical/?h=400" />
   </programme>
-  <programme start="20261227180700 +0100" stop="20261227200800 +0100" channel="RTVE 70">
-    <title lang="es">Estudio 1 - Calígula</title>
-    <desc lang="es">Representación de la obra de Albert Camus, basada en la vida del emperador romano Calígula. Dirigida por Eloy de la IGlesia, con Roger Pera, Assumpta Serna, Fernando Guillén Cuervo, Sancho Gracia, Tony Fuentes, Ángel Pardo, Juan Díaz, Valentín Paredes, José María Escuer, Luis Barbero, Alejo Loren, Rafael Mendizábal y Paco Sagarzazu en el reparto. Al enterarse de la súbita muerte de su muy amada hermana Drusilla, Calígula enloquece. Pretende cambiar toda la política económica del imperio: todas las personas con fortuna, grande o pequeña, deben desheredar a sus hijos y testar a favor del Estado; por si fuera poco, se hará morir a esas personas segun un orden de lista establecido arbitrariamente. Ante esta situación, los patricios urden un complot.</desc>
-    <icon src="https://img2.rtve.es/v/4731838/vertical/?h=400" />
-  </programme>
   <programme start="20261227200800 +0100" stop="20261227210800 +0100" channel="RTVE 70">
     <title lang="es">300 millones - 15/04/1979</title>
     <desc lang="es">Programa presentado por Guadalupe Enríquez que incluye: Las actuaciones musicales de Antoñita Moreno, Paolo Salvatore, Los Negros de San Antonio, Monty Brea, Los Cantores de Salavina, Daniel Magal, José Luis Rodríguez ‘El Puma’ y Juan Camacho. Reportajes sobre la Feria de Abril de Sevilla; sobre las monas de Pascua típicas de Cataluña; sobre las catedrales de Hispanoamérica; sobre la catedral de Toledo; sobre la tuna compostelana y sobre la catedral de Burgos. Alfredo Amestoy,Amaya Uranga,Ana Anguita,Carlos Zubiaga,César Pérez de Tudela,Chicho Gordillo,Conchita Bautista,Cristina García Ramos,Enrique del Pozo,Guadalupe Enríquez,Izaskun Uranga,Jana Escribano,Javier Garay,José Antonio Plaza,José Ipiña,Julio Iglesias,Kiko Ledgard,Ladislao Azcona,Lola Martínez,Marisa Abad,Paca Gabaldón,Pepe Domingo Castaño,Ricardo Fernández Deu,Roberto Uranga,Rocío Dúrcal,Rocío Jurado,Silvia Aguilar,Tico Medina.</desc>
@@ -78183,7 +78186,7 @@
   </programme>
   <programme start="20261227210800 +0100" stop="20261227220800 +0100" channel="RTVE 70">
     <title lang="es">300 millones - Especial Don Quijote de la Mancha</title>
-    <desc lang="es">Guadalupe Enríquez presenta este programa musical, de entrevistas e información, emitido desde España vía satélite para los países iberoamericanos, hoy dedicado a la obra literaria 'Don Quijote de la Mancha' y su autor, Miguel de Cervantes Saavedra. Entrevista a Eusebio García Goicoechea (investigador de la obre de ‘Don Quijote’ ). Representación teatral de un pasaje de��� El Quijote’ . Y las actuaciones de Carla ( ‘Gracias a América’ ), Marina ( ‘Cuánto te debo’ , ‘Para mi corazón basta tu pecho’ ), José Luis Rodríguez ‘El Puma’ ( ‘Voy a perder la cabeza por tu amor’ , ‘Silencio’ ), la Agrupación de Música y danza de Manzanares, Mayra Gómez Kemp ( ‘No te dejan nacer’ , ‘Tú y yo’ ), Anselmo Genovés ( ‘Tú sola’ ) y Nelson Ned ( ‘Feliz cumpleaños’ , ‘Quisiera ser un ruiseñor’ ). Alfredo Amestoy,Amaya Uranga,Ana Anguita,Carlos Zubiaga,César Pérez de Tudela,Chicho Gordillo,Conchita Bautista,Cristina García Ramos,Enrique del Pozo,Guadalupe Enríquez,Izaskun Uranga,Jana Escribano,Javier Garay,José Antonio Plaza,José Ipiña,Julio Iglesias,Kiko Ledgard,Ladislao Azcona,Lola Martínez,Marisa Abad,Paca Gabaldón,Pepe Domingo Castaño,Ricardo Fernández Deu,Roberto Uranga,Rocío Dúrcal,Rocío Jurado,Silvia Aguilar,Tico Medina.</desc>
+    <desc lang="es">Guadalupe Enríquez presenta este programa musical, de entrevistas e información, emitido desde España vía satélite para los países iberoamericanos, hoy dedicado a la obra literaria 'Don Quijote de la Mancha' y su autor, Miguel de Cervantes Saavedra. Entrevista a Eusebio García Goicoechea (investigador de la obre de ‘Don Quijote’ ). Representación teatral de un pasaje de’ El Quijote’ . Y las actuaciones de Carla ( ‘Gracias a América’ ), Marina ( ‘Cuánto te debo’ , ‘Para mi corazón basta tu pecho’ ), José Luis Rodríguez ‘El Puma’ ( ‘Voy a perder la cabeza por tu amor’ , ‘Silencio’ ), la Agrupación de Música y danza de Manzanares, Mayra Gómez Kemp ( ‘No te dejan nacer’ , ‘Tú y yo’ ), Anselmo Genovés ( ‘Tú sola’ ) y Nelson Ned ( ‘Feliz cumpleaños’ , ‘Quisiera ser un ruiseñor’ ). Alfredo Amestoy,Amaya Uranga,Ana Anguita,Carlos Zubiaga,César Pérez de Tudela,Chicho Gordillo,Conchita Bautista,Cristina García Ramos,Enrique del Pozo,Guadalupe Enríquez,Izaskun Uranga,Jana Escribano,Javier Garay,José Antonio Plaza,José Ipiña,Julio Iglesias,Kiko Ledgard,Ladislao Azcona,Lola Martínez,Marisa Abad,Paca Gabaldón,Pepe Domingo Castaño,Ricardo Fernández Deu,Roberto Uranga,Rocío Dúrcal,Rocío Jurado,Silvia Aguilar,Tico Medina.</desc>
     <icon src="https://img2.rtve.es/v/6317641/vertical/?h=400" />
   </programme>
   <programme start="20261227220800 +0100" stop="20261227231000 +0100" channel="RTVE 70">
@@ -78808,6 +78811,11 @@
     <desc lang="es">El equipo femenino de relevos campeón del mundo visita La Revuelta y Ramón García anuncia que Lalachus será su compañera en el Grand Prix del Verano. Antonio Resines,Ernesto Sevilla,Jorge Ponce,Lala Chus,Marcos Martínez 'Grison.</desc>
     <icon src="https://img2.rtve.es/v/16582514/vertical/?h=400" />
   </programme>
+  <programme start="20261227085000 +0100" stop="20261227101300 +0100" channel="La Revuelta">
+    <title lang="es">La Revuelta - Manolo Solo (19/05/2025)</title>
+    <desc lang="es">David Broncano entrevista al actor Manolo Solo, que salva La Revuelta promocionando su nueva película, 'Una quinta portuguesa', participada por RTVE Antonio Resines,Ernesto Sevilla,Jorge Ponce,Lala Chus,Marcos Martínez 'Grison.</desc>
+    <icon src="https://img2.rtve.es/v/16587747/vertical/?h=400" />
+  </programme>
   <programme start="20261227101300 +0100" stop="20261227113800 +0100" channel="La Revuelta">
     <title lang="es">La Revuelta - Candela Peña y Cristina Castaño (20/05/2025)</title>
     <desc lang="es">David Broncano entrevista a las actrices Candela Peña y Cristina Castaño en La Revuelta, donde Lalachus ha encontrado una nueva amiga. Antonio Resines,Ernesto Sevilla,Jorge Ponce,Lala Chus,Marcos Martínez 'Grison.</desc>
@@ -78837,11 +78845,6 @@
     <title lang="es">La Revuelta - Manolo Solo (19/05/2025)</title>
     <desc lang="es">David Broncano entrevista al actor Manolo Solo, que salva La Revuelta promocionando su nueva película, 'Una quinta portuguesa', participada por RTVE Antonio Resines,Ernesto Sevilla,Jorge Ponce,Lala Chus,Marcos Martínez 'Grison.</desc>
     <icon src="https://img2.rtve.es/v/16587747/vertical/?h=400" />
-  </programme>
-  <programme start="20261227184200 +0100" stop="20261227200700 +0100" channel="La Revuelta">
-    <title lang="es">La Revuelta - Candela Peña y Cristina Castaño (20/05/2025)</title>
-    <desc lang="es">David Broncano entrevista a las actrices Candela Peña y Cristina Castaño en La Revuelta, donde Lalachus ha encontrado una nueva amiga. Antonio Resines,Ernesto Sevilla,Jorge Ponce,Lala Chus,Marcos Martínez 'Grison.</desc>
-    <icon src="https://img2.rtve.es/v/16589469/vertical/?h=400" />
   </programme>
   <programme start="20261227200700 +0100" stop="20261227213300 +0100" channel="La Revuelta">
     <title lang="es">La Revuelta - Isabel Allende y Vanesa Martín (21/05/2025)</title>
@@ -79113,6 +79116,12 @@
     <category lang="es">Cocina</category>
     <icon src="https://img2.rtve.es/v/5680170/vertical/?h=400" />
   </programme>
+  <programme start="20261227095400 +0100" stop="20261227104100 +0100" channel="Cocina">
+    <title lang="es">Como Sapiens - Programa 73: Cocochas, carillas y arroz con carabineros</title>
+    <desc lang="es">Hoy, Como Sapiens nos descubre platos tradicionales manchegos, tartas americanas y un brioche valenciano. Miguel Ángel Muñoz, ganador de la primera edición de 'Masterchef Celebrity', se pone al frente de 'Como Sapiens', el nuevo magacín de entretenimiento de TVE dedicado a la gastronomía.</desc>
+    <category lang="es">Cocina</category>
+    <icon src="https://img2.rtve.es/v/6104951/vertical/?h=400" />
+  </programme>
   <programme start="20261227104100 +0100" stop="20261227113100 +0100" channel="Cocina">
     <title lang="es">Cocina al punto con Peña y Tamara - papaya</title>
     <desc lang="es">Peña visita la isla de Tenerife para descubrir el cultivo de la papaya, una de las frutas más saludables según los expertos. También cocina junto a Tamara, Salmorejo de Papaya y Arancini de queso majorero con mojo verde. Invitado de hoy, el chef César Ruiz. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó. Programa que recorre toda España para mostrar a los espectadores  la calidad y variedad del producto gastronómico nacional, sus lugares de producción, los agricultores y profesionales encargados de su producción y, por supuesto, las recetas más adecuadas para esos productos y la temporada de verano. Será una cocina fresca, de gran variedad nutricional y accesible para todos los bolsillos.</desc>
@@ -79195,12 +79204,6 @@
     <desc lang="es">La primera receta del día consiste en unos higadillos de ternera encebollados. Recibe la visita del vidente Rappel, que pide ayuda a Dani García porque no se le monta la nata. Dani García resuelve su problema y preparan juntos un postre: una mousse de chocolate blanco y fresas. Programa diario de cocina de TVE presentado por Dani García. A lo largo de la semana, Dani García nos enseñará a cocinar recetas tradicionales y ricas que todos podemos hacer en casa.</desc>
     <category lang="es">Cocina</category>
     <icon src="https://img2.rtve.es/v/5319741/vertical/?h=400" />
-  </programme>
-  <programme start="20261227185400 +0100" stop="20261227192400 +0100" channel="Cocina">
-    <title lang="es">Hacer de comer - Espaguetis de calabacín y solomillo a la sal</title>
-    <desc lang="es">Hoy Dani García prepara unos espaguetis de calabacín, se trata de un falso plato de pasta, de modo que es una receta estupenda para que los más pequeños coman verdura. Después, junto a Maribel, exaspirante de la primera edición de MasterChef, cocinará un solomillo a la sal. Programa diario de cocina de TVE presentado por Dani García. A lo largo de la semana, Dani García nos enseñará a cocinar recetas tradicionales y ricas que todos podemos hacer en casa.</desc>
-    <category lang="es">Cocina</category>
-    <icon src="https://img2.rtve.es/v/5326593/vertical/?h=400" />
   </programme>
   <programme start="20261227192400 +0100" stop="20261227215500 +0100" channel="Cocina">
     <title lang="es">Bake off: Famosos al horno - T2 - Programa 7</title>
@@ -79469,7 +79472,7 @@
   </programme>
   <programme start="20261229083100 +0100" stop="20261229092200 +0100" channel="Cocina">
     <title lang="es">Cocina al punto con Peña y Tamara - Ternera gallega</title>
-    <desc lang="es">Hoy Javier Peña visita Aldea de Abaixo, en Santiago de Compostela, para conocer de cerca la famosísima ternera de raza rubia gallega. También el chef y Tamara cocinan estas dos recetas: Filete de illana con chutney y chimichurri y Merluza a la gallega. Invitado: el cantante Manuel de Caf�� Quijano. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó. Programa que recorre toda España para mostrar a los espectadores  la calidad y variedad del producto gastronómico nacional, sus lugares de producción, los agricultores y profesionales encargados de su producción y, por supuesto, las recetas más adecuadas para esos productos y la temporada de verano. Será una cocina fresca, de gran variedad nutricional y accesible para todos los bolsillos.</desc>
+    <desc lang="es">Hoy Javier Peña visita Aldea de Abaixo, en Santiago de Compostela, para conocer de cerca la famosísima ternera de raza rubia gallega. También el chef y Tamara cocinan estas dos recetas: Filete de illana con chutney y chimichurri y Merluza a la gallega. Invitado: el cantante Manuel de Café Quijano. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó. Programa que recorre toda España para mostrar a los espectadores  la calidad y variedad del producto gastronómico nacional, sus lugares de producción, los agricultores y profesionales encargados de su producción y, por supuesto, las recetas más adecuadas para esos productos y la temporada de verano. Será una cocina fresca, de gran variedad nutricional y accesible para todos los bolsillos.</desc>
     <category lang="es">Cocina</category>
     <category lang="es">Viajes</category>
     <icon src="https://img2.rtve.es/v/5646775/vertical/?h=400" />
@@ -79670,6 +79673,12 @@
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/6985676/vertical/?h=400" />
   </programme>
+  <programme start="20261227095100 +0100" stop="20261227105200 +0100" channel="La Promesa">
+    <title lang="es">La promesa - Temporada 2 - Episodio 209</title>
+    <desc lang="es">Gracias al apoyo de Rómulo, Pía toma por fin una decisión y firma el acuerdo con la marquesa... lo que implica el regreso de Petra a La Promesa. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
+    <category lang="es">Series</category>
+    <icon src="https://img2.rtve.es/v/6985786/vertical/?h=400" />
+  </programme>
   <programme start="20261227105200 +0100" stop="20261227114700 +0100" channel="La Promesa">
     <title lang="es">La promesa - Temporada 2 - Episodio 205</title>
     <desc lang="es">Alertada por Curro, Martina pide explicaciones a don Antonio de Carvajal y Cifuentes, y este le termina confesando que no va a haber boda. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
@@ -79717,12 +79726,6 @@
     <desc lang="es">Jana no recibe la reacción que esperaba de Manuel cuando le muestra el abanico de Cruz. Aparecen nuevas hipótesis sobre la desaparición de Ramona. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/6981561/vertical/?h=400" />
-  </programme>
-  <programme start="20261227183500 +0100" stop="20261227193500 +0100" channel="La Promesa">
-    <title lang="es">La promesa - Temporada 2 - Episodio 208</title>
-    <desc lang="es">Abel pide a Jimena prudencia y paciencia. Fingir el malogro del embarazo no es algo rápido de preparar. Aun así, Jimena le urge para que no se demore. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
-    <category lang="es">Series</category>
-    <icon src="https://img2.rtve.es/v/6985676/vertical/?h=400" />
   </programme>
   <programme start="20261227193500 +0100" stop="20261227203600 +0100" channel="La Promesa">
     <title lang="es">La promesa - Temporada 2 - Episodio 209</title>
@@ -80450,6 +80453,12 @@
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/880020/vertical/?h=400" />
   </programme>
+  <programme start="20261227092600 +0100" stop="20261227102100 +0100" channel="Cuéntame">
+    <title lang="es">Cuéntame cómo pasó - T6 - Episodio 14: Días de blanco y negro</title>
+    <desc lang="es">Recorrido por los años setenta conducido por recuerdos, anécdotas y comentarios de los protagonistas de la serie, apoyándose en la España del nodo. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
+    <category lang="es">Series</category>
+    <icon src="https://img2.rtve.es/v/880036/vertical/?h=400" />
+  </programme>
   <programme start="20261227102200 +0100" stop="20261227112500 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T7 - Episodio 1: Amores y desamores</title>
     <desc lang="es">La familia Alcántara sigue viviendo en San Genaro. Antonio Alcántara sigue trabajando en la imprenta. Mercedes lleva las riendas de Meyni. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
@@ -80491,12 +80500,6 @@
     <desc lang="es">Antonio está detenido, Mercedes le busca con Toni. La pesadilla de construcciones Nueva York amenaza de nuevo a la familia Alcántara. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/880004/vertical/?h=400" />
-  </programme>
-  <programme start="20261227180100 +0100" stop="20261227190900 +0100" channel="Cuéntame">
-    <title lang="es">Cuéntame cómo pasó - T6 - Episodio 12: Con el agua al cuello</title>
-    <desc lang="es">El inminente juicio de Construcciones Nueva York pone a la familia Alcántara en una situación límite. Antonio confía en Don Pablo y su abogado. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
-    <category lang="es">Series</category>
-    <icon src="https://img2.rtve.es/v/879990/vertical/?h=400" />
   </programme>
   <programme start="20261227190900 +0100" stop="20261227201700 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T6 - Episodio 13: Ajuste de cuentas</title>
@@ -80853,6 +80856,11 @@
     <desc lang="es">Ya están celebrando el décimo aniversario de su creación y lo hacen publicando su cuarto álbum: One from the modern. Lo han grabado en su propio estudio Moseley Shoals, lo que les ha dado, según cuenta su líder Simon Fowler, una mayor sensación de espontaneidad.</desc>
     <icon src="https://img2.rtve.es/v/5598375/vertical/?h=400" />
   </programme>
+  <programme start="20261227095900 +0100" stop="20261227102400 +0100" channel="Los Conciertos de Radio 3">
+    <title lang="es">Los conciertos de radio 3 - Death cab for cutie (2002)</title>
+    <desc lang="es">Death Cab For cutie proceden de Seattle, ciudad que proporciona placeres musicales con mayor tranquilidad. Este cuarteto ha ido elaborando un sonido heredero del mejor punk melódico hasta madurar y lograr un sonido propio. Su tercer álbum fue "The photo álbum".</desc>
+    <icon src="https://img2.rtve.es/v/5600352/vertical/?h=400" />
+  </programme>
   <programme start="20261227102400 +0100" stop="20261227104700 +0100" channel="Los Conciertos de Radio 3">
     <title lang="es">Los conciertos de Radio 3 - Jimmy Eat World (2002)</title>
     <desc lang="es">Jimmy Eat World son ya una de las bandas revelación del año 2001. Surgidos entre la nueva ola de grupos seudo punk que animan el panorama musical Americano, se diferencian del resto por la solidez de sus canciones. Su música, más allá del rock adolescente, es atemporal.</desc>
@@ -80951,12 +80959,6 @@
     <desc lang="es">La La Love You es uno de los fenómenos musicales de la temporada. Preparaos para disfrutar de su punk pop refrescante y de estribillos tan irresistibles como el de uno de sus hits: ‘El fin del mundo’ . Un escaparate para los artistas y grupos más relevantes del panorama nacional y nuevos talentos.</desc>
     <category lang="es">Música</category>
     <icon src="https://img2.rtve.es/v/5819146/vertical/?h=400" />
-  </programme>
-  <programme start="20261227190600 +0100" stop="20261227193400 +0100" channel="Los Conciertos de Radio 3">
-    <title lang="es">Los conciertos de Radio 3 - Arde Bogotá</title>
-    <desc lang="es">Una de las revelaciones rock del momento. Épica, buenas guitarras y ritmos contundentes. Letras generacionales sobre amor, juventud y futuro. Un escaparate para los artistas y grupos más relevantes del panorama nacional y nuevos talentos.</desc>
-    <category lang="es">Música</category>
-    <icon src="https://img2.rtve.es/v/5900104/vertical/?h=400" />
   </programme>
   <programme start="20261227193400 +0100" stop="20261227200300 +0100" channel="Los Conciertos de Radio 3">
     <title lang="es">Los conciertos de Radio 3 - Veintiuno</title>
@@ -81528,6 +81530,13 @@
     <category lang="es">Igualdad</category>
     <icon src="https://img2.rtve.es/v/16509883/vertical/?h=400" />
   </programme>
+  <programme start="20261227094100 +0100" stop="20261227103600 +0100" channel="Al Cielo Con Ella">
+    <title lang="es">Programa 17 - Al cielo con… Carolina Yuste y Erik Harley</title>
+    <desc lang="es">Carolina Yuste, Erik Harley, Ana Morgade y los Manny Calavera, presentes en nuevo programa de 'Al cielo con ella'. ¡No te lo pierdas! Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
+    <category lang="es">Humor</category>
+    <category lang="es">Igualdad</category>
+    <icon src="https://img2.rtve.es/v/16519445/vertical/?h=400" />
+  </programme>
   <programme start="20261227103600 +0100" stop="20261227113100 +0100" channel="Al Cielo Con Ella">
     <title lang="es">Programa 18 - Al cielo con… Toni Acosta y Laura Weissmarh</title>
     <desc lang="es">Toni Acosta, Laura Weissmahr, Califato 3/4 y los Manny Calavera, presentes en nuevo programa de 'Al cielo con ella'. ¡No te lo pierdas! Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
@@ -81590,13 +81599,6 @@
     <category lang="es">Humor</category>
     <category lang="es">Igualdad</category>
     <icon src="https://img2.rtve.es/v/16489071/vertical/?h=400" />
-  </programme>
-  <programme start="20261227185300 +0100" stop="20261227194700 +0100" channel="Al Cielo Con Ella">
-    <title lang="es">Programa 15 - Al cielo con… Silvia Intxaurrondo y Carolina Iglesias</title>
-    <desc lang="es">Silvia Intxaurrondo, Carolina Iglesias, Clara Ingold y los Manny Calavera, presentes en nuevo programa de 'Al cielo con ella'. ¡No te lo pierdas! Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
-    <category lang="es">Humor</category>
-    <category lang="es">Igualdad</category>
-    <icon src="https://img2.rtve.es/v/16500491/vertical/?h=400" />
   </programme>
   <programme start="20261227194800 +0100" stop="20261227204400 +0100" channel="Al Cielo Con Ella">
     <title lang="es">Programa 16 - Al cielo con… Pilar Eyre y Jedet</title>
@@ -82077,6 +82079,11 @@
     <category lang="es">Viajes</category>
     <icon src="https://img2.rtve.es/v/1684627/vertical/?h=400" />
   </programme>
+  <programme start="20261227085600 +0100" stop="20261227100900 +0100" channel="RTVE Navidad">
+    <title lang="es">Increíble 2016</title>
+    <desc lang="es">$1e.</desc>
+    <icon src="https://img2.rtve.es/v/3851606/vertical/?h=400" />
+  </programme>
   <programme start="20261227100900 +0100" stop="20261227112600 +0100" channel="RTVE Navidad">
     <title lang="es">Increíble 2017</title>
     <desc lang="es">Resumen de las imágenes más curiosas, divertidas, entrañables y espectaculares emitidas por los canales de Televisión Española durante el 2017. Un programa para empezar el año con una sonrisa.</desc>
@@ -82128,12 +82135,6 @@
     <desc lang="es">Vivimos la Navidad de Nueva York. Visitamos el árbol del Rockefeller C., Bryant Park, El Lincoln Center, Union Square, disfrutamos con el jazz, el Gospel. Destinos de todo el mundo a través de los españoles que se han instalado en otro país. Un particular punto de vista sobre el país que los ha acogido.</desc>
     <category lang="es">Viajes</category>
     <icon src="https://img2.rtve.es/v/4351438/vertical/?h=400" />
-  </programme>
-  <programme start="20261227190100 +0100" stop="20261227195600 +0100" channel="RTVE Navidad">
-    <title lang="es">Españoles en el mundo - Ottawa</title>
-    <desc lang="es">En el año 1857, la Reina Victoria, eligió a Ottawa como la capital de Canadá por tres razones. La primera por su situación, Ottawa estaba relativamente lejos de Estados Unidos, que estaba en conflicto con las colonias británicas, por eso, la Reina Victoria decidió traerse aquí todo el Gobierno. El segundo motivo, fue para evitar el conflicto entre el Canadá Inglés y el Canadá Francés, la ciudad está situada exactamente entre las dos partes y un puente las une. Y la tercera y última de las razones, es que la Reina Victoria quedó cautivada y maravillada por el esplendor de sus paisajes. Ciudad multicultural y abierta al viajero, la capital del país será descubierta por los telespectadores junto a seis españoles que viven allí: Lola, Enrique, Raquel, Rosario, Esteban y Damián. Destinos de todo el mundo a través de los españoles que se han instalado en otro país. Un particular punto de vista sobre el país que los ha acogido.</desc>
-    <category lang="es">Viajes</category>
-    <icon src="https://img2.rtve.es/v/1684627/vertical/?h=400" />
   </programme>
   <programme start="20261227195600 +0100" stop="20261227213200 +0100" channel="RTVE Navidad">
     <title lang="es">Somos cine - Un cuento de Navidad</title>
