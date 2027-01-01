@@ -1293,19 +1293,19 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MCLANTVP4493584" />
   </programme>
-  <programme start="20270101111500 +0100" stop="20270101134500 +0100" channel="LA 1">
+  <programme start="20270101111500 +0100" stop="20270101134700 +0100" channel="LA 1">
     <title lang="es">Concierto de Año Nuevo 2027</title>
     <desc lang="es">Concierto de Año Nuevo 2027 de la Orquesta Filarmónica de Viena bajo la batuta del ruso Tugan Sokhiev. En la Sala Dorada del Musikverein sonarán obras de Johann, Josef y Eduard Strauss junto a composiciones de Hellmesberger, Chaminade, Tchaikovsky y Fahrbach. Finalizará, como es tradición, con el vals ''El Danubio azul'' y ''La Marcha Radetzky''. Una cita que se emite en directo a más de 150 países para 50 millones de espectadores y que contará por décimo año con la narración de Martín Llade. Entre otras novedades, actuación en solitario de las Niñas Cantoras de Viena y dos piezas protagonizadas por el Ballet Estatal de Viena.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4493710" />
   </programme>
-  <programme start="20270101134500 +0100" stop="20270101145500 +0100" channel="LA 1">
+  <programme start="20270101134700 +0100" stop="20270101145400 +0100" channel="LA 1">
     <title lang="es">Increíble 2026</title>
     <desc lang="es">Un trepidante repaso a lo más divertido, impactante, tierno e interesante del deporte, la ciencia, la cultura, los animales y el espectáculo. El programa incluirá los grandes acontecimientos de este año, como el eclipse total de sol o el Mundial de fútbol.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4495056" />
   </programme>
-  <programme start="20270101145500 +0100" stop="20270101155000 +0100" channel="LA 1">
+  <programme start="20270101145400 +0100" stop="20270101155000 +0100" channel="LA 1">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
@@ -1528,7 +1528,7 @@
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4494496" />
   </programme>
-  <programme start="20270101095900 +0100" stop="20270101113000 +0100" channel="LA 2">
+  <programme start="20270101095900 +0100" stop="20270101121500 +0100" channel="LA 2">
     <title lang="es">El día del señor</title>
     <sub-title lang="es">Misa Año Nuevo</sub-title>
     <desc lang="es">Presupuesto para cubrir localizaciones de las emisiones de enero de 2027.</desc>
@@ -1536,7 +1536,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P4495191" />
     <episode-num system="onscreen">T2026</episode-num>
   </programme>
-  <programme start="20270101113000 +0100" stop="20270101114500 +0100" channel="LA 2">
+  <programme start="20270101121500 +0100" stop="20270101124200 +0100" channel="LA 2">
     <title lang="es">¡Qué animal!</title>
     <sub-title lang="es">Gregarios</sub-title>
     <desc lang="es">De los estorninos a las hormigas, en la naturaleza hay numerosas especies que viven en grupo. Una de las razones es autoprotegerse: juntos despistan a sus depredadores mientras que en solitario serían presas más fáciles de atrapar. Pero no es la única.</desc>
@@ -1544,7 +1544,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MLA2P1949860" />
     <episode-num system="onscreen">T6</episode-num>
   </programme>
-  <programme start="20270101114500 +0100" stop="20270101121500 +0100" channel="LA 2">
+  <programme start="20270101124200 +0100" stop="20270101124400 +0100" channel="LA 2">
     <title lang="es">El escarabajo verde</title>
     <sub-title lang="es">Puesta en libertad</sub-title>
     <desc lang="es">Más de la mitad de las gallinas ponedoras en España viven enjauladas. Tras la presión social impulsada por la iniciativa ciudadana End the Cage Age, Bruselas prepara una ley para prohibir las jaulas.</desc>
@@ -1552,7 +1552,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/M24HP4491059" />
     <episode-num system="onscreen">T25</episode-num>
   </programme>
-  <programme start="20270101121500 +0100" stop="20270101135500 +0100" channel="LA 2">
+  <programme start="20270101124400 +0100" stop="20270101135500 +0100" channel="LA 2">
     <title lang="es">Pat Garrett y Billy el niño</title>
     <desc lang="es">Consciente de que sus días están contados, Billy "el Niño" vuelve a Fort Summer. Su viejo amigo Pat Garrett es ahora el 'sheriff', pero a pesar de la antigua amistad que les une, Billy tiene un deber que cumplir.</desc>
     <category lang="es">Cine</category>
@@ -1901,26 +1901,26 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4493958" />
   </programme>
-  <programme start="20270101081400 +0100" stop="20270101123000 +0100" channel="Antena 3">
+  <programme start="20270101081400 +0100" stop="20270101122900 +0100" channel="Antena 3">
     <title lang="es">Cantando al 2027</title>
     <desc lang="es">Después de las Campanadas del 31 de diciembre, la cadena da la bienvenida al año con el ya tradicional karaoke que invita a toda la audiencia a empezar 2027 por todo lo alto.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4493960" />
   </programme>
-  <programme start="20270101123000 +0100" stop="20270101135500 +0100" channel="Antena 3">
+  <programme start="20270101122900 +0100" stop="20270101135600 +0100" channel="Antena 3">
     <title lang="es">Cocina abierta de Karlos Arguiñano</title>
     <desc lang="es">Karlos Arguiñano, el cocinero más famoso de la televisión, ofrece cada día nuevas recetas y trucos culinarios en este programa de Antena 3. El cocinero vasco hace las delicias de los aficionados a los fogones ofreciendo a diario ideas para realizar suculentos platos.</desc>
     <category lang="es">Ocio y Aficiones</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P3899491" />
   </programme>
-  <programme start="20270101135500 +0100" stop="20270101150000 +0100" channel="Antena 3">
+  <programme start="20270101135600 +0100" stop="20270101145900 +0100" channel="Antena 3">
     <title lang="es">La ruleta de la suerte</title>
     <desc lang="es">Clásico concurso en el que tres participantes deben adivinar las letras correctas que forman una palabra o una frase con la ayuda de una ruleta que cuenta con 24 opciones. La presentación del programa corre a cargo de Jorge Fernández con la colaboración de Laura Moure.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MA3P4203530" />
     <episode-num system="onscreen">T2026 Ep.4616</episode-num>
   </programme>
-  <programme start="20270101150000 +0100" stop="20270101154500 +0100" channel="Antena 3">
+  <programme start="20270101145900 +0100" stop="20270101154500 +0100" channel="Antena 3">
     <title lang="es">Antena 3 Noticias 1</title>
     <desc lang="es">Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.</desc>
     <category lang="es">Información</category>
@@ -2259,25 +2259,25 @@
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1466734" />
   </programme>
-  <programme start="20270101111600 +0100" stop="20270101123500 +0100" channel="Cuatro">
+  <programme start="20270101111600 +0100" stop="20270101123800 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: Camino de Santiago</title>
     <desc lang="es">El programa se adentra en la ruta más antigua, concurrida y celebrada de Europa: el Camino de Santiago, y completa los últimos kilómetros, desde el Monte do Gozo hasta la Plaza del Obradoiro, a caballo.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P1918707" />
   </programme>
-  <programme start="20270101123500 +0100" stop="20270101140000 +0100" channel="Cuatro">
+  <programme start="20270101123800 +0100" stop="20270101135700 +0100" channel="Cuatro">
     <title lang="es">Viajeros Cuatro: A Coruña</title>
     <desc lang="es">El programa recorre la provincia de La Coruña de la mano del presentador Diego Losada; el grupo Tanxugueiras; la cantante Miriam Rodríguez; y la modelo Paloma Lago.</desc>
     <category lang="es">Documentales</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P2107786" />
   </programme>
-  <programme start="20270101140000 +0100" stop="20270101145500 +0100" channel="Cuatro">
+  <programme start="20270101135700 +0100" stop="20270101145800 +0100" channel="Cuatro">
     <title lang="es">Noticias Cuatro mediodía</title>
     <desc lang="es">Alba Lago repasa cada sobremesa las últimas noticias que marcan la actualidad informativa mundial. Un análisis con rigor de toda la realidad política, social y cultural.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MC4P3890348" />
   </programme>
-  <programme start="20270101145500 +0100" stop="20270101151500 +0100" channel="Cuatro">
+  <programme start="20270101145800 +0100" stop="20270101151500 +0100" channel="Cuatro">
     <title lang="es">ElDesmarque de Cuatro mediodía. Lunes a viernes</title>
     <desc lang="es">Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, ''El Desmarque de Cuatro'' ofrece imágenes curiosas del universo deportivo.</desc>
     <category lang="es">Deportes</category>
@@ -2548,14 +2548,14 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4250072" />
     <episode-num system="onscreen">T11</episode-num>
   </programme>
-  <programme start="20270101112500 +0100" stop="20270101150000 +0100" channel="Telecinco">
+  <programme start="20270101112500 +0100" stop="20270101145900 +0100" channel="Telecinco">
     <title lang="es">Got Talent España</title>
     <desc lang="es">Concurso que busca nuevas promesas en distintas disciplinas artísticas como el canto, el baile, la magia o el humor, entre otros. Los aspirantes mostrarán sus habilidades frente a un jurado compuesto por Lorena Castell, Carlos Latre, Paula Echevarría y Risto Mejide.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MT5P4258125" />
     <episode-num system="onscreen">T11 Ep.8</episode-num>
   </programme>
-  <programme start="20270101150000 +0100" stop="20270101153500 +0100" channel="Telecinco">
+  <programme start="20270101145900 +0100" stop="20270101153500 +0100" channel="Telecinco">
     <title lang="es">Informativos Telecinco</title>
     <desc lang="es">Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.</desc>
     <category lang="es">Información</category>
@@ -2810,13 +2810,13 @@
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP1447283" />
     <episode-num system="onscreen">T9</episode-num>
   </programme>
-  <programme start="20270101102700 +0100" stop="20270101140000 +0100" channel="La Sexta">
+  <programme start="20270101102700 +0100" stop="20270101135400 +0100" channel="La Sexta">
     <title lang="es">Equipo de investigación</title>
     <desc lang="es">Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.</desc>
     <category lang="es">Información</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MSEXTAP4120467" />
   </programme>
-  <programme start="20270101140000 +0100" stop="20270101150500 +0100" channel="La Sexta">
+  <programme start="20270101135400 +0100" stop="20270101150500 +0100" channel="La Sexta">
     <title lang="es">laSexta Noticias</title>
     <desc lang="es">Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.</desc>
     <category lang="es">Información</category>
@@ -23169,19 +23169,19 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MCLANTVP4493584" />
   </programme>
-  <programme start="20270101111500 +0100" stop="20270101134500 +0100" channel="DAZN MotoGP">
+  <programme start="20270101111500 +0100" stop="20270101134700 +0100" channel="DAZN MotoGP">
     <title lang="es">Concierto de Año Nuevo 2027</title>
     <desc lang="es">Concierto de Año Nuevo 2027 de la Orquesta Filarmónica de Viena bajo la batuta del ruso Tugan Sokhiev. En la Sala Dorada del Musikverein sonarán obras de Johann, Josef y Eduard Strauss junto a composiciones de Hellmesberger, Chaminade, Tchaikovsky y Fahrbach. Finalizará, como es tradición, con el vals ''El Danubio azul'' y ''La Marcha Radetzky''. Una cita que se emite en directo a más de 150 países para 50 millones de espectadores y que contará por décimo año con la narración de Martín Llade. Entre otras novedades, actuación en solitario de las Niñas Cantoras de Viena y dos piezas protagonizadas por el Ballet Estatal de Viena.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4493710" />
   </programme>
-  <programme start="20270101134500 +0100" stop="20270101145500 +0100" channel="DAZN MotoGP">
+  <programme start="20270101134700 +0100" stop="20270101145400 +0100" channel="DAZN MotoGP">
     <title lang="es">Increíble 2026</title>
     <desc lang="es">Un trepidante repaso a lo más divertido, impactante, tierno e interesante del deporte, la ciencia, la cultura, los animales y el espectáculo. El programa incluirá los grandes acontecimientos de este año, como el eclipse total de sol o el Mundial de fútbol.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4495056" />
   </programme>
-  <programme start="20270101145500 +0100" stop="20270101155000 +0100" channel="DAZN MotoGP">
+  <programme start="20270101145400 +0100" stop="20270101155000 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
@@ -23229,12 +23229,6 @@
     <category lang="es">Cine</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP3146648" />
   </programme>
-  <programme start="20270102010200 +0100" stop="20270102062100 +0100" channel="DAZN MotoGP">
-    <title lang="es">¡Feliz 2027!</title>
-    <desc lang="es">Chenoa y Alejandro Vergara, actor de ''La Promesa'' y presentador de ''Top Chef: Dulces y famosos'', despiden 2026 e inauguran el nuevo año, con música, humor y muchas sorpresas, y en torno a un centenar de artistas nacionales.</desc>
-    <category lang="es">Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4493726" />
-  </programme>
   <programme start="20270102002000 +0100" stop="20270102022000 +0100" channel="DAZN MotoGP">
     <title lang="es">Indiana Jones y la última cruzada</title>
     <desc lang="es">El millonario Walter Donovan contrata al intrépido aventurero y arqueólogo Indiana Jones para que encuentre el mítico Santo Grial, la copa que utilizó Jesús en la Última Cena. La persona que más datos ha recopilado sobre el tema es, precisamente, el padre de Indiana. Pero este ha desparecido misteriosamente mientras trabajaba también para Donovan. Pronto, Indy descubrirá que detrás de todo el asunto están sus más odiados enemigos, los nazis.</desc>
@@ -23254,19 +23248,19 @@
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MCLANTVP4493584" />
   </programme>
-  <programme start="20270102111500 +0100" stop="20270102134500 +0100" channel="DAZN MotoGP">
+  <programme start="20270102111500 +0100" stop="20270102134700 +0100" channel="DAZN MotoGP">
     <title lang="es">Concierto de Año Nuevo 2027</title>
     <desc lang="es">Concierto de Año Nuevo 2027 de la Orquesta Filarmónica de Viena bajo la batuta del ruso Tugan Sokhiev. En la Sala Dorada del Musikverein sonarán obras de Johann, Josef y Eduard Strauss junto a composiciones de Hellmesberger, Chaminade, Tchaikovsky y Fahrbach. Finalizará, como es tradición, con el vals ''El Danubio azul'' y ''La Marcha Radetzky''. Una cita que se emite en directo a más de 150 países para 50 millones de espectadores y que contará por décimo año con la narración de Martín Llade. Entre otras novedades, actuación en solitario de las Niñas Cantoras de Viena y dos piezas protagonizadas por el Ballet Estatal de Viena.</desc>
     <category lang="es">Música</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4493710" />
   </programme>
-  <programme start="20270102134500 +0100" stop="20270102145500 +0100" channel="DAZN MotoGP">
+  <programme start="20270102134700 +0100" stop="20270102145400 +0100" channel="DAZN MotoGP">
     <title lang="es">Increíble 2026</title>
     <desc lang="es">Un trepidante repaso a lo más divertido, impactante, tierno e interesante del deporte, la ciencia, la cultura, los animales y el espectáculo. El programa incluirá los grandes acontecimientos de este año, como el eclipse total de sol o el Mundial de fútbol.</desc>
     <category lang="es">Entretenimiento</category>
     <icon src="https://www.movistarplus.es/recorte/n/caratula5/MTVEP4495056" />
   </programme>
-  <programme start="20270102145500 +0100" stop="20270102155000 +0100" channel="DAZN MotoGP">
+  <programme start="20270102145400 +0100" stop="20270102155000 +0100" channel="DAZN MotoGP">
     <title lang="es">Telediario 1</title>
     <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
     <category lang="es">Información</category>
@@ -63443,12 +63437,12 @@
     <desc lang="pt">Transmissão do encontro a contar para a EFL Championship.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DMillwall+x+Wolverhampton+-+EFL+Championship%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102042800 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20270102023000 +0000" stop="20270102043000 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">NEOM x Al Ahli - Liga Arábia Saudita</title>
     <desc lang="pt">Transmissão do encontro a contar para a Liga Arábia Saudita.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DNEOM+x+Al+Ahli+-+Liga+Ar%C3%A1bia+Saudita%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
   </programme>
-  <programme start="20270102042800 +0000" stop="20270102063000 +0000" channel="PT-Sport TV1 HD">
+  <programme start="20270102043000 +0000" stop="20270102063000 +0000" channel="PT-Sport TV1 HD">
     <title lang="pt">Wrexham x Bolton Wanderers - EFL Championship</title>
     <desc lang="pt">Transmissão do encontro a contar para a EFL Championship.</desc>
     <icon src="http://proxycache.app.iptv.telecom.pt:8080/eemstb/ImageHandler.ashx?evTitle%3DWrexham+x+Bolton+Wanderers+-+EFL+Championship%26chCallLetter%3DSPT1HD%26profile%3D16_9%26width%3D275" />
@@ -79038,6 +79032,11 @@
     <desc lang="es">José María Íñigo entrevista a Ana Belén; Xavier Domingo (periodista gastronómico); Ignacio Piqueras (árbitro agredido); Luis Recatero (cirujano estético) y Luis Menasa (psicólogo); y Miguel Roca (político), entre otros. Debate sobre los hobbies con Miguel Ballester (cirujano plástico), Jairo (cantante), Alfonso Cabeza (médico forense) y José Luis Coll (humorista). Reportaje y debate sobre la caza ilegal de ballenas. Las actuaciones de ‘La coral de Santander’ ); Manzanita ( ‘Ramito de violetas’ y ‘Quien fuera luna’ ); Jairo ( ‘Si vuelves, será cansancio’ , ‘Por si tú quieres saber’ , ‘Es la nostalgia’ y ‘Liberté’ ); Los Chunguitos (con Manuel Fernández sustituyendo al fallecido Enrique Salazar) ( ‘Porque pasó lo que pasó’ , ‘Paloma que pierde el vuelo’ ); Rosa y sus mariachis ( ‘El herradero’ y ‘Los laureles’ ); y Ana Belén ( ‘Planea agua’ , ‘Teresiña’ y ‘Balance’ ).</desc>
     <icon src="https://img2.rtve.es/v/5927980/vertical/?h=400" />
   </programme>
+  <programme start="20270101123200 +0100" stop="20270101133200 +0100" channel="RTVE 70">
+    <title lang="es">3x4 - Carlos Cardús y Luis Francisco Esplá</title>
+    <desc lang="es">Isabel Gemio presenta el concurso con preguntas de cultura general y pruebas de habilidad. Hoy incluye reportaje sobre Castil de Carrias (Burgos), entrevista al motociclista Carlos Cardús y al torero Luis Francisco Esplá y videoclip de Roy Orbison.</desc>
+    <icon src="https://img2.rtve.es/v/16121663/vertical/?h=400" />
+  </programme>
   <programme start="20270101133200 +0100" stop="20270101142000 +0100" channel="RTVE 70">
     <title lang="es">Ahí te quiero ver - La economía</title>
     <desc lang="es">Rosa María Sardá entrevista al economista y político Ramón Tamames y a Lluís Cruañas (dueño del resptaurante 'Petit Dorado'). Y la actuación de Iva Zanicchi, que interpreta los temas 'Va pensiero', 'Ti amo' y 'A chi'. Abel Folk,Alicia Orozco,Amparo Moreno,Arnau Vilardebó,Carles Canut,Carles Lloret,Carme Molina,Damia Barbany,Enric Pous,Enric Serra,Francesc Orella,Joan Borràs,Joan Gibert,Joaquim Cardona,Joaquín Kremel,Jordi Vila,Josep Minguell,Loles León,Lourdes Barba,Margarida Minguillón,Martí Galindo,Mercè Arànega,Miquel Cors,Mireia Ros,Pep Munné,Pep Sais,Rosa Cadafalch,Rosa Gavín,Rosa Maria Sardà,Salvador Vid,Santi Arisa,Vicky Gari,Xavier Capdet.</desc>
@@ -79047,11 +79046,6 @@
     <title lang="es">625 líneas - 06/01/1980</title>
     <desc lang="es">Repaso a la programación de TVE de la segunda semana de enero de 1980, presetando por Isabel Borondo y Santiago Peláez. Con la participación de 'Martes y 13' y entrevistas a Jesús Hermida, Miguel Ors, Miguel de la Quadra Salcedo, José Miguel Flores, Karina, Tony Leblanc y Jesús Villarino, presentando sus respetivos programas. NOTA: El vídeo tiene problemas de sonido. Andrés Pajares,Angharad Rees,Beatriz Carvajal,Elena Gutiérrez,Elena María Tejeiro,Eva Gloria,Jesús Puente,José Luis Coll,Juan Manuel Gozalo,Juan Santamaría,Juanito Navarro,Juanjo Menéndez,Las Trillizas de Oro,Luis Sánchez Polack,Marisa Abad,Melissa Sue Anderson,Norman Eshley,Nuria Torray,Ricardo Merino,Robin Ellis,Santiago Peláez,Simón Cabido,Victoria Abril.</desc>
     <icon src="https://img2.rtve.es/v/3852550/vertical/?h=400" />
-  </programme>
-  <programme start="20270101151200 +0100" stop="20270101153600 +0100" channel="RTVE 70">
-    <title lang="es">Raíces - Las manos (II)</title>
-    <desc lang="es">El programa se acerca a la actividad artesana de las hilanderas de Fuerteventura. Viaja también a La Alberca (Salamanca), Encinasola (Huelva) y Ochagavía (Navarra).</desc>
-    <icon src="https://img2.rtve.es/v/16003392/vertical/?h=400" />
   </programme>
   <programme start="20270101153600 +0100" stop="20270101160500 +0100" channel="RTVE 70">
     <title lang="es">Raíces - Los bailes de candil</title>
@@ -79495,10 +79489,16 @@
     <desc lang="es">Juana Biarnes, periodista y propietaria del restaurante 'Cana Joana' de Ibiza, prepara 'Paletilla rellena' y 'Mejillones Cana Joana'.</desc>
     <icon src="https://img2.rtve.es/v/5564059/vertical/?h=400" />
   </programme>
-  <programme start="20270101121500 +0100" stop="20270101124200 +0100" channel="Cocina">
+  <programme start="20270101121500 +0100" stop="20270101124100 +0100" channel="Cocina">
     <title lang="es">Con las manos en la masa - Chocos con habas y juevos revueltos con pimientos verdes y cebolla</title>
     <desc lang="es">El cocinero Luis Bejarano prepara 'Huevos revueltos con pimientos verdes y cebolla' y 'Chocos con habas'.</desc>
     <icon src="https://img2.rtve.es/v/5570761/vertical/?h=400" />
+  </programme>
+  <programme start="20270101124100 +0100" stop="20270101132800 +0100" channel="Cocina">
+    <title lang="es">Como Sapiens - Programa 66: Trufas, alubias de Tolosa y pizza de cocido</title>
+    <desc lang="es">Hoy, Como Sapiens tiene la suerte de cocinar con Susi Díaz, una grandísima chef ilicitana reconocida por la Guía Michelin. Además, conoceremos el restaurante favorito del actor y escritor Pablo Rivero. Miguel Ángel Muñoz, ganador de la primera edición de 'Masterchef Celebrity', se pone al frente de 'Como Sapiens', el nuevo magacín de entretenimiento de TVE dedicado a la gastronomía.</desc>
+    <category lang="es">Cocina</category>
+    <icon src="https://img2.rtve.es/v/5980679/vertical/?h=400" />
   </programme>
   <programme start="20270101132800 +0100" stop="20270101141500 +0100" channel="Cocina">
     <title lang="es">Como Sapiens - Programa 35: Mazapanes, asado y pimientos de la abuela</title>
@@ -79510,13 +79510,6 @@
     <title lang="es">Como Sapiens - Programa 38: Turrón de chocolate, carbón dulce y roscón de Reyes</title>
     <desc lang="es">Hoy, Como Sapiens arranca el año viajando hasta Sevilla para elaborar unos pestiños con familiares de Rita Heyworth y Ken Appledorn. Antonio Garrido nos prepara junto a su familia una tarta de almendras y contaremos con Jorge Blas, Virginia Troconis, Miki Irisarri y el pastelero Alejandro Montes.</desc>
     <icon src="https://img2.rtve.es/v/5750778/vertical/?h=400" />
-  </programme>
-  <programme start="20270101150200 +0100" stop="20270101154900 +0100" channel="Cocina">
-    <title lang="es">Como Sapiens - Programa 56: Bacoreta marinada, cordero extremeño y gorrotxas</title>
-    <sub-title lang="es">Programa 56: Bacoreta marinada,cordero extremeño y gorrotxas</sub-title>
-    <desc lang="es">Como Sapiens y Sole Giménez viajan hasta Valencia para descubrir los secretos del famoso suquet de peix valenciano. Miguel Ángel Muñoz, ganador de la primera edición de 'Masterchef Celebrity', se pone al frente de 'Como Sapiens', el nuevo magacín de entretenimiento de TVE dedicado a la gastronomía.</desc>
-    <category lang="es">Cocina</category>
-    <icon src="https://img2.rtve.es/v/5891160/vertical/?h=400" />
   </programme>
   <programme start="20270101154900 +0100" stop="20270101163600 +0100" channel="Cocina">
     <title lang="es">Como Sapiens - Programa 67: Arroz con leche, macedonia y mucho chocolate</title>
@@ -80128,6 +80121,12 @@
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/7009788/vertical/?h=400" />
   </programme>
+  <programme start="20270101115000 +0100" stop="20270101124500 +0100" channel="La Promesa">
+    <title lang="es">La promesa - Temporada 2 - Episodio 231</title>
+    <desc lang="es">El anuncio de la marcha de Lope a un importante restaurante de Madrid conmociona a todo el servicio y Rómulo intentará mediar con Alonso para retenerle. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
+    <category lang="es">Series</category>
+    <icon src="https://img2.rtve.es/v/7009948/vertical/?h=400" />
+  </programme>
   <programme start="20270101124600 +0100" stop="20270101134100 +0100" channel="La Promesa">
     <title lang="es">La promesa - Temporada 2 - Episodio 232</title>
     <desc lang="es">La marcha de Jimena a casa de sus padres sería un gran escándalo y eso es algo que la marquesa quiere evitar. Jimena da otra oportunidad a Manuel. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
@@ -80145,12 +80144,6 @@
     <desc lang="es">La situación no es sencilla para los enamorados. Jimena se obsesiona por descubrir dónde estuvo Manuel en su escapada y acaba presionando a su marido. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/7011742/vertical/?h=400" />
-  </programme>
-  <programme start="20270101154100 +0100" stop="20270101164100 +0100" channel="La Promesa">
-    <title lang="es">La promesa - Temporada 2 - Episodio 230</title>
-    <desc lang="es">María Fernández sabe que Jana oculta algo, pero no suelta prenda. Curro y Jana se encuentran con que Ramona se ha ido de Luján, quizás para siempre. Amparo Piñero,Andrea del Río,Arturo García Sancho,Carmen Asecas,Carmen Flores,Enrique Fortún,Guillermo Serrano,Isabel Serrano,Joaquín Climent,Manuel Regueiro,Marga Martínez,María Castro,Marta Costa,Sara Molina,Teresa Quintero,Xavi Lock. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
-    <category lang="es">Series</category>
-    <icon src="https://img2.rtve.es/v/7009788/vertical/?h=400" />
   </programme>
   <programme start="20270101164100 +0100" stop="20270101173600 +0100" channel="La Promesa">
     <title lang="es">La promesa - Temporada 2 - Episodio 231</title>
@@ -80536,11 +80529,17 @@
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/7005401/vertical/?h=400" />
   </programme>
-  <programme start="20270101104300 +0100" stop="20270101115300 +0100" channel="Cuéntame">
+  <programme start="20270101104300 +0100" stop="20270101115200 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T18 - Episodio 11: Que viva el IVA</title>
     <desc lang="es">Los Alcántara vuelven a su piso, y prevén cenar con su familia. El número de asistentes empieza a variar. Antonio nota movimientos sísmicos. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/3955098/vertical/?h=400" />
+  </programme>
+  <programme start="20270101115200 +0100" stop="20270101130900 +0100" channel="Cuéntame">
+    <title lang="es">Cuéntame cómo pasó - T20 - Episodio 12: Extraños en la noche</title>
+    <desc lang="es">Diciembre, 1990. Toni organiza en su casa la cena de Nochevieja, pero Antonio no quiere complicarse y decide pasar solo la noche de fin de año. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
+    <category lang="es">Series</category>
+    <icon src="https://img2.rtve.es/v/5480545/vertical/?h=400" />
   </programme>
   <programme start="20270101130900 +0100" stop="20270101141100 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T22 - Episodio 9: El primer bebé de 1994</title>
@@ -80553,12 +80552,6 @@
     <desc lang="es">Navidades de 1999. Los Alcántara se acercan al cambio de milenio. La amenaza de una parálisis generalizada tras un fallo informático recorre el mundo. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
     <category lang="es">Series</category>
     <icon src="https://img2.rtve.es/v/7005401/vertical/?h=400" />
-  </programme>
-  <programme start="20270101152600 +0100" stop="20270101163600 +0100" channel="Cuéntame">
-    <title lang="es">Cuéntame cómo pasó - T18 - Episodio 11: Que viva el IVA</title>
-    <desc lang="es">Los Alcántara vuelven a su piso, y prevén cenar con su familia. El número de asistentes empieza a variar. Antonio nota movimientos sísmicos. Ana Duato,Carmen Climent,Imanol Arias,Irene Visedo,María Galiana,Pablo Rivero,Paloma Bloyd. A través de la vida de la familia Alcántara, 'Cuéntame' refleja algunos de los acontecimientos más destacados de nuestra historia reciente.</desc>
-    <category lang="es">Series</category>
-    <icon src="https://img2.rtve.es/v/3955098/vertical/?h=400" />
   </programme>
   <programme start="20270101163600 +0100" stop="20270101175200 +0100" channel="Cuéntame">
     <title lang="es">Cuéntame cómo pasó - T20 - Episodio 12: Extraños en la noche</title>
@@ -80963,6 +80956,11 @@
     <desc lang="es">Esta noche en los "Conciertos de Radio 3" el directo de "Deus" que nos presentan su nuevo disco "Keep you close".</desc>
     <icon src="https://img2.rtve.es/v/1342409/vertical/?h=400" />
   </programme>
+  <programme start="20270101123200 +0100" stop="20270101130500 +0100" channel="Los Conciertos de Radio 3">
+    <title lang="es">Los conciertos de Radio 3 - His Majesty the King</title>
+    <desc lang="es">Esta noche en los Conciertos de radio 3 el directo de "His Majesty the King" que nos presentan su último disco "Long Story Short".</desc>
+    <icon src="https://img2.rtve.es/v/1343449/vertical/?h=400" />
+  </programme>
   <programme start="20270101130500 +0100" stop="20270101133600 +0100" channel="Los Conciertos de Radio 3">
     <title lang="es">Los conciertos de Radio 3 - Reina Republicana</title>
     <desc lang="es">Esta noche en los "Conciertos de Radio 3 " tendremos el directo de la banda "Reina Republicana ".</desc>
@@ -80986,17 +80984,11 @@
     <category lang="es">Música</category>
     <icon src="https://img2.rtve.es/v/5787120/vertical/?h=400" />
   </programme>
-  <programme start="20270101150200 +0100" stop="20270101153100 +0100" channel="Los Conciertos de Radio 3">
+  <programme start="20270101150200 +0100" stop="20270101153200 +0100" channel="Los Conciertos de Radio 3">
     <title lang="es">Los conciertos de Radio 3 - Pelomono</title>
     <desc lang="es">Antonio Pelomono y Pedro de Dios (Guadalupe Plata) forman este dúo enmascarado. Con su nuevo álbum, 'Gibraltar', nos presentan un espectáculo onírico, demoníaco y exótico con influencias de Erik Satie, Link Wray y David Lynch. Un escaparate para los artistas y grupos más relevantes del panorama nacional y nuevos talentos.</desc>
     <category lang="es">Música</category>
     <icon src="https://img2.rtve.es/v/5788498/vertical/?h=400" />
-  </programme>
-  <programme start="20270101153100 +0100" stop="20270101160300 +0100" channel="Los Conciertos de Radio 3">
-    <title lang="es">Los conciertos de Radio 3 - The Death of Robert</title>
-    <desc lang="es">Sonido elegante y melancólico. Con influencias de The Last Shadow Puppets y Nick Cave, el grupo barcelonés crea deliciosas canciones de pop barroco con aires sixties mezclado con rock de herencia noventera. Un escaparate para los artistas y grupos más relevantes del panorama nacional y nuevos talentos.</desc>
-    <category lang="es">Música</category>
-    <icon src="https://img2.rtve.es/v/5789583/vertical/?h=400" />
   </programme>
   <programme start="20270101160400 +0100" stop="20270101163200 +0100" channel="Los Conciertos de Radio 3">
     <title lang="es">Los conciertos de radio 3 - Manecas Costa</title>
@@ -81644,6 +81636,13 @@
     <category lang="es">Igualdad</category>
     <icon src="https://img2.rtve.es/v/16353542/vertical/?h=400" />
   </programme>
+  <programme start="20270101123200 +0100" stop="20270101132800 +0100" channel="Al Cielo Con Ella">
+    <title lang="es">Al cielo con ella - Programa 3 - Al cielo con… Joana Pastrana, Marta Marcè y Elvira Lindo</title>
+    <desc lang="es">Henar Álvarez recibe a la campeona del mundo de boxeo Joana Pastrana, que se ha reinventado como actriz, a la nutricionista Marta Marcè y a la escritora Elvira Lindo. Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
+    <category lang="es">Humor</category>
+    <category lang="es">Igualdad</category>
+    <icon src="https://img2.rtve.es/v/16361887/vertical/?h=400" />
+  </programme>
   <programme start="20270101132800 +0100" stop="20270101142700 +0100" channel="Al Cielo Con Ella">
     <title lang="es">Al cielo con ella - Programa 4 - Al cielo con… Zahara y Juan Sanguino</title>
     <desc lang="es">Repasamos los grandes hits de la cultura pop patria con el periodista Juan Sanguino. La cantante Zahara estrena "Tus Michis", un canto a la amistad. Tomás Fuentes pide a los astros que arrojen luz a las últimas rupturas amorosas. Todo bajo la batuta de la reina, Henar Álvarez. Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
@@ -81651,19 +81650,12 @@
     <category lang="es">Igualdad</category>
     <icon src="https://img2.rtve.es/v/16372250/vertical/?h=400" />
   </programme>
-  <programme start="20270101142800 +0100" stop="20270101152300 +0100" channel="Al Cielo Con Ella">
+  <programme start="20270101142800 +0100" stop="20270101152400 +0100" channel="Al Cielo Con Ella">
     <title lang="es">Al cielo con ella - Programa 5 - Al cielo con… Paco León y Toni Acosta</title>
     <desc lang="es">Especial Navidad con Toni Acosta y Paco León. Victoria Martín trae el manual de la perfecta famosa. Y Henar Álvarez nos cantará un villancico. Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
     <category lang="es">Humor</category>
     <category lang="es">Igualdad</category>
     <icon src="https://img2.rtve.es/v/16383357/vertical/?h=400" />
-  </programme>
-  <programme start="20270101152300 +0100" stop="20270101161800 +0100" channel="Al Cielo Con Ella">
-    <title lang="es">Al cielo con ella - Programa 1: Al cielo con… Elvira Lindo, Vania Arana y Victoria Martín</title>
-    <desc lang="es">Henar Álvarez recibe a Vania Arana, presidenta y portavoz del sindicato de las Kellys de Barcelona y la escritora Elvira Lindo. Ana Morgade,Lamine Thior,Rubén Avilés,Laura del Val. La cómica y escritora Henar Álvarez se sienta en el trono de 'Al cielo con ella', un programa con entrevistas y colaboradores en el que nunca se pierde de vista el sentido del humor.</desc>
-    <category lang="es">Humor</category>
-    <category lang="es">Igualdad</category>
-    <icon src="https://img2.rtve.es/v/16342375/vertical/?h=400" />
   </programme>
   <programme start="20270101161800 +0100" stop="20270101171400 +0100" channel="Al Cielo Con Ella">
     <title lang="es">Al cielo con ella - Programa 2: Al cielo con… Chenoa y Raquel Peláez</title>
@@ -82222,15 +82214,16 @@
     <desc lang="es">Especial Nochevieja 2015, una fiesta de fin de curso cachitera con sorpresas, invitados, campanadas y mucha, mucha música para bailar hasta la madrugada. Dirigido por Jero Rodríguez, presentado por Virginia Díaz y realizado por Carlos Vidal, Pilar Granero y Arantxa Soroa.</desc>
     <icon src="https://img2.rtve.es/v/3430765/vertical/?h=400" />
   </programme>
+  <programme start="20270101105900 +0100" stop="20270101133200 +0100" channel="RTVE Navidad">
+    <title lang="es">Nochevieja a Cachitos 2015 (2) - Cachitos fin de curso</title>
+    <sub-title lang="es">Cachitos fin de curso (2)</sub-title>
+    <desc lang="es">Especial Nochevieja 2015, una fiesta de fin de curso cachitera con sorpresas, invitados, campanadas y mucha, mucha música para bailar hasta la madrugada. Dirigido por Jero Rodríguez, presentado por Virginia Díaz y realizado por Carlos Vidal, Pilar Granero y Arantxa Soroa.</desc>
+    <icon src="https://img2.rtve.es/v/3430798/vertical/?h=400" />
+  </programme>
   <programme start="20270101133200 +0100" stop="20270101142700 +0100" channel="RTVE Navidad">
     <title lang="es">Cachitos de hierro y cromo - Especial Navidad</title>
     <desc lang="es">El origen, la semilla, el protoCachitos, el programa primigenio... Este capítulo fue el primero de nuestra feliz historia, la maqueta que nos sirvió para arrancar esta maravillosa aventura allá en las Navidades del 2011 y que fue reemitido hasta el empacho durante varias temporadas después, en las mismas fechas. Aquí ya estaban las constantes musicales que muchos ya conocéis y celebráis: música sin complejos al entorno de una temática, en este caso la Navidad que da para mucho. Algunos cambios notaréis como el grafismo antiguo, una cabecera más larga que la de 'Juego de tronos' y no hay TORPS, pero sí nuestra super-presentadora Virginia Díaz. La semilla (para bien o para mal) ya estaba plantada..</desc>
     <icon src="https://img2.rtve.es/v/2256947/vertical/?h=400" />
-  </programme>
-  <programme start="20270101142700 +0100" stop="20270101154600 +0100" channel="RTVE Navidad">
-    <title lang="es">Somos cine - Incidencias</title>
-    <desc lang="es">Un tren que va de Barcelona a Madrid se detiene sin causa aparente. Incomunicados, la inquietud y la desconfianza calarán entre los pasajeros. Aida Folch,Carlos Areces,Ernesto Alterio,Imanol Arias,Karim Ait M'Hand,Lola Dueñas,Manolo Segura,María Alfonsa Rosso,Miki Esparbé,Nao Albet,Nuria Gago,Roberto Álamo,Rossy de Palma,Rubén Ochandiano,Saras Gil,Toni Acosta.</desc>
-    <icon src="https://img2.rtve.es/v/5748450/vertical/?h=400" />
   </programme>
   <programme start="20270101154600 +0100" stop="20270101160800 +0100" channel="RTVE Navidad">
     <title lang="es">Los conciertos de Radio 3 - Especial villancicos en el día de Navidad</title>
@@ -84407,20 +84400,20 @@
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
   </programme>
-  <programme start="20270101100000 +0100" stop="20270101102548 +0100" channel="TV3_CAT">
+  <programme start="20270101100000 +0100" stop="20270101102529 +0100" channel="TV3_CAT">
     <title lang="es">Notícies 3CatInfo</title>
     <desc lang="es">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/8/1758059590887.jpg" />
   </programme>
-  <programme start="20270101102548 +0100" stop="20270101124034 +0100" channel="TV3_CAT">
+  <programme start="20270101102529 +0100" stop="20270101124015 +0100" channel="TV3_CAT">
     <title lang="es">Concert - André Rieu: Merry Christmas</title>
   </programme>
-  <programme start="20270101124034 +0100" stop="20270101135420 +0100" channel="TV3_CAT">
+  <programme start="20270101124015 +0100" stop="20270101135423 +0100" channel="TV3_CAT">
     <title lang="es">El monòleg de l'any - Verificant el 2026</title>
     <desc lang="es">Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ensha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humorproper i espontani, i acompanyat de les històries del públic a platea, repassarà elsgrans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, lavisita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi del'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldreabans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans aaquest 2026.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/7/1/1798119281817.jpg" />
   </programme>
-  <programme start="20270101135420 +0100" stop="20270101143000 +0100" channel="TV3_CAT">
+  <programme start="20270101135423 +0100" stop="20270101143000 +0100" channel="TV3_CAT">
     <title lang="es">APM? Especial - Els millors moments del 2026 resumits en 30 minuts</title>
     <sub-title lang="es">Anàlisi desenfadada de l'actualitat</sub-title>
     <desc lang="es">A l'"APM?" acomiadem el 2026 fent el que millor sabem fer: riure'ns de tot i de tothom! Com ja és tradició, el programa es vesteix de gala per acomiadar l'any amb 30 minuts d'humor, just després del "TN vespre". A més descobrirem les ja mítiques campanades de l'"APM?</desc>
@@ -84439,11 +84432,17 @@
     <title lang="es">Pel·lícula - Superballarina</title>
     <desc lang="es">SUPERBALLARINA "Neneh Superstar"Direcció: Ramzi Ben SlimanGuió: Ramzi Ben SlimanProducció: Gaumont, France 2 Cinema, France TV, Canal+, Cine+Any: 2022Durada: 95País: FrançaMúsica: Jean-Bohémond LeguayFotografia: Antony DiazIntèrprets: Oumy Bruni Garrel, Aïssa Maiga, Maïwenn, Steve TientcheuLa Neneh, una nena negra de 12 anys, ha nascut per ballar. Somia ingressar a l'escola de ballet de l'Òpera de París i convertir-se en primera ballarina. Malgrat l'entusiasme, haurà de treballar el doble de dur per fer front al racisme i guanyar l'acceptació de la seva ídol, l'estricta directora de la institució i defensora de les tradicions.</desc>
   </programme>
-  <programme start="20270101191218 +0100" stop="20270101192337 +0100" channel="TV3_CAT">
+  <programme start="20270101191218 +0100" stop="20270101191531 +0100" channel="TV3_CAT">
     <title lang="es">No tenim vergonya</title>
+    <desc lang="es">"No tenim vergonya" revisa els grans moments a Televisió de Catalunya. Se'ls mira des d'un altre punt de vista, per comparar-los amb la realitat actual o repassar moments televisius molt recordats. Mai, però, des d'un punt de vista nostàlgic. NTV és una cadena de televisió. I, com a tal, conté tota mena d'elements (molinets, publicitat...) i de programes (informatius, d'esports, magazines, musicals, concursos...). De què es nodreix la seva programació? De l'arxiu de la televisió pública catalana revisionada sense complexos. D'aquí ve el nom de la cadena NTV, de "No tenim vergonya".</desc>
     <icon src="http://img.3cat.cat/multimedia/png/2/9/1698055170492.png" />
   </programme>
-  <programme start="20270101192337 +0100" stop="20270101210000 +0100" channel="TV3_CAT">
+  <programme start="20270101191531 +0100" stop="20270101191943 +0100" channel="TV3_CAT">
+    <title lang="es">No tenim vergonya</title>
+    <desc lang="es">"No tenim vergonya" revisa els grans moments a Televisió de Catalunya. Se'ls mira des d'un altre punt de vista, per comparar-los amb la realitat actual o repassar moments televisius molt recordats. Mai, però, des d'un punt de vista nostàlgic. NTV és una cadena de televisió. I, com a tal, conté tota mena d'elements (molinets, publicitat...) i de programes (informatius, d'esports, magazines, musicals, concursos...). De què es nodreix la seva programació? De l'arxiu de la televisió pública catalana revisionada sense complexos. D'aquí ve el nom de la cadena NTV, de "No tenim vergonya".</desc>
+    <icon src="http://img.3cat.cat/multimedia/png/2/9/1698055170492.png" />
+  </programme>
+  <programme start="20270101191943 +0100" stop="20270101210000 +0100" channel="TV3_CAT">
     <title lang="es">Atrapa'm si pots</title>
     <desc lang="es">"Atrapa'm si pots" és un "quiz show" clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. "Atrapa'm si pots" és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/1/1700643547814.jpg" />
@@ -85431,36 +85430,36 @@
     <desc lang="es">Va ser la ciutat musulmana més gran de Catalunya?Balaguer va ser un dels primers lloc on es van agrupar els sarraïns que fugien de les primeres croades dels cavallers cristians de l'època dels comtats dels Pirineus. D'aquesta ocupació, en va néixer un immens camp de refugiats, que aviat es convertiria en una gran ciutat. Però com de gran?Durant tres dies excavarem les restes de la muralla, de les cases, de la necròpolis per conèixer com vivien els habitants d'aquesta ciutat i intentar escatir si va arribar a ser la ciutat àrab més gran de Catalunya. Molta tensió i patiments¿ agreujats per una pluja torrencial que va fer de l'excavació una autèntica epopeia.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/5/9/1679409253295.jpg" />
   </programme>
-  <programme start="20270102193234 +0100" stop="20270102195939 +0100" channel="TV3Cat_CAT">
+  <programme start="20270102193234 +0100" stop="20270102195935 +0100" channel="TV3Cat_CAT">
     <title lang="es">El retorn de les lluernes - Georgina i "El càstig"</title>
     <desc lang="es">Aquest capítol del programa parteix de la novel·la "El càstig" (L'Altra Editorial), de Guillem SalaLa Sandra és professora en un institut del barri de Sant Andreu. Surt amb l'Albert, un escriptor que li havia fet de professor a la universitat, i no acaba d'enamorar-se'n. A l'institut hi ha un company que podria ser l'home ideal, i a classe hi té un alumne, l'Izan, que necessita la seva ajuda. Però la Sandra arrossega des de petita una relació turbulenta amb la seva família i està en guerra contra ella mateixa.La Georgina Rovira és la lectora que s'endinsa en la novel·la i ens descobreix personatges paral·lels situats a Badalona i a Santa Coloma de Gramenet.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/0/3/1647000776730.jpg" />
   </programme>
-  <programme start="20270102195939 +0100" stop="20270102201619 +0100" channel="TV3Cat_CAT">
+  <programme start="20270102195935 +0100" stop="20270102201609 +0100" channel="TV3Cat_CAT">
     <title lang="es">Atrapa'm si pots. Els millors moments.</title>
     <desc lang="es">"Atrapa'm si pots" és un "quiz show" clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. "Atrapa'm si pots" és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/1/1700643547814.jpg" />
   </programme>
-  <programme start="20270102201619 +0100" stop="20270102203724 +0100" channel="TV3Cat_CAT">
+  <programme start="20270102201609 +0100" stop="20270102202859 +0100" channel="TV3Cat_CAT">
     <title lang="es">Atrapa'm si pots. Els millors moments.</title>
     <desc lang="es">"Atrapa'm si pots" és un "quiz show" clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. "Atrapa'm si pots" és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/1/1700643547814.jpg" />
   </programme>
-  <programme start="20270102203724 +0100" stop="20270102210000 +0100" channel="TV3Cat_CAT">
+  <programme start="20270102202859 +0100" stop="20270102210000 +0100" channel="TV3Cat_CAT">
     <title lang="es">Atrapa'm si pots. Els millors moments.</title>
     <desc lang="es">"Atrapa'm si pots" és un "quiz show" clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. "Atrapa'm si pots" és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
     <icon src="http://img.3cat.cat/multimedia/jpg/4/1/1700643547814.jpg" />
   </programme>
-  <programme start="20270102210000 +0100" stop="20270102215942 +0100" channel="TV3Cat_CAT">
+  <programme start="20270102210000 +0100" stop="20270102220109 +0100" channel="TV3Cat_CAT">
     <title lang="es">Telenotícies vespre</title>
     <sub-title lang="es">Emissió del</sub-title>
     <icon src="http://img.3cat.cat/multimedia/jpg/6/3/1758133739436.jpg" />
   </programme>
-  <programme start="20270102215942 +0100" stop="20270102225716 +0100" channel="TV3Cat_CAT">
+  <programme start="20270102220109 +0100" stop="20270102225717 +0100" channel="TV3Cat_CAT">
     <title lang="es">Documental - El Gran Teatre del Liceu, plaça castellera</title>
     <desc lang="es">El Gran Teatre del Liceu, símbol de la cultura catalana, es transforma per una nit en una plaça castellera. Amb motiu del 75è aniversari dels Castellers de Vilafranca, la colla afronta un repte insòlit: portar al cor del teatre un dels castells més exigents del món casteller."El Gran Teatre del Liceu, plaça castellera" ens endinsa en la preparació d'un espectacle irrepetible, concebut per Joan Font, de Comediants, en què tradició, música, emoció i cultura popular comparteixen escenari.</desc>
   </programme>
-  <programme start="20270102225716 +0100" stop="20270103004158 +0100" channel="TV3Cat_CAT">
+  <programme start="20270102225717 +0100" stop="20270103004200 +0100" channel="TV3Cat_CAT">
     <title lang="es">Pel·lícula - Sotazero</title>
     <desc lang="es">SOTAZERO (BAJOCERO)Productores: Morena Films i Amorós Producciones, 2020Direcció: Lluís QuílezGuió: Lluís Quílez i Fernando NavarroDirector de fotografia: Isaac VilaMúsica: Zacarías M. De la RivaIntèrprets: Javier Gutiérrez (Martín), Karra Elejalde (García), Luis Callejo (Ramis), Patrick Criado (Nano), Andrés Gertrúdix (Golum), Isak Férriz (Montesinos), Miquel Gelabert (Pardo), Florin Opitrescu (Mihai Lungu, àlies el Rus), Edgar Vittorino (Reinaldo Córdoba, àlies Rei) i Àlex Monner (Chino)Hivern. Fred. Molt fred. Sota zero. Nit tancada. Enmig d'una carretera despoblada, un furgó blindat és assaltat durant un trasllat de presos. Algú busca un dels presos i no pararà fins alliberar-lo. El seu pla no té fissures, no li importen les conseqüències, res l'aturarà. Però el Martín, el conductor del furgó, aconsegueix atrinxerar-se dins el vehicle blindat amb els reclusos, i es converteix en el seu únic obstacle. Obligat a entendre's amb els seus enemics naturals, el Martín intentarà sobreviure i complir el seu deure en una llarga nit de malson que acabarà fent que posi en dubte tots els seus principis.</desc>
   </programme>
